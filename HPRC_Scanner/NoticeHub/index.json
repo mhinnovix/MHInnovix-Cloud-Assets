@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-27T13:49:45Z",
-  "ref": "48484b4a94573bf597ffdc8d3d1afb8803087405",
+  "generatedAt": "2026-11-30T08:04:49Z",
+  "ref": "199c80c0aac8220597141173079b389a11c1daff",
   "minAppVersion": 0,
-  "totalNotices": 117,
+  "totalNotices": 118,
   "categories": [
     {
       "name": "WBBPE",
@@ -628,6 +628,32 @@
       ]
     },
     {
+      "name": "Finance Department",
+      "count": 3,
+      "sub": [
+        {
+          "name": "Employee Welfare",
+          "count": 2
+        },
+        {
+          "name": "Health Scheme",
+          "count": 2
+        },
+        {
+          "name": "Examination Fee Exemption",
+          "count": 1
+        },
+        {
+          "name": "Government Order",
+          "count": 1
+        },
+        {
+          "name": "WBHS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "WBBSE",
       "count": 3,
       "sub": [
@@ -767,28 +793,6 @@
         },
         {
           "name": "Student Profile Creation",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance Department",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Employee Welfare",
-          "count": 1
-        },
-        {
-          "name": "Examination Fee Exemption",
-          "count": 1
-        },
-        {
-          "name": "Government Order",
-          "count": 1
-        },
-        {
-          "name": "Health Scheme",
           "count": 1
         }
       ]
@@ -1346,8 +1350,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "fc3194a4e2ef7bc7",
-      "count": 36,
+      "version": "ed495b275d26930d",
+      "count": 37,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1363,7 +1367,10 @@
           "Pension Order"
         ],
         "Finance Department": [
-          "Examination Fee Exemption"
+          "Employee Welfare",
+          "Examination Fee Exemption",
+          "Health Scheme",
+          "WBHS"
         ],
         "GoWB": [
           "Attendance System",
@@ -1934,6 +1941,11 @@
   ],
   "recent": [
     {
+      "id": "20261130-01",
+      "month": "2026-11",
+      "addedAt": 1796025889000
+    },
+    {
       "id": "20261127-05",
       "month": "2026-11",
       "addedAt": 1795787385000
@@ -2127,16 +2139,11 @@
       "id": "20261030-02",
       "month": "2026-10",
       "addedAt": 1793625267000
-    },
-    {
-      "id": "20261030-01",
-      "month": "2026-10",
-      "addedAt": 1793359529000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "b18a2784f331380b",
-    "count": 89
+    "version": "e36a7142b262e5c6",
+    "count": 90
   }
 }
