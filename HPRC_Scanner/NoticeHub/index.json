@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T08:04:49Z",
-  "ref": "199c80c0aac8220597141173079b389a11c1daff",
+  "generatedAt": "2026-11-30T12:35:44Z",
+  "ref": "9090fd5b08423facc78522519057fcbd7c949501",
   "minAppVersion": 0,
-  "totalNotices": 118,
+  "totalNotices": 119,
   "categories": [
     {
       "name": "WBBPE",
@@ -628,6 +628,52 @@
       ]
     },
     {
+      "name": "WBBSE",
+      "count": 4,
+      "sub": [
+        {
+          "name": "Admission Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Elementary Education",
+          "count": 1
+        },
+        {
+          "name": "Examination",
+          "count": 1
+        },
+        {
+          "name": "Examination Notice",
+          "count": 1
+        },
+        {
+          "name": "Madhyamik Pariksha",
+          "count": 1
+        },
+        {
+          "name": "Online Enrolment",
+          "count": 1
+        },
+        {
+          "name": "Question Paper",
+          "count": 1
+        },
+        {
+          "name": "Recruitment",
+          "count": 1
+        },
+        {
+          "name": "School Admission",
+          "count": 1
+        },
+        {
+          "name": "Vacancy Notice",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Finance Department",
       "count": 3,
       "sub": [
@@ -649,40 +695,6 @@
         },
         {
           "name": "WBHS",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBBSE",
-      "count": 3,
-      "sub": [
-        {
-          "name": "Admission Guidelines",
-          "count": 1
-        },
-        {
-          "name": "Elementary Education",
-          "count": 1
-        },
-        {
-          "name": "Examination",
-          "count": 1
-        },
-        {
-          "name": "Question Paper",
-          "count": 1
-        },
-        {
-          "name": "Recruitment",
-          "count": 1
-        },
-        {
-          "name": "School Admission",
-          "count": 1
-        },
-        {
-          "name": "Vacancy Notice",
           "count": 1
         }
       ]
@@ -1350,8 +1362,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "ed495b275d26930d",
-      "count": 37,
+      "version": "f6e0989ef373d7d3",
+      "count": 38,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1410,6 +1422,9 @@
           "Admission Guidelines",
           "Elementary Education",
           "Examination",
+          "Examination Notice",
+          "Madhyamik Pariksha",
+          "Online Enrolment",
           "Question Paper",
           "School Admission"
         ],
@@ -1941,6 +1956,11 @@
   ],
   "recent": [
     {
+      "id": "20261130-02",
+      "month": "2026-11",
+      "addedAt": 1796042144000
+    },
+    {
       "id": "20261130-01",
       "month": "2026-11",
       "addedAt": 1796025889000
@@ -2134,16 +2154,11 @@
       "id": "20261103-01",
       "month": "2026-11",
       "addedAt": 1793706333000
-    },
-    {
-      "id": "20261030-02",
-      "month": "2026-10",
-      "addedAt": 1793625267000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "e36a7142b262e5c6",
-    "count": 90
+    "version": "d5fcbc6a887f6d8f",
+    "count": 91
   }
 }
