@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T11:22:14Z",
-  "ref": "31180a7bb6c16fc39bddff747d9c89b6f7d93dcc",
+  "generatedAt": "2026-12-01T11:24:02Z",
+  "ref": "c1a327c2d650ea1dac29bf3c40df70356f78e70c",
   "minAppVersion": 0,
-  "totalNotices": 120,
+  "totalNotices": 121,
   "categories": [
     {
       "name": "WBBPE",
@@ -141,11 +141,11 @@
     },
     {
       "name": "WBPSC",
-      "count": 15,
+      "count": 16,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 8
+          "count": 9
         },
         {
           "name": "Examination",
@@ -193,6 +193,10 @@
         },
         {
           "name": "Judicial Service",
+          "count": 1
+        },
+        {
+          "name": "Medical",
           "count": 1
         },
         {
@@ -1370,8 +1374,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "b163416b7bc6fcd7",
-      "count": 39,
+      "version": "b3b77e456591c787",
+      "count": 40,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1452,6 +1456,7 @@
           "Examination",
           "Examination Schedule",
           "Judicial Service",
+          "Medical",
           "Personality Test",
           "Promotion",
           "Recruitment",
@@ -1967,6 +1972,11 @@
   ],
   "recent": [
     {
+      "id": "20261130-03",
+      "month": "2026-11",
+      "addedAt": 1796124242000
+    },
+    {
       "id": "20261128-01",
       "month": "2026-11",
       "addedAt": 1796124134000
@@ -2160,16 +2170,11 @@
       "id": "20261105-01",
       "month": "2026-11",
       "addedAt": 1793875570000
-    },
-    {
-      "id": "20261104-01",
-      "month": "2026-11",
-      "addedAt": 1793801898000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "d5fcbc6a887f6d8f",
-    "count": 91
+    "version": "30ac483475fc872f",
+    "count": 92
   }
 }
