@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T12:35:44Z",
-  "ref": "9090fd5b08423facc78522519057fcbd7c949501",
+  "generatedAt": "2026-12-01T11:22:14Z",
+  "ref": "31180a7bb6c16fc39bddff747d9c89b6f7d93dcc",
   "minAppVersion": 0,
-  "totalNotices": 119,
+  "totalNotices": 120,
   "categories": [
     {
       "name": "WBBPE",
@@ -141,7 +141,7 @@
     },
     {
       "name": "WBPSC",
-      "count": 14,
+      "count": 15,
       "sub": [
         {
           "name": "Recruitment",
@@ -164,6 +164,10 @@
           "count": 2
         },
         {
+          "name": "Exam Schedule",
+          "count": 2
+        },
+        {
           "name": "Application Extension",
           "count": 1
         },
@@ -172,11 +176,11 @@
           "count": 1
         },
         {
-          "name": "Document Verification",
+          "name": "Departmental Exam",
           "count": 1
         },
         {
-          "name": "Exam Schedule",
+          "name": "Document Verification",
           "count": 1
         },
         {
@@ -193,6 +197,10 @@
         },
         {
           "name": "Personality Test",
+          "count": 1
+        },
+        {
+          "name": "Promotion",
           "count": 1
         },
         {
@@ -1362,8 +1370,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "f6e0989ef373d7d3",
-      "count": 38,
+      "version": "b163416b7bc6fcd7",
+      "count": 39,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1437,12 +1445,15 @@
         "WBPSC": [
           "Admit Card",
           "Application Edit",
+          "Departmental Exam",
           "Document Verification",
           "Edit Window",
+          "Exam Schedule",
           "Examination",
           "Examination Schedule",
           "Judicial Service",
           "Personality Test",
+          "Promotion",
           "Recruitment",
           "Result",
           "WBCS",
@@ -1956,6 +1967,11 @@
   ],
   "recent": [
     {
+      "id": "20261128-01",
+      "month": "2026-11",
+      "addedAt": 1796124134000
+    },
+    {
       "id": "20261130-02",
       "month": "2026-11",
       "addedAt": 1796042144000
@@ -2149,11 +2165,6 @@
       "id": "20261104-01",
       "month": "2026-11",
       "addedAt": 1793801898000
-    },
-    {
-      "id": "20261103-01",
-      "month": "2026-11",
-      "addedAt": 1793706333000
     }
   ],
   "memoIndex": {
