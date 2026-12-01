@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T11:25:21Z",
-  "ref": "578886e189cdc558d58afe1b8124158ce9fcb9a3",
+  "generatedAt": "2026-12-01T11:26:27Z",
+  "ref": "5f5048aa1705c404b9cf7e125e70714a5b62e549",
   "minAppVersion": 0,
-  "totalNotices": 122,
+  "totalNotices": 123,
   "categories": [
     {
       "name": "WBBPE",
@@ -141,11 +141,11 @@
     },
     {
       "name": "WBPSC",
-      "count": 17,
+      "count": 18,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 10
+          "count": 11
         },
         {
           "name": "Examination",
@@ -168,6 +168,10 @@
           "count": 2
         },
         {
+          "name": "Government Jobs",
+          "count": 2
+        },
+        {
           "name": "Application Extension",
           "count": 1
         },
@@ -185,10 +189,6 @@
         },
         {
           "name": "Examination Schedule",
-          "count": 1
-        },
-        {
-          "name": "Government Jobs",
           "count": 1
         },
         {
@@ -1378,8 +1378,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "0cc3c583fc7b924e",
-      "count": 41,
+      "version": "4e0b3608de4a8ee6",
+      "count": 42,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1459,6 +1459,7 @@
           "Exam Schedule",
           "Examination",
           "Examination Schedule",
+          "Government Jobs",
           "Indicative Notice",
           "Judicial Service",
           "Medical",
@@ -1977,6 +1978,11 @@
   ],
   "recent": [
     {
+      "id": "20261130-05",
+      "month": "2026-11",
+      "addedAt": 1796124387000
+    },
+    {
       "id": "20261130-04",
       "month": "2026-11",
       "addedAt": 1796124321000
@@ -2170,16 +2176,11 @@
       "id": "20261105-03",
       "month": "2026-11",
       "addedAt": 1793880084000
-    },
-    {
-      "id": "20261105-02",
-      "month": "2026-11",
-      "addedAt": 1793876654000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "9e2bbdc6e9673042",
-    "count": 93
+    "version": "2798554f884c706b",
+    "count": 94
   }
 }
