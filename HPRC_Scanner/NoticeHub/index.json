@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T11:28:00Z",
-  "ref": "12ddd2ff68724d499c750e2faafb5c7f4f080a45",
+  "generatedAt": "2026-12-02T13:42:21Z",
+  "ref": "75688225bf24113eb37c6295a6a671e2e9baa5ed",
   "minAppVersion": 0,
-  "totalNotices": 124,
+  "totalNotices": 125,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 24,
+      "count": 25,
       "sub": [
         {
           "name": "Recruitment",
@@ -23,6 +23,10 @@
         },
         {
           "name": "Correction Window",
+          "count": 2
+        },
+        {
+          "name": "Tender",
           "count": 2
         },
         {
@@ -110,6 +114,14 @@
           "count": 1
         },
         {
+          "name": "Procurement",
+          "count": 1
+        },
+        {
+          "name": "Quotation",
+          "count": 1
+        },
+        {
           "name": "School Admission",
           "count": 1
         },
@@ -123,10 +135,6 @@
         },
         {
           "name": "Suspension of Classes",
-          "count": 1
-        },
-        {
-          "name": "Tender",
           "count": 1
         },
         {
@@ -1380,6 +1388,19 @@
   ],
   "months": [
     {
+      "month": "2026-12",
+      "path": "NoticeTexts/2026-12.json",
+      "version": "736f863f389fc3ef",
+      "count": 1,
+      "categories": {
+        "WBBPE": [
+          "Procurement",
+          "Quotation",
+          "Tender"
+        ]
+      }
+    },
+    {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
       "version": "55ec5d6826b80c29",
@@ -1983,6 +2004,11 @@
   ],
   "recent": [
     {
+      "id": "20261202-01",
+      "month": "2026-12",
+      "addedAt": 1796218940000
+    },
+    {
       "id": "20261130-06",
       "month": "2026-11",
       "addedAt": 1796124480000
@@ -2176,16 +2202,11 @@
       "id": "20241105-01",
       "month": "2024-11",
       "addedAt": 1793953092000
-    },
-    {
-      "id": "20261105-04",
-      "month": "2026-11",
-      "addedAt": 1793895133000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "3c2b8c0928e997c5",
-    "count": 95
+    "version": "4f194e619f9ec414",
+    "count": 96
   }
 }
