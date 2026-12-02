@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T18:10:46Z",
-  "ref": "dfceab2487df39734008d93b99613ba68bfe60db",
+  "generatedAt": "2026-12-02T18:14:11Z",
+  "ref": "f95129c7d7fae4e754478d2b8b709f6ef0b9c246",
   "minAppVersion": 0,
-  "totalNotices": 128,
+  "totalNotices": 129,
   "categories": [
     {
       "name": "WBBPE",
@@ -149,7 +149,7 @@
     },
     {
       "name": "WBPSC",
-      "count": 21,
+      "count": 22,
       "sub": [
         {
           "name": "Recruitment",
@@ -229,6 +229,10 @@
         },
         {
           "name": "Public Service",
+          "count": 1
+        },
+        {
+          "name": "Recruitment Notice",
           "count": 1
         },
         {
@@ -1416,8 +1420,8 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "3f48ccaa9f6459b7",
-      "count": 43,
+      "version": "2a9594a6179e35f7",
+      "count": 44,
       "categories": {
         "District Inspector of Schools": [
           "Awareness Campaign",
@@ -1503,6 +1507,7 @@
           "Personality Test",
           "Promotion",
           "Recruitment",
+          "Recruitment Notice",
           "Result",
           "WBCS",
           "WBJS"
@@ -2012,6 +2017,11 @@
   ],
   "recent": [
     {
+      "id": "20261130-07",
+      "month": "2026-11",
+      "addedAt": 1796235251000
+    },
+    {
       "id": "20261202-04",
       "month": "2026-12",
       "addedAt": 1796235046000
@@ -2205,16 +2215,11 @@
       "id": "20261107-02",
       "month": "2026-11",
       "addedAt": 1794057923000
-    },
-    {
-      "id": "20261107-01",
-      "month": "2026-11",
-      "addedAt": 1794033099000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "9203ebe1b353a628",
-    "count": 98
+    "version": "ca5e8bdf1a448af7",
+    "count": 99
   }
 }
