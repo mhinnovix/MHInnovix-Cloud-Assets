@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:45:26Z",
-  "ref": "4f262cc6ae4026f2437e8c70b25e1561ff7fd226",
+  "generatedAt": "2026-12-02T13:45:52Z",
+  "ref": "93b66d7dd3c8008605307a033f38b76bc798aeb0",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -336,15 +336,81 @@
       ]
     },
     {
-      "name": "Finance",
+      "name": "WBSSC",
       "count": 10,
       "sub": [
         {
-          "name": "Pay Revision",
-          "count": 3
+          "name": "Recruitment",
+          "count": 8
         },
         {
+          "name": "Examination",
+          "count": 2
+        },
+        {
+          "name": "Interview Schedule",
+          "count": 2
+        },
+        {
+          "name": "Cancellation",
+          "count": 1
+        },
+        {
+          "name": "Cancellation Notice",
+          "count": 1
+        },
+        {
+          "name": "Category Correction Notice",
+          "count": 1
+        },
+        {
+          "name": "Certificate Verification",
+          "count": 1
+        },
+        {
+          "name": "Counselling",
+          "count": 1
+        },
+        {
+          "name": "Document Verification",
+          "count": 1
+        },
+        {
+          "name": "Purba Bardhaman",
+          "count": 1
+        },
+        {
+          "name": "Revised Interview List",
+          "count": 1
+        },
+        {
+          "name": "SLST 2016",
+          "count": 1
+        },
+        {
+          "name": "SLST 2025",
+          "count": 1
+        },
+        {
+          "name": "TET 2011",
+          "count": 1
+        },
+        {
+          "name": "Vacancy List",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "count": 9,
+      "sub": [
+        {
           "name": "Deadline Extension",
+          "count": 2
+        },
+        {
+          "name": "Pay Revision",
           "count": 2
         },
         {
@@ -412,89 +478,19 @@
           "count": 1
         },
         {
-          "name": "ROPA 2019",
-          "count": 1
-        },
-        {
           "name": "Service Clarification",
-          "count": 1
-        },
-        {
-          "name": "Service Rules",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBSSC",
-      "count": 10,
-      "sub": [
-        {
-          "name": "Recruitment",
-          "count": 8
-        },
-        {
-          "name": "Examination",
-          "count": 2
-        },
-        {
-          "name": "Interview Schedule",
-          "count": 2
-        },
-        {
-          "name": "Cancellation",
-          "count": 1
-        },
-        {
-          "name": "Cancellation Notice",
-          "count": 1
-        },
-        {
-          "name": "Category Correction Notice",
-          "count": 1
-        },
-        {
-          "name": "Certificate Verification",
-          "count": 1
-        },
-        {
-          "name": "Counselling",
-          "count": 1
-        },
-        {
-          "name": "Document Verification",
-          "count": 1
-        },
-        {
-          "name": "Purba Bardhaman",
-          "count": 1
-        },
-        {
-          "name": "Revised Interview List",
-          "count": 1
-        },
-        {
-          "name": "SLST 2016",
-          "count": 1
-        },
-        {
-          "name": "SLST 2025",
-          "count": 1
-        },
-        {
-          "name": "TET 2011",
-          "count": 1
-        },
-        {
-          "name": "Vacancy List",
           "count": 1
         }
       ]
     },
     {
       "name": "Finance Department",
-      "count": 6,
+      "count": 7,
       "sub": [
+        {
+          "name": "Pay Revision",
+          "count": 3
+        },
         {
           "name": "Employee Welfare",
           "count": 2
@@ -504,7 +500,7 @@
           "count": 2
         },
         {
-          "name": "Pay Revision",
+          "name": "Service Rules",
           "count": 2
         },
         {
@@ -540,7 +536,7 @@
           "count": 1
         },
         {
-          "name": "Service Rules",
+          "name": "ROPA 2019",
           "count": 1
         },
         {
@@ -1979,10 +1975,10 @@
     {
       "month": "2019-12",
       "path": "NoticeTexts/2019-12.json",
-      "version": "cb514e53f793a52f",
+      "version": "3b4266abbc9bbbf9",
       "count": 1,
       "categories": {
-        "Finance": [
+        "Finance Department": [
           "Pay Revision",
           "ROPA 2019",
           "Service Rules"
