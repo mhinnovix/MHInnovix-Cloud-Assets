@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:47:56Z",
-  "ref": "7d08576210b385efcc6d4f1b31c9ca9fabae38a2",
+  "generatedAt": "2026-12-02T13:48:22Z",
+  "ref": "87a0332c8a441201282c3635a34b4978bd1d7508",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -243,7 +243,7 @@
     },
     {
       "name": "Finance Department",
-      "count": 11,
+      "count": 12,
       "sub": [
         {
           "name": "Pay Revision",
@@ -275,6 +275,10 @@
         },
         {
           "name": "Budget Allocation",
+          "count": 1
+        },
+        {
+          "name": "Clerical Cadre",
           "count": 1
         },
         {
@@ -318,6 +322,10 @@
           "count": 1
         },
         {
+          "name": "Promotion Rules",
+          "count": 1
+        },
+        {
           "name": "ROPA",
           "count": 1
         },
@@ -327,6 +335,10 @@
         },
         {
           "name": "ROPA 2019",
+          "count": 1
+        },
+        {
+          "name": "Service Clarification",
           "count": 1
         },
         {
@@ -611,7 +623,7 @@
     },
     {
       "name": "Finance",
-      "count": 5,
+      "count": 4,
       "sub": [
         {
           "name": "Ad-hoc Bonus",
@@ -619,10 +631,6 @@
         },
         {
           "name": "Bonus / Ex-gratia",
-          "count": 1
-        },
-        {
-          "name": "Clerical Cadre",
           "count": 1
         },
         {
@@ -643,14 +651,6 @@
         },
         {
           "name": "Physical Education Teachers",
-          "count": 1
-        },
-        {
-          "name": "Promotion Rules",
-          "count": 1
-        },
-        {
-          "name": "Service Clarification",
           "count": 1
         }
       ]
@@ -1532,7 +1532,7 @@
     {
       "month": "2026-10",
       "path": "NoticeTexts/2026-10.json",
-      "version": "b73e0b132e1b49ee",
+      "version": "849232898d419f41",
       "count": 18,
       "categories": {
         "D.El.Ed Admission": [
@@ -1543,16 +1543,14 @@
           "Administrative Order",
           "Appointments"
         ],
-        "Finance": [
-          "Clerical Cadre",
-          "Promotion Rules",
-          "Service Clarification"
-        ],
         "Finance Department": [
+          "Clerical Cadre",
           "Deadline Extension",
           "Employee Welfare",
           "Government Order",
-          "Health Scheme"
+          "Health Scheme",
+          "Promotion Rules",
+          "Service Clarification"
         ],
         "PBSSM": [
           "Inclusive Education",
