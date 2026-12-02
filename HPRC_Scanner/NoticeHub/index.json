@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T18:09:39Z",
-  "ref": "a980ff42c41a25d36ff15862a35c1743e412cfcc",
+  "generatedAt": "2026-12-02T18:10:46Z",
+  "ref": "dfceab2487df39734008d93b99613ba68bfe60db",
   "minAppVersion": 0,
-  "totalNotices": 127,
+  "totalNotices": 128,
   "categories": [
     {
       "name": "WBBPE",
@@ -149,15 +149,15 @@
     },
     {
       "name": "WBPSC",
-      "count": 20,
+      "count": 21,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 12
+          "count": 13
         },
         {
           "name": "Examination",
-          "count": 5
+          "count": 6
         },
         {
           "name": "Admit Card",
@@ -225,6 +225,10 @@
         },
         {
           "name": "Promotion",
+          "count": 1
+        },
+        {
+          "name": "Public Service",
           "count": 1
         },
         {
@@ -1388,8 +1392,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "b328b687ce0c86f8",
-      "count": 3,
+      "version": "7c06f70446ae0592",
+      "count": 4,
       "categories": {
         "Finance Department": [
           "Financial Guidelines",
@@ -1402,6 +1406,9 @@
           "Tender"
         ],
         "WBPSC": [
+          "Examination",
+          "Public Service",
+          "Recruitment",
           "Syllabus"
         ]
       }
@@ -2005,6 +2012,11 @@
   ],
   "recent": [
     {
+      "id": "20261202-04",
+      "month": "2026-12",
+      "addedAt": 1796235046000
+    },
+    {
       "id": "20261202-03",
       "month": "2026-12",
       "addedAt": 1796234979000
@@ -2198,16 +2210,11 @@
       "id": "20261107-01",
       "month": "2026-11",
       "addedAt": 1794033099000
-    },
-    {
-      "id": "20261106-02",
-      "month": "2026-11",
-      "addedAt": 1793980486000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "2d3271e69a1f4a19",
-    "count": 97
+    "version": "9203ebe1b353a628",
+    "count": 98
   }
 }
