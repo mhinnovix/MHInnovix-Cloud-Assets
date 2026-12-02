@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:49:12Z",
-  "ref": "4e412301e0bdf1702576341ed52c14887114c83d",
+  "generatedAt": "2026-12-02T13:49:44Z",
+  "ref": "e87cf90f91dc9015c229b50b5c63cf5239f578ea",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -243,11 +243,15 @@
     },
     {
       "name": "Finance Department",
-      "count": 14,
+      "count": 16,
       "sub": [
         {
           "name": "Pay Revision",
           "count": 5
+        },
+        {
+          "name": "Employee Welfare",
+          "count": 3
         },
         {
           "name": "Health Scheme",
@@ -258,12 +262,12 @@
           "count": 2
         },
         {
-          "name": "Employee Welfare",
+          "name": "Service Rules",
           "count": 2
         },
         {
-          "name": "Service Rules",
-          "count": 2
+          "name": "Ad-hoc Bonus",
+          "count": 1
         },
         {
           "name": "Allowance",
@@ -271,6 +275,10 @@
         },
         {
           "name": "Allowance Rules",
+          "count": 1
+        },
+        {
+          "name": "Bonus / Ex-gratia",
           "count": 1
         },
         {
@@ -311,6 +319,10 @@
         },
         {
           "name": "Government Order",
+          "count": 1
+        },
+        {
+          "name": "Grant Order",
           "count": 1
         },
         {
@@ -819,28 +831,6 @@
         },
         {
           "name": "Student Profile Creation",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Ad-hoc Bonus",
-          "count": 1
-        },
-        {
-          "name": "Bonus / Ex-gratia",
-          "count": 1
-        },
-        {
-          "name": "Employee Welfare",
-          "count": 1
-        },
-        {
-          "name": "Grant Order",
           "count": 1
         }
       ]
@@ -1923,13 +1913,11 @@
     {
       "month": "2022-04",
       "path": "NoticeTexts/2022-04.json",
-      "version": "e5147ac47a0e32eb",
+      "version": "10ab2648b04869ed",
       "count": 2,
       "categories": {
-        "Finance": [
-          "Bonus / Ex-gratia"
-        ],
         "Finance Department": [
+          "Bonus / Ex-gratia",
           "Pay Scale",
           "Physical Education Teachers"
         ]
@@ -1938,10 +1926,10 @@
     {
       "month": "2021-05",
       "path": "NoticeTexts/2021-05.json",
-      "version": "229e51ac58b02e21",
+      "version": "ac943446e4a2d303",
       "count": 1,
       "categories": {
-        "Finance": [
+        "Finance Department": [
           "Ad-hoc Bonus",
           "Employee Welfare",
           "Grant Order"
