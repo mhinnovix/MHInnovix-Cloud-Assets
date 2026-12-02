@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:47:00Z",
-  "ref": "3051e67441c012fbb8d7f37ae2813fe71705fc90",
+  "generatedAt": "2026-12-02T13:47:30Z",
+  "ref": "29dbd47ddb20deb85af90e97e1ff3897749ceaa3",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -336,6 +336,100 @@
       ]
     },
     {
+      "name": "Finance Department",
+      "count": 10,
+      "sub": [
+        {
+          "name": "Pay Revision",
+          "count": 4
+        },
+        {
+          "name": "Employee Welfare",
+          "count": 2
+        },
+        {
+          "name": "Health Scheme",
+          "count": 2
+        },
+        {
+          "name": "Service Rules",
+          "count": 2
+        },
+        {
+          "name": "Allowance",
+          "count": 1
+        },
+        {
+          "name": "Allowance Rules",
+          "count": 1
+        },
+        {
+          "name": "Budget Allocation",
+          "count": 1
+        },
+        {
+          "name": "DA Arrears",
+          "count": 1
+        },
+        {
+          "name": "Deadline Extension",
+          "count": 1
+        },
+        {
+          "name": "DPSC Staff",
+          "count": 1
+        },
+        {
+          "name": "Examination Fee Exemption",
+          "count": 1
+        },
+        {
+          "name": "Finance Order",
+          "count": 1
+        },
+        {
+          "name": "Financial Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Fund Release",
+          "count": 1
+        },
+        {
+          "name": "GeM Portal",
+          "count": 1
+        },
+        {
+          "name": "Government Order",
+          "count": 1
+        },
+        {
+          "name": "Insurance Services",
+          "count": 1
+        },
+        {
+          "name": "Pension Order",
+          "count": 1
+        },
+        {
+          "name": "ROPA",
+          "count": 1
+        },
+        {
+          "name": "ROPA 2009",
+          "count": 1
+        },
+        {
+          "name": "ROPA 2019",
+          "count": 1
+        },
+        {
+          "name": "WBHS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "WBSSC",
       "count": 10,
       "sub": [
@@ -402,90 +496,8 @@
       ]
     },
     {
-      "name": "Finance Department",
-      "count": 9,
-      "sub": [
-        {
-          "name": "Pay Revision",
-          "count": 4
-        },
-        {
-          "name": "Employee Welfare",
-          "count": 2
-        },
-        {
-          "name": "Health Scheme",
-          "count": 2
-        },
-        {
-          "name": "Service Rules",
-          "count": 2
-        },
-        {
-          "name": "Allowance",
-          "count": 1
-        },
-        {
-          "name": "Allowance Rules",
-          "count": 1
-        },
-        {
-          "name": "DA Arrears",
-          "count": 1
-        },
-        {
-          "name": "Deadline Extension",
-          "count": 1
-        },
-        {
-          "name": "DPSC Staff",
-          "count": 1
-        },
-        {
-          "name": "Examination Fee Exemption",
-          "count": 1
-        },
-        {
-          "name": "Financial Guidelines",
-          "count": 1
-        },
-        {
-          "name": "GeM Portal",
-          "count": 1
-        },
-        {
-          "name": "Government Order",
-          "count": 1
-        },
-        {
-          "name": "Insurance Services",
-          "count": 1
-        },
-        {
-          "name": "Pension Order",
-          "count": 1
-        },
-        {
-          "name": "ROPA",
-          "count": 1
-        },
-        {
-          "name": "ROPA 2009",
-          "count": 1
-        },
-        {
-          "name": "ROPA 2019",
-          "count": 1
-        },
-        {
-          "name": "WBHS",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Finance",
-      "count": 7,
+      "count": 6,
       "sub": [
         {
           "name": "Ad-hoc Bonus",
@@ -493,10 +505,6 @@
         },
         {
           "name": "Bonus / Ex-gratia",
-          "count": 1
-        },
-        {
-          "name": "Budget Allocation",
           "count": 1
         },
         {
@@ -509,14 +517,6 @@
         },
         {
           "name": "Employee Welfare",
-          "count": 1
-        },
-        {
-          "name": "Finance Order",
-          "count": 1
-        },
-        {
-          "name": "Fund Release",
           "count": 1
         },
         {
@@ -1428,7 +1428,7 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "28de61627829b3d9",
+      "version": "3f48ccaa9f6459b7",
       "count": 43,
       "categories": {
         "District Inspector of Schools": [
@@ -1436,16 +1436,14 @@
           "Child Welfare",
           "North 24 Paraganas"
         ],
-        "Finance": [
-          "Budget Allocation",
-          "Finance Order",
-          "Fund Release"
-        ],
         "Finance Department": [
+          "Budget Allocation",
           "DA Arrears",
           "Deadline Extension",
           "Employee Welfare",
           "Examination Fee Exemption",
+          "Finance Order",
+          "Fund Release",
           "Health Scheme",
           "Pension Order",
           "WBHS"
