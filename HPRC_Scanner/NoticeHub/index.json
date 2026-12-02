@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:47:30Z",
-  "ref": "29dbd47ddb20deb85af90e97e1ff3897749ceaa3",
+  "generatedAt": "2026-12-02T13:47:56Z",
+  "ref": "7d08576210b385efcc6d4f1b31c9ca9fabae38a2",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -242,6 +242,100 @@
       ]
     },
     {
+      "name": "Finance Department",
+      "count": 11,
+      "sub": [
+        {
+          "name": "Pay Revision",
+          "count": 4
+        },
+        {
+          "name": "Health Scheme",
+          "count": 3
+        },
+        {
+          "name": "Deadline Extension",
+          "count": 2
+        },
+        {
+          "name": "Employee Welfare",
+          "count": 2
+        },
+        {
+          "name": "Service Rules",
+          "count": 2
+        },
+        {
+          "name": "Allowance",
+          "count": 1
+        },
+        {
+          "name": "Allowance Rules",
+          "count": 1
+        },
+        {
+          "name": "Budget Allocation",
+          "count": 1
+        },
+        {
+          "name": "DA Arrears",
+          "count": 1
+        },
+        {
+          "name": "DPSC Staff",
+          "count": 1
+        },
+        {
+          "name": "Examination Fee Exemption",
+          "count": 1
+        },
+        {
+          "name": "Finance Order",
+          "count": 1
+        },
+        {
+          "name": "Financial Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Fund Release",
+          "count": 1
+        },
+        {
+          "name": "GeM Portal",
+          "count": 1
+        },
+        {
+          "name": "Government Order",
+          "count": 1
+        },
+        {
+          "name": "Insurance Services",
+          "count": 1
+        },
+        {
+          "name": "Pension Order",
+          "count": 1
+        },
+        {
+          "name": "ROPA",
+          "count": 1
+        },
+        {
+          "name": "ROPA 2009",
+          "count": 1
+        },
+        {
+          "name": "ROPA 2019",
+          "count": 1
+        },
+        {
+          "name": "WBHS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "School Education Department",
       "count": 11,
       "sub": [
@@ -336,100 +430,6 @@
       ]
     },
     {
-      "name": "Finance Department",
-      "count": 10,
-      "sub": [
-        {
-          "name": "Pay Revision",
-          "count": 4
-        },
-        {
-          "name": "Employee Welfare",
-          "count": 2
-        },
-        {
-          "name": "Health Scheme",
-          "count": 2
-        },
-        {
-          "name": "Service Rules",
-          "count": 2
-        },
-        {
-          "name": "Allowance",
-          "count": 1
-        },
-        {
-          "name": "Allowance Rules",
-          "count": 1
-        },
-        {
-          "name": "Budget Allocation",
-          "count": 1
-        },
-        {
-          "name": "DA Arrears",
-          "count": 1
-        },
-        {
-          "name": "Deadline Extension",
-          "count": 1
-        },
-        {
-          "name": "DPSC Staff",
-          "count": 1
-        },
-        {
-          "name": "Examination Fee Exemption",
-          "count": 1
-        },
-        {
-          "name": "Finance Order",
-          "count": 1
-        },
-        {
-          "name": "Financial Guidelines",
-          "count": 1
-        },
-        {
-          "name": "Fund Release",
-          "count": 1
-        },
-        {
-          "name": "GeM Portal",
-          "count": 1
-        },
-        {
-          "name": "Government Order",
-          "count": 1
-        },
-        {
-          "name": "Insurance Services",
-          "count": 1
-        },
-        {
-          "name": "Pension Order",
-          "count": 1
-        },
-        {
-          "name": "ROPA",
-          "count": 1
-        },
-        {
-          "name": "ROPA 2009",
-          "count": 1
-        },
-        {
-          "name": "ROPA 2019",
-          "count": 1
-        },
-        {
-          "name": "WBHS",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "WBSSC",
       "count": 10,
       "sub": [
@@ -491,60 +491,6 @@
         },
         {
           "name": "Vacancy List",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance",
-      "count": 6,
-      "sub": [
-        {
-          "name": "Ad-hoc Bonus",
-          "count": 1
-        },
-        {
-          "name": "Bonus / Ex-gratia",
-          "count": 1
-        },
-        {
-          "name": "Clerical Cadre",
-          "count": 1
-        },
-        {
-          "name": "Deadline Extension",
-          "count": 1
-        },
-        {
-          "name": "Employee Welfare",
-          "count": 1
-        },
-        {
-          "name": "Grant Order",
-          "count": 1
-        },
-        {
-          "name": "Health Scheme",
-          "count": 1
-        },
-        {
-          "name": "Pay Revision",
-          "count": 1
-        },
-        {
-          "name": "Pay Scale",
-          "count": 1
-        },
-        {
-          "name": "Physical Education Teachers",
-          "count": 1
-        },
-        {
-          "name": "Promotion Rules",
-          "count": 1
-        },
-        {
-          "name": "Service Clarification",
           "count": 1
         }
       ]
@@ -659,6 +605,52 @@
         },
         {
           "name": "On-Duty Status",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "count": 5,
+      "sub": [
+        {
+          "name": "Ad-hoc Bonus",
+          "count": 1
+        },
+        {
+          "name": "Bonus / Ex-gratia",
+          "count": 1
+        },
+        {
+          "name": "Clerical Cadre",
+          "count": 1
+        },
+        {
+          "name": "Employee Welfare",
+          "count": 1
+        },
+        {
+          "name": "Grant Order",
+          "count": 1
+        },
+        {
+          "name": "Pay Revision",
+          "count": 1
+        },
+        {
+          "name": "Pay Scale",
+          "count": 1
+        },
+        {
+          "name": "Physical Education Teachers",
+          "count": 1
+        },
+        {
+          "name": "Promotion Rules",
+          "count": 1
+        },
+        {
+          "name": "Service Clarification",
           "count": 1
         }
       ]
@@ -1540,7 +1532,7 @@
     {
       "month": "2026-10",
       "path": "NoticeTexts/2026-10.json",
-      "version": "442853306940738a",
+      "version": "b73e0b132e1b49ee",
       "count": 18,
       "categories": {
         "D.El.Ed Admission": [
@@ -1553,12 +1545,11 @@
         ],
         "Finance": [
           "Clerical Cadre",
-          "Deadline Extension",
-          "Health Scheme",
           "Promotion Rules",
           "Service Clarification"
         ],
         "Finance Department": [
+          "Deadline Extension",
           "Employee Welfare",
           "Government Order",
           "Health Scheme"
