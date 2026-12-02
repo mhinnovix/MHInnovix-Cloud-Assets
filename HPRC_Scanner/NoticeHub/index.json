@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:48:46Z",
-  "ref": "a4a4a76ea7afad6a13e02e55f0f6ba5c0af14151",
+  "generatedAt": "2026-12-02T13:49:12Z",
+  "ref": "4e412301e0bdf1702576341ed52c14887114c83d",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -243,7 +243,7 @@
     },
     {
       "name": "Finance Department",
-      "count": 13,
+      "count": 14,
       "sub": [
         {
           "name": "Pay Revision",
@@ -318,7 +318,15 @@
           "count": 1
         },
         {
+          "name": "Pay Scale",
+          "count": 1
+        },
+        {
           "name": "Pension Order",
+          "count": 1
+        },
+        {
+          "name": "Physical Education Teachers",
           "count": 1
         },
         {
@@ -706,36 +714,6 @@
       ]
     },
     {
-      "name": "Finance",
-      "count": 3,
-      "sub": [
-        {
-          "name": "Ad-hoc Bonus",
-          "count": 1
-        },
-        {
-          "name": "Bonus / Ex-gratia",
-          "count": 1
-        },
-        {
-          "name": "Employee Welfare",
-          "count": 1
-        },
-        {
-          "name": "Grant Order",
-          "count": 1
-        },
-        {
-          "name": "Pay Scale",
-          "count": 1
-        },
-        {
-          "name": "Physical Education Teachers",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Category Update",
       "count": 2,
       "sub": [
@@ -841,6 +819,28 @@
         },
         {
           "name": "Student Profile Creation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "count": 2,
+      "sub": [
+        {
+          "name": "Ad-hoc Bonus",
+          "count": 1
+        },
+        {
+          "name": "Bonus / Ex-gratia",
+          "count": 1
+        },
+        {
+          "name": "Employee Welfare",
+          "count": 1
+        },
+        {
+          "name": "Grant Order",
           "count": 1
         }
       ]
@@ -1923,11 +1923,13 @@
     {
       "month": "2022-04",
       "path": "NoticeTexts/2022-04.json",
-      "version": "11a503f116921436",
+      "version": "e5147ac47a0e32eb",
       "count": 2,
       "categories": {
         "Finance": [
-          "Bonus / Ex-gratia",
+          "Bonus / Ex-gratia"
+        ],
+        "Finance Department": [
           "Pay Scale",
           "Physical Education Teachers"
         ]
