@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:45:52Z",
-  "ref": "93b66d7dd3c8008605307a033f38b76bc798aeb0",
+  "generatedAt": "2026-12-02T13:46:36Z",
+  "ref": "32fbb5477973aea214895ba0e20a411b1fb17f78",
   "minAppVersion": 0,
   "totalNotices": 126,
   "categories": [
@@ -403,22 +403,14 @@
     },
     {
       "name": "Finance",
-      "count": 9,
+      "count": 8,
       "sub": [
         {
           "name": "Deadline Extension",
           "count": 2
         },
         {
-          "name": "Pay Revision",
-          "count": 2
-        },
-        {
           "name": "Ad-hoc Bonus",
-          "count": 1
-        },
-        {
-          "name": "Allowance",
           "count": 1
         },
         {
@@ -435,10 +427,6 @@
         },
         {
           "name": "DA Arrears",
-          "count": 1
-        },
-        {
-          "name": "DPSC Staff",
           "count": 1
         },
         {
@@ -459,6 +447,10 @@
         },
         {
           "name": "Health Scheme",
+          "count": 1
+        },
+        {
+          "name": "Pay Revision",
           "count": 1
         },
         {
@@ -485,11 +477,11 @@
     },
     {
       "name": "Finance Department",
-      "count": 7,
+      "count": 8,
       "sub": [
         {
           "name": "Pay Revision",
-          "count": 3
+          "count": 4
         },
         {
           "name": "Employee Welfare",
@@ -504,7 +496,15 @@
           "count": 2
         },
         {
+          "name": "Allowance",
+          "count": 1
+        },
+        {
           "name": "Allowance Rules",
+          "count": 1
+        },
+        {
+          "name": "DPSC Staff",
           "count": 1
         },
         {
@@ -1962,10 +1962,10 @@
     {
       "month": "2021-01",
       "path": "NoticeTexts/2021-01.json",
-      "version": "bcfdaf0ec934993d",
+      "version": "57734a7b81dcfbed",
       "count": 1,
       "categories": {
-        "Finance": [
+        "Finance Department": [
           "Allowance",
           "DPSC Staff",
           "Pay Revision"
