@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:42:21Z",
-  "ref": "75688225bf24113eb37c6295a6a671e2e9baa5ed",
+  "generatedAt": "2026-12-02T13:44:19Z",
+  "ref": "eb0fc8c6ace68e50ddc7d9ab1b03676ab6f40cf9",
   "minAppVersion": 0,
-  "totalNotices": 125,
+  "totalNotices": 126,
   "categories": [
     {
       "name": "WBBPE",
@@ -618,6 +618,44 @@
       ]
     },
     {
+      "name": "Finance Department",
+      "count": 4,
+      "sub": [
+        {
+          "name": "Employee Welfare",
+          "count": 2
+        },
+        {
+          "name": "Health Scheme",
+          "count": 2
+        },
+        {
+          "name": "Examination Fee Exemption",
+          "count": 1
+        },
+        {
+          "name": "Financial Guidelines",
+          "count": 1
+        },
+        {
+          "name": "GeM Portal",
+          "count": 1
+        },
+        {
+          "name": "Government Order",
+          "count": 1
+        },
+        {
+          "name": "Insurance Services",
+          "count": 1
+        },
+        {
+          "name": "WBHS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Samagra Shiksha Mission",
       "count": 4,
       "sub": [
@@ -697,32 +735,6 @@
         },
         {
           "name": "Vacancy Notice",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance Department",
-      "count": 3,
-      "sub": [
-        {
-          "name": "Employee Welfare",
-          "count": 2
-        },
-        {
-          "name": "Health Scheme",
-          "count": 2
-        },
-        {
-          "name": "Examination Fee Exemption",
-          "count": 1
-        },
-        {
-          "name": "Government Order",
-          "count": 1
-        },
-        {
-          "name": "WBHS",
           "count": 1
         }
       ]
@@ -1390,9 +1402,14 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "736f863f389fc3ef",
-      "count": 1,
+      "version": "0766888651541467",
+      "count": 2,
       "categories": {
+        "Finance Department": [
+          "Financial Guidelines",
+          "GeM Portal",
+          "Insurance Services"
+        ],
         "WBBPE": [
           "Procurement",
           "Quotation",
@@ -2004,6 +2021,11 @@
   ],
   "recent": [
     {
+      "id": "20261202-02",
+      "month": "2026-12",
+      "addedAt": 1796219059000
+    },
+    {
       "id": "20261202-01",
       "month": "2026-12",
       "addedAt": 1796218940000
@@ -2197,16 +2219,11 @@
       "id": "20261106-01",
       "month": "2026-11",
       "addedAt": 1793968566000
-    },
-    {
-      "id": "20241105-01",
-      "month": "2024-11",
-      "addedAt": 1793953092000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "4f194e619f9ec414",
-    "count": 96
+    "version": "2d3271e69a1f4a19",
+    "count": 97
   }
 }
