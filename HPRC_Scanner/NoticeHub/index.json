@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T18:14:11Z",
-  "ref": "f95129c7d7fae4e754478d2b8b709f6ef0b9c246",
+  "generatedAt": "2026-12-03T14:31:46Z",
+  "ref": "5b1239f711d91f6afd4bab718034a4c3e9db3217",
   "minAppVersion": 0,
-  "totalNotices": 129,
+  "totalNotices": 130,
   "categories": [
     {
       "name": "WBBPE",
@@ -251,7 +251,7 @@
     },
     {
       "name": "Finance Department",
-      "count": 16,
+      "count": 17,
       "sub": [
         {
           "name": "Pay Revision",
@@ -331,6 +331,10 @@
         },
         {
           "name": "Grant Order",
+          "count": 1
+        },
+        {
+          "name": "Holiday List",
           "count": 1
         },
         {
@@ -1396,12 +1400,13 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "7c06f70446ae0592",
-      "count": 4,
+      "version": "8524c5f30dc107f2",
+      "count": 5,
       "categories": {
         "Finance Department": [
           "Financial Guidelines",
           "GeM Portal",
+          "Holiday List",
           "Insurance Services"
         ],
         "WBBPE": [
@@ -2017,6 +2022,11 @@
   ],
   "recent": [
     {
+      "id": "20261203-01",
+      "month": "2026-12",
+      "addedAt": 1796308305000
+    },
+    {
       "id": "20261130-07",
       "month": "2026-11",
       "addedAt": 1796235251000
@@ -2210,16 +2220,11 @@
       "id": "20261107-03",
       "month": "2026-11",
       "addedAt": 1794168963000
-    },
-    {
-      "id": "20261107-02",
-      "month": "2026-11",
-      "addedAt": 1794057923000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "ca5e8bdf1a448af7",
-    "count": 99
+    "version": "b31de2758a1a58e5",
+    "count": 100
   }
 }
