@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T14:31:46Z",
-  "ref": "5b1239f711d91f6afd4bab718034a4c3e9db3217",
+  "generatedAt": "2026-12-04T16:07:57Z",
+  "ref": "16c689f2e4967fea560e78a931913e0a1186e65b",
   "minAppVersion": 0,
-  "totalNotices": 130,
+  "totalNotices": 131,
   "categories": [
     {
       "name": "WBBPE",
@@ -475,11 +475,15 @@
     },
     {
       "name": "WBSSC",
-      "count": 10,
+      "count": 11,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 8
+          "count": 9
+        },
+        {
+          "name": "Counselling",
+          "count": 2
         },
         {
           "name": "Examination",
@@ -503,10 +507,6 @@
         },
         {
           "name": "Certificate Verification",
-          "count": 1
-        },
-        {
-          "name": "Counselling",
           "count": 1
         },
         {
@@ -1400,8 +1400,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "8524c5f30dc107f2",
-      "count": 5,
+      "version": "c1ba669a4be31d47",
+      "count": 6,
       "categories": {
         "Finance Department": [
           "Financial Guidelines",
@@ -1419,6 +1419,10 @@
           "Public Service",
           "Recruitment",
           "Syllabus"
+        ],
+        "WBSSC": [
+          "Counselling",
+          "Recruitment"
         ]
       }
     },
@@ -2022,6 +2026,11 @@
   ],
   "recent": [
     {
+      "id": "20261204-01",
+      "month": "2026-12",
+      "addedAt": 1796400477000
+    },
+    {
       "id": "20261203-01",
       "month": "2026-12",
       "addedAt": 1796308305000
@@ -2215,16 +2224,11 @@
       "id": "20261110-01",
       "month": "2026-11",
       "addedAt": 1794320035000
-    },
-    {
-      "id": "20261107-03",
-      "month": "2026-11",
-      "addedAt": 1794168963000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "b31de2758a1a58e5",
-    "count": 100
+    "version": "5ec2f9534114a88b",
+    "count": 101
   }
 }
