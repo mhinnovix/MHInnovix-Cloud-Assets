@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T16:09:42Z",
-  "ref": "267ad939afef7983502ede21ab064f5bb5edde05",
+  "generatedAt": "2026-12-04T16:10:47Z",
+  "ref": "21d43898703d75b0efcde3d2492a188ee957044d",
   "minAppVersion": 0,
-  "totalNotices": 132,
+  "totalNotices": 133,
   "categories": [
     {
       "name": "WBBPE",
@@ -149,7 +149,7 @@
     },
     {
       "name": "WBPSC",
-      "count": 22,
+      "count": 23,
       "sub": [
         {
           "name": "Recruitment",
@@ -158,6 +158,10 @@
         {
           "name": "Examination",
           "count": 6
+        },
+        {
+          "name": "Syllabus",
+          "count": 3
         },
         {
           "name": "Admit Card",
@@ -177,10 +181,6 @@
         },
         {
           "name": "Government Jobs",
-          "count": 2
-        },
-        {
-          "name": "Syllabus",
           "count": 2
         },
         {
@@ -1418,8 +1418,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "b46dcc428fdfaf5f",
-      "count": 7,
+      "version": "0567addb93c183b8",
+      "count": 8,
       "categories": {
         "Finance": [
           "Bid Evaluation",
@@ -2049,6 +2049,11 @@
   ],
   "recent": [
     {
+      "id": "20261202-05",
+      "month": "2026-12",
+      "addedAt": 1796400647000
+    },
+    {
       "id": "20261201-01",
       "month": "2026-12",
       "addedAt": 1796400581000
@@ -2242,16 +2247,11 @@
       "id": "20261113-01",
       "month": "2026-11",
       "addedAt": 1794661759000
-    },
-    {
-      "id": "20261111-01",
-      "month": "2026-11",
-      "addedAt": 1794508808000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "68355188c2683175",
-    "count": 102
+    "version": "e6665e7b9d8b1d09",
+    "count": 103
   }
 }
