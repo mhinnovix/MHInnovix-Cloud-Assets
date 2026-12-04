@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T16:10:47Z",
-  "ref": "21d43898703d75b0efcde3d2492a188ee957044d",
+  "generatedAt": "2026-12-04T16:12:19Z",
+  "ref": "373b059ca3a924690063c53fae2eb9fbb1dac5ca",
   "minAppVersion": 0,
-  "totalNotices": 133,
+  "totalNotices": 134,
   "categories": [
     {
       "name": "WBBPE",
@@ -380,6 +380,76 @@
       ]
     },
     {
+      "name": "WBSSC",
+      "count": 12,
+      "sub": [
+        {
+          "name": "Recruitment",
+          "count": 10
+        },
+        {
+          "name": "Counselling",
+          "count": 2
+        },
+        {
+          "name": "Examination",
+          "count": 2
+        },
+        {
+          "name": "Interview Schedule",
+          "count": 2
+        },
+        {
+          "name": "Cancellation",
+          "count": 1
+        },
+        {
+          "name": "Cancellation Notice",
+          "count": 1
+        },
+        {
+          "name": "Category Correction Notice",
+          "count": 1
+        },
+        {
+          "name": "Certificate Verification",
+          "count": 1
+        },
+        {
+          "name": "Document Verification",
+          "count": 1
+        },
+        {
+          "name": "Merit List",
+          "count": 1
+        },
+        {
+          "name": "Purba Bardhaman",
+          "count": 1
+        },
+        {
+          "name": "Revised Interview List",
+          "count": 1
+        },
+        {
+          "name": "SLST 2016",
+          "count": 1
+        },
+        {
+          "name": "SLST 2025",
+          "count": 1
+        },
+        {
+          "name": "TET 2011",
+          "count": 1
+        },
+        {
+          "name": "Vacancy List",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "School Education Department",
       "count": 11,
       "sub": [
@@ -469,72 +539,6 @@
         },
         {
           "name": "Zero-Enrolment Schools",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBSSC",
-      "count": 11,
-      "sub": [
-        {
-          "name": "Recruitment",
-          "count": 9
-        },
-        {
-          "name": "Counselling",
-          "count": 2
-        },
-        {
-          "name": "Examination",
-          "count": 2
-        },
-        {
-          "name": "Interview Schedule",
-          "count": 2
-        },
-        {
-          "name": "Cancellation",
-          "count": 1
-        },
-        {
-          "name": "Cancellation Notice",
-          "count": 1
-        },
-        {
-          "name": "Category Correction Notice",
-          "count": 1
-        },
-        {
-          "name": "Certificate Verification",
-          "count": 1
-        },
-        {
-          "name": "Document Verification",
-          "count": 1
-        },
-        {
-          "name": "Purba Bardhaman",
-          "count": 1
-        },
-        {
-          "name": "Revised Interview List",
-          "count": 1
-        },
-        {
-          "name": "SLST 2016",
-          "count": 1
-        },
-        {
-          "name": "SLST 2025",
-          "count": 1
-        },
-        {
-          "name": "TET 2011",
-          "count": 1
-        },
-        {
-          "name": "Vacancy List",
           "count": 1
         }
       ]
@@ -1418,8 +1422,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "0567addb93c183b8",
-      "count": 8,
+      "version": "d53735c825d527bd",
+      "count": 9,
       "categories": {
         "Finance": [
           "Bid Evaluation",
@@ -1445,6 +1449,7 @@
         ],
         "WBSSC": [
           "Counselling",
+          "Merit List",
           "Recruitment"
         ]
       }
@@ -2049,6 +2054,11 @@
   ],
   "recent": [
     {
+      "id": "20261204-02",
+      "month": "2026-12",
+      "addedAt": 1796400739000
+    },
+    {
       "id": "20261202-05",
       "month": "2026-12",
       "addedAt": 1796400647000
@@ -2242,16 +2252,11 @@
       "id": "20261113-02",
       "month": "2026-11",
       "addedAt": 1794661858000
-    },
-    {
-      "id": "20261113-01",
-      "month": "2026-11",
-      "addedAt": 1794661759000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "e6665e7b9d8b1d09",
-    "count": 103
+    "version": "028bcb215497d7c9",
+    "count": 104
   }
 }
