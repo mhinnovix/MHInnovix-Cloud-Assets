@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T16:07:57Z",
-  "ref": "16c689f2e4967fea560e78a931913e0a1186e65b",
+  "generatedAt": "2026-12-04T16:09:42Z",
+  "ref": "267ad939afef7983502ede21ab064f5bb5edde05",
   "minAppVersion": 0,
-  "totalNotices": 131,
+  "totalNotices": 132,
   "categories": [
     {
       "name": "WBBPE",
@@ -1122,6 +1122,24 @@
       ]
     },
     {
+      "name": "Finance",
+      "count": 1,
+      "sub": [
+        {
+          "name": "Bid Evaluation",
+          "count": 1
+        },
+        {
+          "name": "Committee Formation",
+          "count": 1
+        },
+        {
+          "name": "Finance Department",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "GovWB",
       "count": 1,
       "sub": [
@@ -1400,9 +1418,14 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "c1ba669a4be31d47",
-      "count": 6,
+      "version": "b46dcc428fdfaf5f",
+      "count": 7,
       "categories": {
+        "Finance": [
+          "Bid Evaluation",
+          "Committee Formation",
+          "Finance Department"
+        ],
         "Finance Department": [
           "Financial Guidelines",
           "GeM Portal",
@@ -2026,6 +2049,11 @@
   ],
   "recent": [
     {
+      "id": "20261201-01",
+      "month": "2026-12",
+      "addedAt": 1796400581000
+    },
+    {
       "id": "20261204-01",
       "month": "2026-12",
       "addedAt": 1796400477000
@@ -2219,16 +2247,11 @@
       "id": "20261111-01",
       "month": "2026-11",
       "addedAt": 1794508808000
-    },
-    {
-      "id": "20261110-01",
-      "month": "2026-11",
-      "addedAt": 1794320035000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "5ec2f9534114a88b",
-    "count": 101
+    "version": "68355188c2683175",
+    "count": 102
   }
 }
