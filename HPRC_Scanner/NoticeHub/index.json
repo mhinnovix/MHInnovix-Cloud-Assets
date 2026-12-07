@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T13:19:38Z",
-  "ref": "1a9d373e4cad989350b65abb66aa30d16521e002",
+  "generatedAt": "2026-12-07T13:22:31Z",
+  "ref": "1d018ca6c051cb4c3f36335cdeefea93f0b6392d",
   "minAppVersion": 0,
   "totalNotices": 137,
   "categories": [
@@ -560,6 +560,44 @@
       ]
     },
     {
+      "name": "WBCSSC",
+      "count": 7,
+      "sub": [
+        {
+          "name": "Recruitment",
+          "count": 5
+        },
+        {
+          "name": "Interview List",
+          "count": 2
+        },
+        {
+          "name": "Interview Schedule",
+          "count": 2
+        },
+        {
+          "name": "Result",
+          "count": 2
+        },
+        {
+          "name": "Category Update",
+          "count": 1
+        },
+        {
+          "name": "Form Fill Up",
+          "count": 1
+        },
+        {
+          "name": "PwBD Update",
+          "count": 1
+        },
+        {
+          "name": "SLST",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "PBSSM",
       "count": 6,
       "sub": [
@@ -605,40 +643,6 @@
         },
         {
           "name": "Teacher Training",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBCSSC",
-      "count": 6,
-      "sub": [
-        {
-          "name": "Recruitment",
-          "count": 4
-        },
-        {
-          "name": "Interview List",
-          "count": 2
-        },
-        {
-          "name": "Interview Schedule",
-          "count": 2
-        },
-        {
-          "name": "Result",
-          "count": 2
-        },
-        {
-          "name": "Category Update",
-          "count": 1
-        },
-        {
-          "name": "Form Fill Up",
-          "count": 1
-        },
-        {
-          "name": "SLST",
           "count": 1
         }
       ]
@@ -753,32 +757,6 @@
         },
         {
           "name": "Vacancy Notice",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Category Update",
-      "count": 2,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 2
-        },
-        {
-          "name": "WBCSSC",
-          "count": 2
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "Group C&D",
-          "count": 1
-        },
-        {
-          "name": "PwBD",
           "count": 1
         }
       ]
@@ -916,32 +894,6 @@
       ]
     },
     {
-      "name": "Recruitment",
-      "count": 2,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 2
-        },
-        {
-          "name": "WBCSSC",
-          "count": 2
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "Group C&D",
-          "count": 1
-        },
-        {
-          "name": "PwBD",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "School Holiday",
       "count": 2,
       "sub": [
@@ -955,32 +907,6 @@
         },
         {
           "name": "Suspension of Classes",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "School Service Commission",
-      "count": 2,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 2
-        },
-        {
-          "name": "WBCSSC",
-          "count": 2
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "Group C&D",
-          "count": 1
-        },
-        {
-          "name": "PwBD",
           "count": 1
         }
       ]
@@ -1013,6 +939,24 @@
       "sub": [
         {
           "name": "RTI 2005",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Category Update",
+      "count": 1,
+      "sub": [
+        {
+          "name": "1st SLST NTS",
+          "count": 1
+        },
+        {
+          "name": "Date Extension",
+          "count": 1
+        },
+        {
+          "name": "WBCSSC",
           "count": 1
         }
       ]
@@ -1275,6 +1219,42 @@
         },
         {
           "name": "Suspension of Classes",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Recruitment",
+      "count": 1,
+      "sub": [
+        {
+          "name": "1st SLST NTS",
+          "count": 1
+        },
+        {
+          "name": "Date Extension",
+          "count": 1
+        },
+        {
+          "name": "WBCSSC",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "School Service Commission",
+      "count": 1,
+      "sub": [
+        {
+          "name": "1st SLST NTS",
+          "count": 1
+        },
+        {
+          "name": "Date Extension",
+          "count": 1
+        },
+        {
+          "name": "WBCSSC",
           "count": 1
         }
       ]
@@ -1662,7 +1642,7 @@
     {
       "month": "2026-09",
       "path": "NoticeTexts/2026-09.json",
-      "version": "5ab1b2fd9c384b8b",
+      "version": "e187da15ab6287e7",
       "count": 25,
       "categories": {
         "CBSE": [
@@ -1672,8 +1652,6 @@
         "Category Update": [
           "1st SLST NTS",
           "Date Extension",
-          "Group C&D",
-          "PwBD",
           "WBCSSC"
         ],
         "Census 2027": [
@@ -1745,8 +1723,6 @@
         "Recruitment": [
           "1st SLST NTS",
           "Date Extension",
-          "Group C&D",
-          "PwBD",
           "WBCSSC"
         ],
         "Samagra Shiksha Mission": [
@@ -1778,8 +1754,6 @@
         "School Service Commission": [
           "1st SLST NTS",
           "Date Extension",
-          "Group C&D",
-          "PwBD",
           "WBCSSC"
         ],
         "Supreme Court Order": [
@@ -1814,6 +1788,10 @@
         "WBBSE": [
           "Recruitment",
           "Vacancy Notice"
+        ],
+        "WBCSSC": [
+          "PwBD Update",
+          "Recruitment"
         ],
         "WBSSC": [
           "Purba Bardhaman",
@@ -2276,7 +2254,7 @@
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "965ced3d8748518e",
-    "count": 106
+    "version": "2f02b629e67e9b6e",
+    "count": 107
   }
 }
