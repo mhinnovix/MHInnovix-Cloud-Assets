@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T12:41:50Z",
-  "ref": "9e8f0da701cc39342795ddb1c80ac01006061bee",
+  "generatedAt": "2026-12-07T13:19:38Z",
+  "ref": "1a9d373e4cad989350b65abb66aa30d16521e002",
   "minAppVersion": 0,
-  "totalNotices": 136,
+  "totalNotices": 137,
   "categories": [
     {
       "name": "WBBPE",
@@ -1216,6 +1216,24 @@
       ]
     },
     {
+      "name": "Miscellaneous",
+      "count": 1,
+      "sub": [
+        {
+          "name": "Digital Screening",
+          "count": 1
+        },
+        {
+          "name": "Education Department",
+          "count": 1
+        },
+        {
+          "name": "School Administration",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Pay Scale",
       "count": 1,
       "sub": [
@@ -1420,8 +1438,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "3f34843ea4695550",
-      "count": 11,
+      "version": "2e26f433ee3abde1",
+      "count": 12,
       "categories": {
         "Finance Department": [
           "Bid Evaluation",
@@ -1432,6 +1450,11 @@
           "Holiday List",
           "Insurance Services",
           "Pension"
+        ],
+        "Miscellaneous": [
+          "Digital Screening",
+          "Education Department",
+          "School Administration"
         ],
         "WBBPE": [
           "Procurement",
@@ -2051,6 +2074,11 @@
   ],
   "recent": [
     {
+      "id": "20261207-02",
+      "month": "2026-12",
+      "addedAt": 1796649578000
+    },
+    {
       "id": "20261207-01",
       "month": "2026-12",
       "addedAt": 1796646990000
@@ -2244,16 +2272,11 @@
       "id": "20260914-01",
       "month": "2026-09",
       "addedAt": 1794924149000
-    },
-    {
-      "id": "20261113-03",
-      "month": "2026-11",
-      "addedAt": 1794908029000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "f8b92cf38752b4d0",
-    "count": 105
+    "version": "965ced3d8748518e",
+    "count": 106
   }
 }
