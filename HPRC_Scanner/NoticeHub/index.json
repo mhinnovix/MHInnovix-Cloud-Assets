@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T16:15:38Z",
-  "ref": "7ece21509878b3c73874eec13f69279e3751cfc9",
+  "generatedAt": "2026-12-07T08:40:34Z",
+  "ref": "5454519bb9be9b60d8e6c2823431cc48e60a384a",
   "minAppVersion": 0,
-  "totalNotices": 134,
+  "totalNotices": 135,
   "categories": [
     {
       "name": "WBBPE",
@@ -149,11 +149,11 @@
     },
     {
       "name": "WBPSC",
-      "count": 23,
+      "count": 24,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 13
+          "count": 14
         },
         {
           "name": "Examination",
@@ -161,7 +161,7 @@
         },
         {
           "name": "Syllabus",
-          "count": 3
+          "count": 4
         },
         {
           "name": "Admit Card",
@@ -1422,8 +1422,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "d53735c825d527bd",
-      "count": 9,
+      "version": "0454820e64aa676d",
+      "count": 10,
       "categories": {
         "Finance": [
           "Bid Evaluation",
@@ -2054,6 +2054,11 @@
   ],
   "recent": [
     {
+      "id": "20261202-06",
+      "month": "2026-12",
+      "addedAt": 1796632834000
+    },
+    {
       "id": "20261204-02",
       "month": "2026-12",
       "addedAt": 1796400739000
@@ -2247,11 +2252,6 @@
       "id": "20261105-06",
       "month": "2026-11",
       "addedAt": 1794662367000
-    },
-    {
-      "id": "20261113-02",
-      "month": "2026-11",
-      "addedAt": 1794661858000
     }
   ],
   "memoIndex": {
