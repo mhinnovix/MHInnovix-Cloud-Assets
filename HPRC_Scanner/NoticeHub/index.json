@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T13:22:31Z",
-  "ref": "1d018ca6c051cb4c3f36335cdeefea93f0b6392d",
+  "generatedAt": "2026-12-07T13:23:45Z",
+  "ref": "ce10de70ab8a9ef46ea7adb92a388c57f69e5bb7",
   "minAppVersion": 0,
   "totalNotices": 137,
   "categories": [
@@ -561,11 +561,15 @@
     },
     {
       "name": "WBCSSC",
-      "count": 7,
+      "count": 8,
       "sub": [
         {
           "name": "Recruitment",
           "count": 5
+        },
+        {
+          "name": "Category Update",
+          "count": 2
         },
         {
           "name": "Interview List",
@@ -578,10 +582,6 @@
         {
           "name": "Result",
           "count": 2
-        },
-        {
-          "name": "Category Update",
-          "count": 1
         },
         {
           "name": "Form Fill Up",
@@ -944,24 +944,6 @@
       ]
     },
     {
-      "name": "Category Update",
-      "count": 1,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 1
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "WBCSSC",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "CBSE",
       "count": 1,
       "sub": [
@@ -1219,42 +1201,6 @@
         },
         {
           "name": "Suspension of Classes",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Recruitment",
-      "count": 1,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 1
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "WBCSSC",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "School Service Commission",
-      "count": 1,
-      "sub": [
-        {
-          "name": "1st SLST NTS",
-          "count": 1
-        },
-        {
-          "name": "Date Extension",
-          "count": 1
-        },
-        {
-          "name": "WBCSSC",
           "count": 1
         }
       ]
@@ -1642,17 +1588,12 @@
     {
       "month": "2026-09",
       "path": "NoticeTexts/2026-09.json",
-      "version": "e187da15ab6287e7",
+      "version": "8bfdd3b98aa75960",
       "count": 25,
       "categories": {
         "CBSE": [
           "CTET",
           "Examination"
-        ],
-        "Category Update": [
-          "1st SLST NTS",
-          "Date Extension",
-          "WBCSSC"
         ],
         "Census 2027": [
           "First Phase Census",
@@ -1720,11 +1661,6 @@
           "HS Semester-III Exam",
           "Suspension of Classes"
         ],
-        "Recruitment": [
-          "1st SLST NTS",
-          "Date Extension",
-          "WBCSSC"
-        ],
         "Samagra Shiksha Mission": [
           "Drinking Water",
           "Purba Medinipur",
@@ -1750,11 +1686,6 @@
           "HS Semester-III Exam",
           "Holiday Notice",
           "Suspension of Classes"
-        ],
-        "School Service Commission": [
-          "1st SLST NTS",
-          "Date Extension",
-          "WBCSSC"
         ],
         "Supreme Court Order": [
           "In-Service Teachers",
@@ -1790,6 +1721,7 @@
           "Vacancy Notice"
         ],
         "WBCSSC": [
+          "Category Update",
           "PwBD Update",
           "Recruitment"
         ],
@@ -2254,7 +2186,7 @@
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "2f02b629e67e9b6e",
-    "count": 107
+    "version": "74ea941c20909743",
+    "count": 108
   }
 }
