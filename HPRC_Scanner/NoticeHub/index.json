@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T12:36:30Z",
-  "ref": "3f0179a6f9d54d3047487a831dcfd37782ce955a",
+  "generatedAt": "2026-12-07T12:37:26Z",
+  "ref": "0fbd48b8032e86b46698d75a6d5469e1aaf321f8",
   "minAppVersion": 0,
   "totalNotices": 136,
   "categories": [
@@ -251,7 +251,7 @@
     },
     {
       "name": "Finance Department",
-      "count": 18,
+      "count": 19,
       "sub": [
         {
           "name": "Pay Revision",
@@ -286,6 +286,10 @@
           "count": 1
         },
         {
+          "name": "Bid Evaluation",
+          "count": 1
+        },
+        {
           "name": "Bonus / Ex-gratia",
           "count": 1
         },
@@ -298,6 +302,10 @@
           "count": 1
         },
         {
+          "name": "Committee Formation",
+          "count": 1
+        },
+        {
           "name": "DA Arrears",
           "count": 1
         },
@@ -307,6 +315,10 @@
         },
         {
           "name": "Examination Fee Exemption",
+          "count": 1
+        },
+        {
+          "name": "Finance Department",
           "count": 1
         },
         {
@@ -1130,24 +1142,6 @@
       ]
     },
     {
-      "name": "Finance",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Bid Evaluation",
-          "count": 1
-        },
-        {
-          "name": "Committee Formation",
-          "count": 1
-        },
-        {
-          "name": "Finance Department",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "GovWB",
       "count": 1,
       "sub": [
@@ -1426,15 +1420,13 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "53bb53240661998c",
+      "version": "3f34843ea4695550",
       "count": 11,
       "categories": {
-        "Finance": [
+        "Finance Department": [
           "Bid Evaluation",
           "Committee Formation",
-          "Finance Department"
-        ],
-        "Finance Department": [
+          "Finance Department",
           "Financial Guidelines",
           "GeM Portal",
           "Holiday List",
