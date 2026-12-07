@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T08:40:34Z",
-  "ref": "5454519bb9be9b60d8e6c2823431cc48e60a384a",
+  "generatedAt": "2026-12-07T12:36:30Z",
+  "ref": "3f0179a6f9d54d3047487a831dcfd37782ce955a",
   "minAppVersion": 0,
-  "totalNotices": 135,
+  "totalNotices": 136,
   "categories": [
     {
       "name": "WBBPE",
@@ -251,7 +251,7 @@
     },
     {
       "name": "Finance Department",
-      "count": 17,
+      "count": 18,
       "sub": [
         {
           "name": "Pay Revision",
@@ -343,6 +343,10 @@
         },
         {
           "name": "Pay Scale",
+          "count": 1
+        },
+        {
+          "name": "Pension",
           "count": 1
         },
         {
@@ -1422,8 +1426,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "0454820e64aa676d",
-      "count": 10,
+      "version": "53bb53240661998c",
+      "count": 11,
       "categories": {
         "Finance": [
           "Bid Evaluation",
@@ -1434,7 +1438,8 @@
           "Financial Guidelines",
           "GeM Portal",
           "Holiday List",
-          "Insurance Services"
+          "Insurance Services",
+          "Pension"
         ],
         "WBBPE": [
           "Procurement",
@@ -2054,6 +2059,11 @@
   ],
   "recent": [
     {
+      "id": "20261207-01",
+      "month": "2026-12",
+      "addedAt": 1796646990000
+    },
+    {
       "id": "20261202-06",
       "month": "2026-12",
       "addedAt": 1796632834000
@@ -2247,16 +2257,11 @@
       "id": "20261113-03",
       "month": "2026-11",
       "addedAt": 1794908029000
-    },
-    {
-      "id": "20261105-06",
-      "month": "2026-11",
-      "addedAt": 1794662367000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "028bcb215497d7c9",
-    "count": 104
+    "version": "f8b92cf38752b4d0",
+    "count": 105
   }
 }
