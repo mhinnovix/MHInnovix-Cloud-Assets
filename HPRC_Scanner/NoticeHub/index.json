@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T07:59:52Z",
-  "ref": "ca4b639fee61068c3b3b06070a0d69e87f767395",
+  "generatedAt": "2026-12-08T13:24:29Z",
+  "ref": "626f298ba88cb6d65603440805fa6d279b05980c",
   "minAppVersion": 0,
-  "totalNotices": 138,
+  "totalNotices": 139,
   "categories": [
     {
       "name": "WBBPE",
@@ -397,7 +397,7 @@
     },
     {
       "name": "WBSSC",
-      "count": 12,
+      "count": 13,
       "sub": [
         {
           "name": "Recruitment",
@@ -432,6 +432,10 @@
           "count": 1
         },
         {
+          "name": "Counselling Schedule",
+          "count": 1
+        },
+        {
           "name": "Document Verification",
           "count": 1
         },
@@ -453,6 +457,10 @@
         },
         {
           "name": "SLST 2025",
+          "count": 1
+        },
+        {
+          "name": "Teacher Recruitment",
           "count": 1
         },
         {
@@ -1368,8 +1376,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "2ee653152e0ae9f0",
-      "count": 13,
+      "version": "bbdb59230825c199",
+      "count": 14,
       "categories": {
         "Finance Department": [
           "Bid Evaluation",
@@ -1402,8 +1410,10 @@
         ],
         "WBSSC": [
           "Counselling",
+          "Counselling Schedule",
           "Merit List",
-          "Recruitment"
+          "Recruitment",
+          "Teacher Recruitment"
         ]
       }
     },
@@ -1991,6 +2001,11 @@
   ],
   "recent": [
     {
+      "id": "20261208-02",
+      "month": "2026-12",
+      "addedAt": 1796736269000
+    },
+    {
       "id": "20261208-01",
       "month": "2026-12",
       "addedAt": 1796716792000
@@ -2184,16 +2199,11 @@
       "id": "20261118-02",
       "month": "2026-11",
       "addedAt": 1795006742000
-    },
-    {
-      "id": "20261118-01",
-      "month": "2026-11",
-      "addedAt": 1795000297000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "ea75ad5f98a49669",
-    "count": 109
+    "version": "5e1bb9588026265e",
+    "count": 110
   }
 }
