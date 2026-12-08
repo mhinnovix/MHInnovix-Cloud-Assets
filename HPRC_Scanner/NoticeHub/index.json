@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T13:24:29Z",
-  "ref": "626f298ba88cb6d65603440805fa6d279b05980c",
+  "generatedAt": "2026-12-08T13:27:13Z",
+  "ref": "179b5a4813774880bd524521d151304d1c9cb027",
   "minAppVersion": 0,
-  "totalNotices": 139,
+  "totalNotices": 140,
   "categories": [
     {
       "name": "WBBPE",
@@ -149,11 +149,11 @@
     },
     {
       "name": "WBPSC",
-      "count": 24,
+      "count": 25,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 14
+          "count": 15
         },
         {
           "name": "Examination",
@@ -181,6 +181,10 @@
         },
         {
           "name": "Government Jobs",
+          "count": 2
+        },
+        {
+          "name": "Personality Test",
           "count": 2
         },
         {
@@ -217,10 +221,6 @@
         },
         {
           "name": "Paramedical",
-          "count": 1
-        },
-        {
-          "name": "Personality Test",
           "count": 1
         },
         {
@@ -1376,8 +1376,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "bbdb59230825c199",
-      "count": 14,
+      "version": "98e0e24c185f3507",
+      "count": 15,
       "categories": {
         "Finance Department": [
           "Bid Evaluation",
@@ -1404,6 +1404,7 @@
         ],
         "WBPSC": [
           "Examination",
+          "Personality Test",
           "Public Service",
           "Recruitment",
           "Syllabus"
@@ -2001,6 +2002,11 @@
   ],
   "recent": [
     {
+      "id": "20261208-03",
+      "month": "2026-12",
+      "addedAt": 1796736433000
+    },
+    {
       "id": "20261208-02",
       "month": "2026-12",
       "addedAt": 1796736269000
@@ -2194,16 +2200,11 @@
       "id": "20261118-03",
       "month": "2026-11",
       "addedAt": 1795013581000
-    },
-    {
-      "id": "20261118-02",
-      "month": "2026-11",
-      "addedAt": 1795006742000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "5e1bb9588026265e",
-    "count": 110
+    "version": "f3c4b0d22a594dca",
+    "count": 111
   }
 }
