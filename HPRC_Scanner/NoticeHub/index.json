@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T13:23:45Z",
-  "ref": "ce10de70ab8a9ef46ea7adb92a388c57f69e5bb7",
+  "generatedAt": "2026-12-08T07:59:52Z",
+  "ref": "ca4b639fee61068c3b3b06070a0d69e87f767395",
   "minAppVersion": 0,
-  "totalNotices": 137,
+  "totalNotices": 138,
   "categories": [
     {
       "name": "WBBPE",
@@ -678,6 +678,56 @@
       ]
     },
     {
+      "name": "WBBSE",
+      "count": 5,
+      "sub": [
+        {
+          "name": "Admission Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Elementary Education",
+          "count": 1
+        },
+        {
+          "name": "Examination",
+          "count": 1
+        },
+        {
+          "name": "Examination Notice",
+          "count": 1
+        },
+        {
+          "name": "Madhyamik Examination",
+          "count": 1
+        },
+        {
+          "name": "Madhyamik Pariksha",
+          "count": 1
+        },
+        {
+          "name": "Online Enrolment",
+          "count": 1
+        },
+        {
+          "name": "Question Paper",
+          "count": 1
+        },
+        {
+          "name": "Recruitment",
+          "count": 1
+        },
+        {
+          "name": "School Admission",
+          "count": 1
+        },
+        {
+          "name": "Vacancy Notice",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Samagra Shiksha Mission",
       "count": 4,
       "sub": [
@@ -711,52 +761,6 @@
         },
         {
           "name": "Webniar",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBBSE",
-      "count": 4,
-      "sub": [
-        {
-          "name": "Admission Guidelines",
-          "count": 1
-        },
-        {
-          "name": "Elementary Education",
-          "count": 1
-        },
-        {
-          "name": "Examination",
-          "count": 1
-        },
-        {
-          "name": "Examination Notice",
-          "count": 1
-        },
-        {
-          "name": "Madhyamik Pariksha",
-          "count": 1
-        },
-        {
-          "name": "Online Enrolment",
-          "count": 1
-        },
-        {
-          "name": "Question Paper",
-          "count": 1
-        },
-        {
-          "name": "Recruitment",
-          "count": 1
-        },
-        {
-          "name": "School Admission",
-          "count": 1
-        },
-        {
-          "name": "Vacancy Notice",
           "count": 1
         }
       ]
@@ -1364,8 +1368,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "2e26f433ee3abde1",
-      "count": 12,
+      "version": "2ee653152e0ae9f0",
+      "count": 13,
       "categories": {
         "Finance Department": [
           "Bid Evaluation",
@@ -1386,6 +1390,9 @@
           "Procurement",
           "Quotation",
           "Tender"
+        ],
+        "WBBSE": [
+          "Madhyamik Examination"
         ],
         "WBPSC": [
           "Examination",
@@ -1984,6 +1991,11 @@
   ],
   "recent": [
     {
+      "id": "20261208-01",
+      "month": "2026-12",
+      "addedAt": 1796716792000
+    },
+    {
       "id": "20261207-02",
       "month": "2026-12",
       "addedAt": 1796649578000
@@ -2177,16 +2189,11 @@
       "id": "20261118-01",
       "month": "2026-11",
       "addedAt": 1795000297000
-    },
-    {
-      "id": "20260914-01",
-      "month": "2026-09",
-      "addedAt": 1794924149000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "74ea941c20909743",
-    "count": 108
+    "version": "ea75ad5f98a49669",
+    "count": 109
   }
 }
