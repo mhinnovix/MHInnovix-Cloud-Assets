@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T16:21:22Z",
-  "ref": "a9306a57966287827d987a37c2759559b33cfbd1",
+  "generatedAt": "2026-12-08T16:21:46Z",
+  "ref": "da530b9c7bb4feb456ec5e750fd3bbd04fdcfb5e",
   "minAppVersion": 0,
   "totalNotices": 141,
   "categories": [
@@ -774,6 +774,40 @@
       ]
     },
     {
+      "name": "Miscellaneous",
+      "count": 3,
+      "sub": [
+        {
+          "name": "Administrative Accountability",
+          "count": 1
+        },
+        {
+          "name": "Attendance System",
+          "count": 1
+        },
+        {
+          "name": "Digital Screening",
+          "count": 1
+        },
+        {
+          "name": "Education Department",
+          "count": 1
+        },
+        {
+          "name": "FRBAS",
+          "count": 1
+        },
+        {
+          "name": "Public Service",
+          "count": 1
+        },
+        {
+          "name": "School Administration",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Census 2027",
       "count": 2,
       "sub": [
@@ -879,32 +913,6 @@
         },
         {
           "name": "Zero-Enrolment Schools",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Miscellaneous",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Attendance System",
-          "count": 1
-        },
-        {
-          "name": "Digital Screening",
-          "count": 1
-        },
-        {
-          "name": "Education Department",
-          "count": 1
-        },
-        {
-          "name": "FRBAS",
-          "count": 1
-        },
-        {
-          "name": "School Administration",
           "count": 1
         }
       ]
@@ -1101,20 +1109,6 @@
         },
         {
           "name": "Public Notice",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "GovWB",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Administrative Accountability",
-          "count": 1
-        },
-        {
-          "name": "Public Service",
           "count": 1
         }
       ]
@@ -1416,7 +1410,7 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "e5306f16f85e514a",
+      "version": "05e8c18baf2e14e8",
       "count": 44,
       "categories": {
         "District Inspector of Schools": [
@@ -1436,13 +1430,11 @@
           "Pension Order",
           "WBHS"
         ],
-        "GovWB": [
-          "Administrative Accountability",
-          "Public Service"
-        ],
         "Miscellaneous": [
+          "Administrative Accountability",
           "Attendance System",
-          "FRBAS"
+          "FRBAS",
+          "Public Service"
         ],
         "PBSSM": [
           "Constitution Day",
