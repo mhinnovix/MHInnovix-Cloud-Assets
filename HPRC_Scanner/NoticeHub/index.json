@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T13:34:12Z",
-  "ref": "72accac37764bb0591a01a713191d3b338b373d7",
+  "generatedAt": "2026-12-08T14:29:22Z",
+  "ref": "28a02046f080d84310b514b94e64f8b83f3ef8cf",
   "minAppVersion": 0,
-  "totalNotices": 140,
+  "totalNotices": 141,
   "categories": [
     {
       "name": "WBBPE",
@@ -397,11 +397,15 @@
     },
     {
       "name": "WBSSC",
-      "count": 13,
+      "count": 14,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 10
+          "count": 11
+        },
+        {
+          "name": "Interview Schedule",
+          "count": 3
         },
         {
           "name": "Counselling",
@@ -409,10 +413,6 @@
         },
         {
           "name": "Examination",
-          "count": 2
-        },
-        {
-          "name": "Interview Schedule",
           "count": 2
         },
         {
@@ -1376,8 +1376,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "98e0e24c185f3507",
-      "count": 15,
+      "version": "106f450f53b31652",
+      "count": 16,
       "categories": {
         "Finance Department": [
           "Bid Evaluation",
@@ -1412,6 +1412,7 @@
         "WBSSC": [
           "Counselling",
           "Counselling Schedule",
+          "Interview Schedule",
           "Merit List",
           "Recruitment",
           "Teacher Recruitment"
@@ -2002,6 +2003,11 @@
   ],
   "recent": [
     {
+      "id": "20261208-04",
+      "month": "2026-12",
+      "addedAt": 1796740162000
+    },
+    {
       "id": "20261208-03",
       "month": "2026-12",
       "addedAt": 1796736433000
@@ -2195,16 +2201,11 @@
       "id": "20261118-04",
       "month": "2026-11",
       "addedAt": 1795079262000
-    },
-    {
-      "id": "20261118-03",
-      "month": "2026-11",
-      "addedAt": 1795013581000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "f3c4b0d22a594dca",
-    "count": 111
+    "version": "0fb72f11620739d9",
+    "count": 112
   }
 }
