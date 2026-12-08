@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T14:30:22Z",
-  "ref": "fe74d6a01f63ec3f472cd7bc830e63e4c9432b32",
+  "generatedAt": "2026-12-08T16:21:22Z",
+  "ref": "a9306a57966287827d987a37c2759559b33cfbd1",
   "minAppVersion": 0,
   "totalNotices": 141,
   "categories": [
@@ -884,6 +884,32 @@
       ]
     },
     {
+      "name": "Miscellaneous",
+      "count": 2,
+      "sub": [
+        {
+          "name": "Attendance System",
+          "count": 1
+        },
+        {
+          "name": "Digital Screening",
+          "count": 1
+        },
+        {
+          "name": "Education Department",
+          "count": 1
+        },
+        {
+          "name": "FRBAS",
+          "count": 1
+        },
+        {
+          "name": "School Administration",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "PM POSHAN",
       "count": 2,
       "sub": [
@@ -1094,20 +1120,6 @@
       ]
     },
     {
-      "name": "GoWB",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Attendance System",
-          "count": 1
-        },
-        {
-          "name": "FRBAS",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Guidelines / Help",
       "count": 1,
       "sub": [
@@ -1149,24 +1161,6 @@
         },
         {
           "name": "Official Notification",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Miscellaneous",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Digital Screening",
-          "count": 1
-        },
-        {
-          "name": "Education Department",
-          "count": 1
-        },
-        {
-          "name": "School Administration",
           "count": 1
         }
       ]
@@ -1422,7 +1416,7 @@
     {
       "month": "2026-11",
       "path": "NoticeTexts/2026-11.json",
-      "version": "2a9594a6179e35f7",
+      "version": "e5306f16f85e514a",
       "count": 44,
       "categories": {
         "District Inspector of Schools": [
@@ -1442,13 +1436,13 @@
           "Pension Order",
           "WBHS"
         ],
-        "GoWB": [
-          "Attendance System",
-          "FRBAS"
-        ],
         "GovWB": [
           "Administrative Accountability",
           "Public Service"
+        ],
+        "Miscellaneous": [
+          "Attendance System",
+          "FRBAS"
         ],
         "PBSSM": [
           "Constitution Day",
