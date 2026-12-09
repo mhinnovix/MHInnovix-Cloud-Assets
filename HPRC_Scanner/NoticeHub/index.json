@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T07:46:04Z",
-  "ref": "c8cf60d2d1341ddc001cb4a6f45078f77b728ef7",
+  "generatedAt": "2026-12-09T08:51:19Z",
+  "ref": "144f9c6edad0fbc5ed6e911eaf28eb6677b1d269",
   "minAppVersion": 0,
-  "totalNotices": 142,
+  "totalNotices": 143,
   "categories": [
     {
       "name": "WBBPE",
@@ -1118,6 +1118,20 @@
       ]
     },
     {
+      "name": "Finance",
+      "count": 1,
+      "sub": [
+        {
+          "name": "Administrative Expenditure",
+          "count": 1
+        },
+        {
+          "name": "Financial Powers",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Guidelines / Help",
       "count": 1,
       "sub": [
@@ -1368,9 +1382,13 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "0445734ecfbd4d65",
-      "count": 17,
+      "version": "85b5d38019c852dd",
+      "count": 18,
       "categories": {
+        "Finance": [
+          "Administrative Expenditure",
+          "Financial Powers"
+        ],
         "Finance Department": [
           "Bid Evaluation",
           "Committee Formation",
@@ -1995,6 +2013,11 @@
   ],
   "recent": [
     {
+      "id": "20261209-01",
+      "month": "2026-12",
+      "addedAt": 1796806278000
+    },
+    {
       "id": "20261208-05",
       "month": "2026-12",
       "addedAt": 1796802364000
@@ -2188,16 +2211,11 @@
       "id": "20261120-01",
       "month": "2026-11",
       "addedAt": 1795241904000
-    },
-    {
-      "id": "20261118-05",
-      "month": "2026-11",
-      "addedAt": 1795163882000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "28282d1fd31bf8bd",
-    "count": 113
+    "version": "e5f61320ff406a1e",
+    "count": 114
   }
 }
