@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T08:51:19Z",
-  "ref": "144f9c6edad0fbc5ed6e911eaf28eb6677b1d269",
+  "generatedAt": "2026-12-09T12:38:34Z",
+  "ref": "0b27ba7036c49383ced80ff71c929b1a5ef8e2a0",
   "minAppVersion": 0,
-  "totalNotices": 143,
+  "totalNotices": 144,
   "categories": [
     {
       "name": "WBBPE",
@@ -153,15 +153,15 @@
     },
     {
       "name": "WBPSC",
-      "count": 25,
+      "count": 26,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 15
+          "count": 16
         },
         {
           "name": "Examination",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Syllabus",
@@ -241,6 +241,10 @@
         },
         {
           "name": "Result",
+          "count": 1
+        },
+        {
+          "name": "Results",
           "count": 1
         },
         {
@@ -1382,8 +1386,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "85b5d38019c852dd",
-      "count": 18,
+      "version": "1a1eea36a6960617",
+      "count": 19,
       "categories": {
         "Finance": [
           "Administrative Expenditure",
@@ -1419,6 +1423,7 @@
           "Personality Test",
           "Public Service",
           "Recruitment",
+          "Results",
           "Syllabus"
         ],
         "WBSSC": [
@@ -2013,6 +2018,11 @@
   ],
   "recent": [
     {
+      "id": "20261209-02",
+      "month": "2026-12",
+      "addedAt": 1796819914000
+    },
+    {
       "id": "20261209-01",
       "month": "2026-12",
       "addedAt": 1796806278000
@@ -2206,16 +2216,11 @@
       "id": "20261121-01",
       "month": "2026-11",
       "addedAt": 1795351141000
-    },
-    {
-      "id": "20261120-01",
-      "month": "2026-11",
-      "addedAt": 1795241904000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "e5f61320ff406a1e",
-    "count": 114
+    "version": "49a25b2b9f81ca1d",
+    "count": 115
   }
 }
