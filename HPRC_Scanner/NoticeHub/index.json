@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T12:38:34Z",
-  "ref": "0b27ba7036c49383ced80ff71c929b1a5ef8e2a0",
+  "generatedAt": "2026-12-09T16:30:01Z",
+  "ref": "303d7b9fafb8e5115aa929d39f6ec3183b75de72",
   "minAppVersion": 0,
-  "totalNotices": 144,
+  "totalNotices": 145,
   "categories": [
     {
       "name": "WBBPE",
@@ -882,6 +882,28 @@
       ]
     },
     {
+      "name": "District Magistrate",
+      "count": 2,
+      "sub": [
+        {
+          "name": "Hooghly",
+          "count": 1
+        },
+        {
+          "name": "Mid Day Meal Menu",
+          "count": 1
+        },
+        {
+          "name": "PM POSHAN",
+          "count": 1
+        },
+        {
+          "name": "Uttar Dinajpur",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Downloadable",
       "count": 2,
       "sub": [
@@ -1057,20 +1079,6 @@
         },
         {
           "name": "Verification",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "District Magistrate",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Mid Day Meal Menu",
-          "count": 1
-        },
-        {
-          "name": "Uttar Dinajpur",
           "count": 1
         }
       ]
@@ -1386,9 +1394,13 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "1a1eea36a6960617",
-      "count": 19,
+      "version": "d277805a03094bbe",
+      "count": 20,
       "categories": {
+        "District Magistrate": [
+          "Hooghly",
+          "PM POSHAN"
+        ],
         "Finance": [
           "Administrative Expenditure",
           "Financial Powers"
@@ -2018,6 +2030,11 @@
   ],
   "recent": [
     {
+      "id": "20261207-03",
+      "month": "2026-12",
+      "addedAt": 1796833800000
+    },
+    {
       "id": "20261209-02",
       "month": "2026-12",
       "addedAt": 1796819914000
@@ -2211,16 +2228,11 @@
       "id": "20261123-01",
       "month": "2026-11",
       "addedAt": 1795438318000
-    },
-    {
-      "id": "20261121-01",
-      "month": "2026-11",
-      "addedAt": 1795351141000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "49a25b2b9f81ca1d",
-    "count": 115
+    "version": "906e3fc5e8c078b4",
+    "count": 116
   }
 }
