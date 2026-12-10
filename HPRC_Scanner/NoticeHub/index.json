@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T16:30:01Z",
-  "ref": "303d7b9fafb8e5115aa929d39f6ec3183b75de72",
+  "generatedAt": "2026-12-10T14:58:59Z",
+  "ref": "7dcccb7540c0dbab084eb74d3216cb2ab9cc2516",
   "minAppVersion": 0,
-  "totalNotices": 145,
+  "totalNotices": 146,
   "categories": [
     {
       "name": "WBBPE",
@@ -664,38 +664,8 @@
       ]
     },
     {
-      "name": "Census",
-      "count": 5,
-      "sub": [
-        {
-          "name": "Census 2027 Guidelines",
-          "count": 1
-        },
-        {
-          "name": "Census Duty",
-          "count": 1
-        },
-        {
-          "name": "Cooch Behar",
-          "count": 1
-        },
-        {
-          "name": "High Court Order",
-          "count": 1
-        },
-        {
-          "name": "Jalpaiguri Blocks",
-          "count": 1
-        },
-        {
-          "name": "On-Duty Status",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "WBBSE",
-      "count": 5,
+      "count": 6,
       "sub": [
         {
           "name": "Admission Guidelines",
@@ -711,6 +681,10 @@
         },
         {
           "name": "Examination Notice",
+          "count": 1
+        },
+        {
+          "name": "Holiday Calendar",
           "count": 1
         },
         {
@@ -738,7 +712,41 @@
           "count": 1
         },
         {
+          "name": "School Holidays",
+          "count": 1
+        },
+        {
           "name": "Vacancy Notice",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Census",
+      "count": 5,
+      "sub": [
+        {
+          "name": "Census 2027 Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Census Duty",
+          "count": 1
+        },
+        {
+          "name": "Cooch Behar",
+          "count": 1
+        },
+        {
+          "name": "High Court Order",
+          "count": 1
+        },
+        {
+          "name": "Jalpaiguri Blocks",
+          "count": 1
+        },
+        {
+          "name": "On-Duty Status",
           "count": 1
         }
       ]
@@ -1394,8 +1402,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "d277805a03094bbe",
-      "count": 20,
+      "version": "b7463a9727607ad1",
+      "count": 21,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1428,7 +1436,9 @@
           "Tender"
         ],
         "WBBSE": [
-          "Madhyamik Examination"
+          "Holiday Calendar",
+          "Madhyamik Examination",
+          "School Holidays"
         ],
         "WBPSC": [
           "Examination",
@@ -2030,6 +2040,11 @@
   ],
   "recent": [
     {
+      "id": "20261210-01",
+      "month": "2026-12",
+      "addedAt": 1796914738000
+    },
+    {
       "id": "20261207-03",
       "month": "2026-12",
       "addedAt": 1796833800000
@@ -2223,16 +2238,11 @@
       "id": "20261123-02",
       "month": "2026-11",
       "addedAt": 1795439222000
-    },
-    {
-      "id": "20261123-01",
-      "month": "2026-11",
-      "addedAt": 1795438318000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "906e3fc5e8c078b4",
-    "count": 116
+    "version": "7c198b2fe397d695",
+    "count": 117
   }
 }
