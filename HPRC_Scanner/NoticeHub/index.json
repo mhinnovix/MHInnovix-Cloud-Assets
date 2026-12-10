@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T14:58:59Z",
-  "ref": "7dcccb7540c0dbab084eb74d3216cb2ab9cc2516",
+  "generatedAt": "2026-12-10T15:00:09Z",
+  "ref": "23896729167ae9db2064a24f6d62bea44fe6b05d",
   "minAppVersion": 0,
-  "totalNotices": 146,
+  "totalNotices": 147,
   "categories": [
     {
       "name": "WBBPE",
@@ -614,6 +614,68 @@
       ]
     },
     {
+      "name": "WBBSE",
+      "count": 7,
+      "sub": [
+        {
+          "name": "Admission Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Elementary Education",
+          "count": 1
+        },
+        {
+          "name": "Examination",
+          "count": 1
+        },
+        {
+          "name": "Examination Notice",
+          "count": 1
+        },
+        {
+          "name": "Holiday Calendar",
+          "count": 1
+        },
+        {
+          "name": "Holiday Guidelines",
+          "count": 1
+        },
+        {
+          "name": "Madhyamik Examination",
+          "count": 1
+        },
+        {
+          "name": "Madhyamik Pariksha",
+          "count": 1
+        },
+        {
+          "name": "Online Enrolment",
+          "count": 1
+        },
+        {
+          "name": "Question Paper",
+          "count": 1
+        },
+        {
+          "name": "Recruitment",
+          "count": 1
+        },
+        {
+          "name": "School Admission",
+          "count": 1
+        },
+        {
+          "name": "School Holidays",
+          "count": 1
+        },
+        {
+          "name": "Vacancy Notice",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "PBSSM",
       "count": 6,
       "sub": [
@@ -659,64 +721,6 @@
         },
         {
           "name": "Teacher Training",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBBSE",
-      "count": 6,
-      "sub": [
-        {
-          "name": "Admission Guidelines",
-          "count": 1
-        },
-        {
-          "name": "Elementary Education",
-          "count": 1
-        },
-        {
-          "name": "Examination",
-          "count": 1
-        },
-        {
-          "name": "Examination Notice",
-          "count": 1
-        },
-        {
-          "name": "Holiday Calendar",
-          "count": 1
-        },
-        {
-          "name": "Madhyamik Examination",
-          "count": 1
-        },
-        {
-          "name": "Madhyamik Pariksha",
-          "count": 1
-        },
-        {
-          "name": "Online Enrolment",
-          "count": 1
-        },
-        {
-          "name": "Question Paper",
-          "count": 1
-        },
-        {
-          "name": "Recruitment",
-          "count": 1
-        },
-        {
-          "name": "School Admission",
-          "count": 1
-        },
-        {
-          "name": "School Holidays",
-          "count": 1
-        },
-        {
-          "name": "Vacancy Notice",
           "count": 1
         }
       ]
@@ -1402,8 +1406,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "b7463a9727607ad1",
-      "count": 21,
+      "version": "ceb15348ffb60d16",
+      "count": 22,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1437,6 +1441,7 @@
         ],
         "WBBSE": [
           "Holiday Calendar",
+          "Holiday Guidelines",
           "Madhyamik Examination",
           "School Holidays"
         ],
@@ -2040,6 +2045,11 @@
   ],
   "recent": [
     {
+      "id": "20261210-02",
+      "month": "2026-12",
+      "addedAt": 1796914809000
+    },
+    {
       "id": "20261210-01",
       "month": "2026-12",
       "addedAt": 1796914738000
@@ -2233,16 +2243,11 @@
       "id": "20261124-01",
       "month": "2026-11",
       "addedAt": 1795584512000
-    },
-    {
-      "id": "20261123-02",
-      "month": "2026-11",
-      "addedAt": 1795439222000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "7c198b2fe397d695",
-    "count": 117
+    "version": "fe576cffd4894f8c",
+    "count": 118
   }
 }
