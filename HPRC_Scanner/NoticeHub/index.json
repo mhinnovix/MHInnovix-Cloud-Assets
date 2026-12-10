@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:09:06Z",
-  "ref": "9033385ae579294a0a86595e03fe5cb534d1ae94",
+  "generatedAt": "2026-12-10T15:14:00Z",
+  "ref": "3114df926bd0f6fb76d53ffa9e933454ead919ed",
   "minAppVersion": 0,
   "totalNotices": 147,
   "categories": [
@@ -1406,7 +1406,7 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "d24f47149346440f",
+      "version": "a84f668f14990179",
       "count": 22,
       "categories": {
         "District Magistrate": [
