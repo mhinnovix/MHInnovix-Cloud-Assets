@@ -1,10 +1,116 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:19:12Z",
-  "ref": "8ed624c589c3fb86ed9fab13353fe30cd3ac5cad",
+  "generatedAt": "2026-12-13T15:17:51Z",
+  "ref": "2e43514bb5289908abed918f65c52fd4aa800efb",
   "minAppVersion": 0,
-  "totalNotices": 147,
+  "totalNotices": 148,
   "categories": [
+    {
+      "name": "WBPSC",
+      "count": 27,
+      "sub": [
+        {
+          "name": "Recruitment",
+          "count": 17
+        },
+        {
+          "name": "Examination",
+          "count": 8
+        },
+        {
+          "name": "Syllabus",
+          "count": 4
+        },
+        {
+          "name": "Admit Card",
+          "count": 2
+        },
+        {
+          "name": "Application Edit",
+          "count": 2
+        },
+        {
+          "name": "Edit Window",
+          "count": 2
+        },
+        {
+          "name": "Exam Schedule",
+          "count": 2
+        },
+        {
+          "name": "Government Jobs",
+          "count": 2
+        },
+        {
+          "name": "Judicial Service",
+          "count": 2
+        },
+        {
+          "name": "Personality Test",
+          "count": 2
+        },
+        {
+          "name": "Application Extension",
+          "count": 1
+        },
+        {
+          "name": "Clerkship Exam",
+          "count": 1
+        },
+        {
+          "name": "Departmental Exam",
+          "count": 1
+        },
+        {
+          "name": "Document Verification",
+          "count": 1
+        },
+        {
+          "name": "Examination Schedule",
+          "count": 1
+        },
+        {
+          "name": "Indicative Notice",
+          "count": 1
+        },
+        {
+          "name": "Medical",
+          "count": 1
+        },
+        {
+          "name": "Paramedical",
+          "count": 1
+        },
+        {
+          "name": "Promotion",
+          "count": 1
+        },
+        {
+          "name": "Public Service",
+          "count": 1
+        },
+        {
+          "name": "Recruitment Notice",
+          "count": 1
+        },
+        {
+          "name": "Result",
+          "count": 1
+        },
+        {
+          "name": "Results",
+          "count": 1
+        },
+        {
+          "name": "WBCS",
+          "count": 1
+        },
+        {
+          "name": "WBJS",
+          "count": 1
+        }
+      ]
+    },
     {
       "name": "WBBPE",
       "count": 26,
@@ -147,112 +253,6 @@
         },
         {
           "name": "Verification",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "WBPSC",
-      "count": 26,
-      "sub": [
-        {
-          "name": "Recruitment",
-          "count": 16
-        },
-        {
-          "name": "Examination",
-          "count": 7
-        },
-        {
-          "name": "Syllabus",
-          "count": 4
-        },
-        {
-          "name": "Admit Card",
-          "count": 2
-        },
-        {
-          "name": "Application Edit",
-          "count": 2
-        },
-        {
-          "name": "Edit Window",
-          "count": 2
-        },
-        {
-          "name": "Exam Schedule",
-          "count": 2
-        },
-        {
-          "name": "Government Jobs",
-          "count": 2
-        },
-        {
-          "name": "Personality Test",
-          "count": 2
-        },
-        {
-          "name": "Application Extension",
-          "count": 1
-        },
-        {
-          "name": "Clerkship Exam",
-          "count": 1
-        },
-        {
-          "name": "Departmental Exam",
-          "count": 1
-        },
-        {
-          "name": "Document Verification",
-          "count": 1
-        },
-        {
-          "name": "Examination Schedule",
-          "count": 1
-        },
-        {
-          "name": "Indicative Notice",
-          "count": 1
-        },
-        {
-          "name": "Judicial Service",
-          "count": 1
-        },
-        {
-          "name": "Medical",
-          "count": 1
-        },
-        {
-          "name": "Paramedical",
-          "count": 1
-        },
-        {
-          "name": "Promotion",
-          "count": 1
-        },
-        {
-          "name": "Public Service",
-          "count": 1
-        },
-        {
-          "name": "Recruitment Notice",
-          "count": 1
-        },
-        {
-          "name": "Result",
-          "count": 1
-        },
-        {
-          "name": "Results",
-          "count": 1
-        },
-        {
-          "name": "WBCS",
-          "count": 1
-        },
-        {
-          "name": "WBJS",
           "count": 1
         }
       ]
@@ -1406,8 +1406,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "f37b2b49d3a9d292",
-      "count": 22,
+      "version": "3202ed80f16efa98",
+      "count": 23,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1447,6 +1447,7 @@
         ],
         "WBPSC": [
           "Examination",
+          "Judicial Service",
           "Personality Test",
           "Public Service",
           "Recruitment",
@@ -2045,6 +2046,11 @@
   ],
   "recent": [
     {
+      "id": "20261211-01",
+      "month": "2026-12",
+      "addedAt": 1797175071000
+    },
+    {
       "id": "20261210-02",
       "month": "2026-12",
       "addedAt": 1796914809000
@@ -2238,16 +2244,11 @@
       "id": "20261125-01",
       "month": "2026-11",
       "addedAt": 1795601040000
-    },
-    {
-      "id": "20261124-01",
-      "month": "2026-11",
-      "addedAt": 1795584512000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "fe576cffd4894f8c",
-    "count": 118
+    "version": "1959918623421f26",
+    "count": 119
   }
 }
