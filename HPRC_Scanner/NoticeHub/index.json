@@ -1,119 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T15:12:20Z",
-  "ref": "f5b8ad66a90c463cbc431e0e16c6e60e860db2d7",
+  "generatedAt": "2026-12-15T11:24:27Z",
+  "ref": "936b3f8d61719e05abe5783f491fe89ce83fa4fc",
   "minAppVersion": 0,
-  "totalNotices": 149,
+  "totalNotices": 150,
   "categories": [
     {
-      "name": "WBPSC",
-      "count": 27,
-      "sub": [
-        {
-          "name": "Recruitment",
-          "count": 17
-        },
-        {
-          "name": "Examination",
-          "count": 8
-        },
-        {
-          "name": "Syllabus",
-          "count": 4
-        },
-        {
-          "name": "Admit Card",
-          "count": 2
-        },
-        {
-          "name": "Application Edit",
-          "count": 2
-        },
-        {
-          "name": "Edit Window",
-          "count": 2
-        },
-        {
-          "name": "Exam Schedule",
-          "count": 2
-        },
-        {
-          "name": "Government Jobs",
-          "count": 2
-        },
-        {
-          "name": "Judicial Service",
-          "count": 2
-        },
-        {
-          "name": "Personality Test",
-          "count": 2
-        },
-        {
-          "name": "Application Extension",
-          "count": 1
-        },
-        {
-          "name": "Clerkship Exam",
-          "count": 1
-        },
-        {
-          "name": "Departmental Exam",
-          "count": 1
-        },
-        {
-          "name": "Document Verification",
-          "count": 1
-        },
-        {
-          "name": "Examination Schedule",
-          "count": 1
-        },
-        {
-          "name": "Indicative Notice",
-          "count": 1
-        },
-        {
-          "name": "Medical",
-          "count": 1
-        },
-        {
-          "name": "Paramedical",
-          "count": 1
-        },
-        {
-          "name": "Promotion",
-          "count": 1
-        },
-        {
-          "name": "Public Service",
-          "count": 1
-        },
-        {
-          "name": "Recruitment Notice",
-          "count": 1
-        },
-        {
-          "name": "Result",
-          "count": 1
-        },
-        {
-          "name": "Results",
-          "count": 1
-        },
-        {
-          "name": "WBCS",
-          "count": 1
-        },
-        {
-          "name": "WBJS",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "WBBPE",
-      "count": 26,
+      "count": 27,
       "sub": [
         {
           "name": "Recruitment",
@@ -128,15 +22,15 @@
           "count": 3
         },
         {
+          "name": "Tender",
+          "count": 3
+        },
+        {
           "name": "Correction Window",
           "count": 2
         },
         {
           "name": "D.El.Ed",
-          "count": 2
-        },
-        {
-          "name": "Tender",
           "count": 2
         },
         {
@@ -244,6 +138,10 @@
           "count": 1
         },
         {
+          "name": "Sports",
+          "count": 1
+        },
+        {
           "name": "Suspension of Classes",
           "count": 1
         },
@@ -253,6 +151,112 @@
         },
         {
           "name": "Verification",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "WBPSC",
+      "count": 27,
+      "sub": [
+        {
+          "name": "Recruitment",
+          "count": 17
+        },
+        {
+          "name": "Examination",
+          "count": 8
+        },
+        {
+          "name": "Syllabus",
+          "count": 4
+        },
+        {
+          "name": "Admit Card",
+          "count": 2
+        },
+        {
+          "name": "Application Edit",
+          "count": 2
+        },
+        {
+          "name": "Edit Window",
+          "count": 2
+        },
+        {
+          "name": "Exam Schedule",
+          "count": 2
+        },
+        {
+          "name": "Government Jobs",
+          "count": 2
+        },
+        {
+          "name": "Judicial Service",
+          "count": 2
+        },
+        {
+          "name": "Personality Test",
+          "count": 2
+        },
+        {
+          "name": "Application Extension",
+          "count": 1
+        },
+        {
+          "name": "Clerkship Exam",
+          "count": 1
+        },
+        {
+          "name": "Departmental Exam",
+          "count": 1
+        },
+        {
+          "name": "Document Verification",
+          "count": 1
+        },
+        {
+          "name": "Examination Schedule",
+          "count": 1
+        },
+        {
+          "name": "Indicative Notice",
+          "count": 1
+        },
+        {
+          "name": "Medical",
+          "count": 1
+        },
+        {
+          "name": "Paramedical",
+          "count": 1
+        },
+        {
+          "name": "Promotion",
+          "count": 1
+        },
+        {
+          "name": "Public Service",
+          "count": 1
+        },
+        {
+          "name": "Recruitment Notice",
+          "count": 1
+        },
+        {
+          "name": "Result",
+          "count": 1
+        },
+        {
+          "name": "Results",
+          "count": 1
+        },
+        {
+          "name": "WBCS",
+          "count": 1
+        },
+        {
+          "name": "WBJS",
           "count": 1
         }
       ]
@@ -1414,8 +1418,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "e7b05d289a03e312",
-      "count": 24,
+      "version": "090a346a8bdae7f6",
+      "count": 25,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1445,6 +1449,7 @@
           "Internal Marks",
           "Procurement",
           "Quotation",
+          "Sports",
           "Tender"
         ],
         "WBBSE": [
@@ -2056,6 +2061,11 @@
   ],
   "recent": [
     {
+      "id": "20261215-01",
+      "month": "2026-12",
+      "addedAt": 1797333867000
+    },
+    {
       "id": "20261214-01",
       "month": "2026-12",
       "addedAt": 1797261062000
@@ -2249,16 +2259,11 @@
       "id": "20261125-02",
       "month": "2026-11",
       "addedAt": 1795754149000
-    },
-    {
-      "id": "20261123-03",
-      "month": "2026-11",
-      "addedAt": 1795683981000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "60a23672066960fb",
-    "count": 120
+    "version": "27d7a8abc93dfb7a",
+    "count": 121
   }
 }
