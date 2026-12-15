@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T11:24:27Z",
-  "ref": "936b3f8d61719e05abe5783f491fe89ce83fa4fc",
+  "generatedAt": "2026-12-15T11:25:06Z",
+  "ref": "4b427e26acab0f81ef26a246e716a52e16ca02b3",
   "minAppVersion": 0,
-  "totalNotices": 150,
+  "totalNotices": 151,
   "categories": [
     {
       "name": "WBBPE",
@@ -946,6 +946,28 @@
       ]
     },
     {
+      "name": "Finance",
+      "count": 2,
+      "sub": [
+        {
+          "name": "Administrative Expenditure",
+          "count": 1
+        },
+        {
+          "name": "Financial Powers",
+          "count": 1
+        },
+        {
+          "name": "Grievance",
+          "count": 1
+        },
+        {
+          "name": "WBiFMS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Infrastructure",
       "count": 2,
       "sub": [
@@ -1149,20 +1171,6 @@
         },
         {
           "name": "Public Notice",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance",
-      "count": 1,
-      "sub": [
-        {
-          "name": "Administrative Expenditure",
-          "count": 1
-        },
-        {
-          "name": "Financial Powers",
           "count": 1
         }
       ]
@@ -1418,8 +1426,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "090a346a8bdae7f6",
-      "count": 25,
+      "version": "8239401645209759",
+      "count": 26,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1427,7 +1435,9 @@
         ],
         "Finance": [
           "Administrative Expenditure",
-          "Financial Powers"
+          "Financial Powers",
+          "Grievance",
+          "WBiFMS"
         ],
         "Finance Department": [
           "Bid Evaluation",
@@ -2061,6 +2071,11 @@
   ],
   "recent": [
     {
+      "id": "20261210-03",
+      "month": "2026-12",
+      "addedAt": 1797333906000
+    },
+    {
       "id": "20261215-01",
       "month": "2026-12",
       "addedAt": 1797333867000
@@ -2254,16 +2269,11 @@
       "id": "20261126-01",
       "month": "2026-11",
       "addedAt": 1795770654000
-    },
-    {
-      "id": "20261125-02",
-      "month": "2026-11",
-      "addedAt": 1795754149000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "27d7a8abc93dfb7a",
-    "count": 121
+    "version": "1160c4db8ecc7750",
+    "count": 122
   }
 }
