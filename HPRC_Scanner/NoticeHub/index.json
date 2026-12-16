@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T13:55:52Z",
-  "ref": "019eee7fe4bd433eb2e16ff00ce0f6a93142c566",
+  "generatedAt": "2026-12-16T09:32:00Z",
+  "ref": "967a867b909ea2c047d5d600ca694881d6063599",
   "minAppVersion": 0,
-  "totalNotices": 152,
+  "totalNotices": 153,
   "categories": [
     {
       "name": "WBBPE",
@@ -165,7 +165,7 @@
     },
     {
       "name": "WBPSC",
-      "count": 27,
+      "count": 28,
       "sub": [
         {
           "name": "Recruitment",
@@ -173,7 +173,7 @@
         },
         {
           "name": "Examination",
-          "count": 8
+          "count": 9
         },
         {
           "name": "Syllabus",
@@ -181,7 +181,7 @@
         },
         {
           "name": "Admit Card",
-          "count": 2
+          "count": 3
         },
         {
           "name": "Application Edit",
@@ -1434,8 +1434,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "83eaf2f998d599f3",
-      "count": 27,
+      "version": "5fbad39fd30ac73e",
+      "count": 28,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1482,6 +1482,7 @@
           "School Holidays"
         ],
         "WBPSC": [
+          "Admit Card",
           "Examination",
           "Judicial Service",
           "Personality Test",
@@ -2082,6 +2083,11 @@
   ],
   "recent": [
     {
+      "id": "20261216-01",
+      "month": "2026-12",
+      "addedAt": 1797413519000
+    },
+    {
       "id": "20261215-02",
       "month": "2026-12",
       "addedAt": 1797342952000
@@ -2275,16 +2281,11 @@
       "id": "20261127-02",
       "month": "2026-11",
       "addedAt": 1795774965000
-    },
-    {
-      "id": "20261127-01",
-      "month": "2026-11",
-      "addedAt": 1795774911000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "75687d7e5b705767",
-    "count": 123
+    "version": "6c3fefaacaab4263",
+    "count": 124
   }
 }
