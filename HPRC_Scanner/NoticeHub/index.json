@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T09:34:20Z",
-  "ref": "429360494bd6bf15c231600d145b32e1ca6fee10",
+  "generatedAt": "2026-12-17T09:35:25Z",
+  "ref": "a0abbec29ba9da30c94d790fcf82b14102d988b9",
   "minAppVersion": 0,
-  "totalNotices": 157,
+  "totalNotices": 158,
   "categories": [
     {
       "name": "WBBPE",
@@ -834,6 +834,40 @@
       ]
     },
     {
+      "name": "Finance",
+      "count": 3,
+      "sub": [
+        {
+          "name": "Administrative Expenditure",
+          "count": 1
+        },
+        {
+          "name": "Financial Powers",
+          "count": 1
+        },
+        {
+          "name": "Grievance",
+          "count": 1
+        },
+        {
+          "name": "Infrastructure",
+          "count": 1
+        },
+        {
+          "name": "Policy Update",
+          "count": 1
+        },
+        {
+          "name": "PPP Framework",
+          "count": 1
+        },
+        {
+          "name": "WBiFMS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Miscellaneous",
       "count": 3,
       "sub": [
@@ -969,28 +1003,6 @@
         },
         {
           "name": "Student Profile Creation",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Administrative Expenditure",
-          "count": 1
-        },
-        {
-          "name": "Financial Powers",
-          "count": 1
-        },
-        {
-          "name": "Grievance",
-          "count": 1
-        },
-        {
-          "name": "WBiFMS",
           "count": 1
         }
       ]
@@ -1454,8 +1466,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "4d3721ca772d88b6",
-      "count": 32,
+      "version": "885bd0a2a8b8e29d",
+      "count": 33,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1465,6 +1477,9 @@
           "Administrative Expenditure",
           "Financial Powers",
           "Grievance",
+          "Infrastructure",
+          "PPP Framework",
+          "Policy Update",
           "WBiFMS"
         ],
         "Finance Department": [
@@ -2108,6 +2123,11 @@
   ],
   "recent": [
     {
+      "id": "20261216-05",
+      "month": "2026-12",
+      "addedAt": 1797500125000
+    },
+    {
       "id": "20261215-03",
       "month": "2026-12",
       "addedAt": 1797500060000
@@ -2301,16 +2321,11 @@
       "id": "20261130-02",
       "month": "2026-11",
       "addedAt": 1796042144000
-    },
-    {
-      "id": "20261130-01",
-      "month": "2026-11",
-      "addedAt": 1796025889000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "445c5a51cc01a0df",
-    "count": 128
+    "version": "abd5923dde03c106",
+    "count": 129
   }
 }
