@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T12:36:23Z",
-  "ref": "eba194c00dce3a2e1e8c783b94aac0eb47b494f8",
+  "generatedAt": "2026-12-17T07:28:13Z",
+  "ref": "122ed931c7e04e4369e5c8e7cb731c9fca09ae6c",
   "minAppVersion": 0,
-  "totalNotices": 155,
+  "totalNotices": 156,
   "categories": [
     {
       "name": "WBBPE",
@@ -425,19 +425,19 @@
     },
     {
       "name": "WBSSC",
-      "count": 14,
+      "count": 15,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 11
+          "count": 12
+        },
+        {
+          "name": "Counselling",
+          "count": 3
         },
         {
           "name": "Interview Schedule",
           "count": 3
-        },
-        {
-          "name": "Counselling",
-          "count": 2
         },
         {
           "name": "Examination",
@@ -1442,8 +1442,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "6418d7cd6b2971e9",
-      "count": 30,
+      "version": "47cbe32b32e6b29f",
+      "count": 31,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -2093,6 +2093,11 @@
   ],
   "recent": [
     {
+      "id": "20261216-04",
+      "month": "2026-12",
+      "addedAt": 1797492493000
+    },
+    {
       "id": "20261216-03",
       "month": "2026-12",
       "addedAt": 1797424582000
@@ -2286,16 +2291,11 @@
       "id": "20261127-05",
       "month": "2026-11",
       "addedAt": 1795787385000
-    },
-    {
-      "id": "20261127-04",
-      "month": "2026-11",
-      "addedAt": 1795787321000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "f75b3993b2234f9f",
-    "count": 126
+    "version": "e52ce68fb60f1679",
+    "count": 127
   }
 }
