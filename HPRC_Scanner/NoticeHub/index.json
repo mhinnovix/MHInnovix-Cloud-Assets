@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T09:35:25Z",
-  "ref": "a0abbec29ba9da30c94d790fcf82b14102d988b9",
+  "generatedAt": "2026-12-18T04:53:29Z",
+  "ref": "eeed8ae3dbbafa6655c668ad97466d8613285bfa",
   "minAppVersion": 0,
-  "totalNotices": 158,
+  "totalNotices": 159,
   "categories": [
     {
       "name": "WBBPE",
@@ -717,10 +717,14 @@
     },
     {
       "name": "PBSSM",
-      "count": 6,
+      "count": 7,
       "sub": [
         {
           "name": "APAAR ID",
+          "count": 2
+        },
+        {
+          "name": "Teacher Training",
           "count": 2
         },
         {
@@ -733,6 +737,10 @@
         },
         {
           "name": "FLN",
+          "count": 1
+        },
+        {
+          "name": "FLN Program",
           "count": 1
         },
         {
@@ -757,10 +765,6 @@
         },
         {
           "name": "Student Enrolment",
-          "count": 1
-        },
-        {
-          "name": "Teacher Training",
           "count": 1
         }
       ]
@@ -1466,8 +1470,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "885bd0a2a8b8e29d",
-      "count": 33,
+      "version": "1572d5a3de3e8f87",
+      "count": 34,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1496,6 +1500,10 @@
           "Digital Screening",
           "Education Department",
           "School Administration"
+        ],
+        "PBSSM": [
+          "FLN Program",
+          "Teacher Training"
         ],
         "WBBPE": [
           "D.El.Ed",
@@ -2123,6 +2131,11 @@
   ],
   "recent": [
     {
+      "id": "20261217-01",
+      "month": "2026-12",
+      "addedAt": 1797569608000
+    },
+    {
       "id": "20261216-05",
       "month": "2026-12",
       "addedAt": 1797500125000
@@ -2316,16 +2329,11 @@
       "id": "20261128-01",
       "month": "2026-11",
       "addedAt": 1796124134000
-    },
-    {
-      "id": "20261130-02",
-      "month": "2026-11",
-      "addedAt": 1796042144000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "abd5923dde03c106",
-    "count": 129
+    "version": "044e494f4e437f63",
+    "count": 130
   }
 }
