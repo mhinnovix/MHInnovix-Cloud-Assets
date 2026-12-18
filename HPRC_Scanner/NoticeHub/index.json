@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T11:59:04Z",
-  "ref": "66b66b9b4dcbf58e91f01d3b38e1a84e283e5f4b",
+  "generatedAt": "2026-12-18T16:19:06Z",
+  "ref": "7f31a7cd4e5578da6f26498b6cb1b33225bce885",
   "minAppVersion": 0,
-  "totalNotices": 160,
+  "totalNotices": 161,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 30,
+      "count": 31,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 11
+          "count": 12
         },
         {
           "name": "Interview",
@@ -35,6 +35,10 @@
         },
         {
           "name": "Correction Window",
+          "count": 2
+        },
+        {
+          "name": "Special Education",
           "count": 2
         },
         {
@@ -143,10 +147,6 @@
         },
         {
           "name": "Security Agency",
-          "count": 1
-        },
-        {
-          "name": "Special Education",
           "count": 1
         },
         {
@@ -1470,8 +1470,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "bfdc89b8701f0987",
-      "count": 35,
+      "version": "1dab6b0e13e79d23",
+      "count": 36,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -2132,6 +2132,11 @@
   ],
   "recent": [
     {
+      "id": "20261218-02",
+      "month": "2026-12",
+      "addedAt": 1797610746000
+    },
+    {
       "id": "20261218-01",
       "month": "2026-12",
       "addedAt": 1797595144000
@@ -2325,16 +2330,11 @@
       "id": "20261130-04",
       "month": "2026-11",
       "addedAt": 1796124321000
-    },
-    {
-      "id": "20261130-03",
-      "month": "2026-11",
-      "addedAt": 1796124242000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "2197ad03d14d4f38",
-    "count": 131
+    "version": "9de7b2a7adc21bf7",
+    "count": 132
   }
 }
