@@ -36,8 +36,6 @@
       "id": "qr_how_to_add",
       "category": "qr_bsp",
       "order": 1,
-      "badge": "NEW",
-      "badgeColor": "#E65100",
       "defaultExpanded": true,
       "qEn": "How do I get the official Banglar Shiksha QR Code & 14-digit BSP ID in my 1-Page HPRC PDF?",
       "qBn": "1-Page HPRC PDF-এ অফিশিয়াল Banglar Shiksha QR Code ও 14-digit BSP ID কীভাবে যুক্ত করব?",
@@ -112,22 +110,6 @@
           "title": "টিপ",
           "text": "সিঙ্ক হয়ে গেলে Student Profiles থেকে যেকোনো স্টুডেন্ট খুলে উপরের <b>QR icon</b> ট্যাপ করলেই QR দেখা, লিংক খোলা ও WhatsApp-এ শেয়ার করা যাবে।"
         }
-      ],
-      "links": [
-        {
-          "labelEn": "Open Student Profiles",
-          "labelBn": "Student Profiles খুলুন",
-          "url": "app://student_profiles",
-          "colorLight": "#0288D1",
-          "colorDark": "#4FC3F7"
-        },
-        {
-          "labelEn": "Open SMS Portal",
-          "labelBn": "SMS Portal খুলুন",
-          "url": "app://sms_portal_import",
-          "colorLight": "#00695C",
-          "colorDark": "#4DB6AC"
-        }
       ]
     },
     {
@@ -145,7 +127,7 @@
           "type": "callout",
           "tone": "info",
           "title": "What to do",
-          "text": "Ask your HOI for the downloaded HPRC PDF once, then use <b>Sync QR & BSP ID Manually</b> in Student Profiles. Your marks and spellings will not be overwritten."
+          "text": "Ask your HOI for the downloaded HPRC PDF once, then use <b>Sync QR & BSP ID Manually</b> in <a href='app://student_profiles'>Student Profiles</a>. Your marks and spellings will not be overwritten."
         }
       ],
       "aBn": [
@@ -157,14 +139,7 @@
           "type": "callout",
           "tone": "info",
           "title": "করণীয়",
-          "text": "HOI-এর কাছ থেকে ডাউনলোড করা HPRC PDF নিয়ে Student Profiles-এর <b>Sync QR & BSP ID Manually</b> অপশন ব্যবহার করুন। এতে আপনার সেভ করা কোনো নম্বর বা নাম বদলাবে না।"
-        }
-      ],
-      "links": [
-        {
-          "labelEn": "Go to Student Profiles",
-          "labelBn": "Student Profiles-এ যান",
-          "url": "app://student_profiles"
+          "text": "HOI-এর কাছ থেকে ডাউনলোড করা HPRC PDF নিয়ে <a href='app://student_profiles'>Student Profiles</a>-এর <b>Sync QR & BSP ID Manually</b> অপশন ব্যবহার করুন। এতে আপনার সেভ করা কোনো নম্বর বা নাম বদলাবে না।"
         }
       ]
     },
@@ -184,7 +159,7 @@
           "items": [
             "Editing a student's marks or name <b>never erases</b> their synced QR Code or BSP ID.",
             "Deleting a student removes their record completely — importing them again fetches everything fresh.",
-            "No Aadhaar, photo, DOB, phone number, or CWSN data is stored."
+            "No Aadhaar, photo, DOB, phone number, or CWSN data is stored. Manage backup in <a href='app://settings'>Settings</a> or read our <a href='https://mhinnovix.github.io/hprcscanner/legal/'>Privacy & Legal</a> policy."
           ]
         }
       ],
@@ -198,22 +173,8 @@
           "items": [
             "নম্বর বা নাম এডিট করলে সিঙ্ক করা QR Code বা BSP ID <b>কখনো মুছে যায় না</b>।",
             "স্টুডেন্ট ডিলিট করলে তার সব তথ্য (QR/BSP সহ) মুছে যায়।",
-            "Aadhaar, ছবি, জন্মতারিখ, ফোন নম্বর বা CWSN তথ্য অ্যাপে সংরক্ষণ করা হয় না।"
+            "Aadhaar, ছবি, জন্মতারিখ, ফোন নম্বর বা CWSN তথ্য অ্যাপে সংরক্ষণ করা হয় না। ব্যাকআপ দেখতে <a href='app://settings'>Settings</a> খুলুন অথবা আমাদের <a href='https://mhinnovix.github.io/hprcscanner/legal/'>Privacy & Legal</a> পেজ পড়ুন।"
           ]
-        }
-      ],
-      "links": [
-        {
-          "labelEn": "Open Settings (Backup)",
-          "labelBn": "Settings খুলুন (Backup)",
-          "url": "app://settings"
-        },
-        {
-          "labelEn": "Privacy & Legal",
-          "labelBn": "Privacy ও Legal",
-          "url": "https://mhinnovix.github.io/hprcscanner/legal/",
-          "colorLight": "#4527A0",
-          "colorDark": "#B39DDB"
         }
       ]
     },
@@ -245,29 +206,13 @@
       "aEn": [
         {
           "type": "text",
-          "text": "Send us a message directly from Help & Support or check official notices in Notice Hub."
+          "text": "Send us a message directly from <a href='app://support'>Help & Support</a> or check official notices in <a href='app://notice_hub'>Notice Hub</a>."
         }
       ],
       "aBn": [
         {
           "type": "text",
-          "text": "সরাসরি Help & Support থেকে আমাদের মেসেজ পাঠাতে পারেন, অথবা Notice Hub-এ নতুন আপডেট দেখতে পারেন।"
-        }
-      ],
-      "links": [
-        {
-          "labelEn": "Open Help & Support",
-          "labelBn": "Help & Support খুলুন",
-          "url": "app://support",
-          "colorLight": "#1565C0",
-          "colorDark": "#64B5F6"
-        },
-        {
-          "labelEn": "Open Notice Hub",
-          "labelBn": "Notice Hub খুলুন",
-          "url": "app://notice_hub",
-          "colorLight": "#00695C",
-          "colorDark": "#4DB6AC"
+          "text": "সরাসরি <a href='app://support'>Help & Support</a> থেকে আমাদের মেসেজ পাঠাতে পারেন, অথবা <a href='app://notice_hub'>Notice Hub</a>-এ নতুন আপডেট দেখতে পারেন।"
         }
       ]
     }
