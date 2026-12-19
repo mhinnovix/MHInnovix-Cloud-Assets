@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "titleEn": "Frequently Asked Questions",
+  "titleBn": "সাধারণ জিজ্ঞাসা (FAQ)",
+  "subtitleEn": "Quick guides for QR Code, BSP ID, Portal Import & more",
+  "subtitleBn": "QR Code, BSP ID, Portal Import ও নতুন ফিচারের সহজ গাইড",
+  "categories": [
+    {
+      "id": "qr_bsp",
+      "order": 1,
+      "titleEn": "QR Code & BSP ID",
+      "titleBn": "QR Code ও BSP ID",
+      "colorLight": "#0277BD",
+      "colorDark": "#4FC3F7"
+    },
+    {
+      "id": "portal",
+      "order": 2,
+      "titleEn": "SMS Portal",
+      "titleBn": "SMS Portal",
+      "colorLight": "#00695C",
+      "colorDark": "#4DB6AC"
+    },
+    {
+      "id": "backup_pdf",
+      "order": 3,
+      "titleEn": "Backup & PDF",
+      "titleBn": "Backup ও PDF",
+      "colorLight": "#6A1B9A",
+      "colorDark": "#CE93D8"
+    }
+  ],
+  "items": [
+    {
+      "id": "qr_how_to_add",
+      "category": "qr_bsp",
+      "order": 1,
+      "badge": "NEW",
+      "badgeColor": "#E65100",
+      "defaultExpanded": true,
+      "qEn": "How do I get the official Banglar Shiksha QR Code & 14-digit BSP ID in my 1-Page HPRC PDF?",
+      "qBn": "1-Page HPRC PDF-এ অফিশিয়াল Banglar Shiksha QR Code ও 14-digit BSP ID কীভাবে যুক্ত করব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "There are <b>two ways</b> to sync each student's official QR Code and real <c light='#0277BD' dark='#4FC3F7'><b>14-digit BSP ID</b></c>:"
+        },
+        {
+          "type": "heading",
+          "text": "1. Automatic (School ID login required)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open <a href='app://sms_portal_import'>SMS Portal → Import from SMS Portal</a>.",
+            "Log in with your <b>School ID</b> (Teacher AT logins cannot access official report cards).",
+            "Select Class & Section and run Import — QR Code & 14-digit BSP ID will sync automatically after marks."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. Manual from Portal PDF (Works for all teachers)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Download the Bulk or Individual HPRC Marksheet PDF from Banglar Shiksha (via School ID or your HOI).",
+            "Open <a href='app://student_profiles'>Student Profiles</a> → 3-dots menu → <b>Sync QR & BSP ID Manually</b>.",
+            "Keep internet <b>ON</b> so the real 14-digit BSP ID is fetched for each QR code."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Tip",
+          "text": "Once synced, open any student from Student Profiles and tap the <b>QR icon</b> in the top bar to view, open, or share the QR card on WhatsApp."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "প্রতিটি শিক্ষার্থীর অফিশিয়াল QR Code ও আসল <c light='#0277BD' dark='#4FC3F7'><b>14-digit BSP ID</b></c> যুক্ত করার <b>২টি সহজ উপায়</b> আছে:"
+        },
+        {
+          "type": "heading",
+          "text": "1. অটোমেটিক (School ID লগইন বাধ্যতামূলক)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "<a href='app://sms_portal_import'>SMS Portal → Import from SMS Portal</a> খুলুন।",
+            "আপনার <b>School ID</b> দিয়ে লগইন করুন (Teacher AT লগইনে অফিশিয়াল রিপোর্ট কার্ড ব্লক থাকে)।",
+            "Class ও Section বেছে Import চালু করুন — নম্বর সিঙ্কের পর QR Code ও 14-digit BSP ID অটো সেভ হয়ে যাবে।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. ম্যানুয়ালি Portal PDF থেকে (সব শিক্ষকের জন্য)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Banglar Shiksha থেকে Bulk বা Individual HPRC Marksheet PDF ডাউনলোড করুন (School ID বা HOI-এর কাছ থেকে)।",
+            "<a href='app://student_profiles'>Student Profiles</a> → 3-dots মেনু → <b>Sync QR & BSP ID Manually</b> ট্যাপ করুন।",
+            "ইন্টারনেট <b>ON</b> রাখুন যাতে প্রতিটি QR-এর আসল 14-digit BSP ID অটোমেটিক চলে আসে।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "টিপ",
+          "text": "সিঙ্ক হয়ে গেলে Student Profiles থেকে যেকোনো স্টুডেন্ট খুলে উপরের <b>QR icon</b> ট্যাপ করলেই QR দেখা, লিংক খোলা ও WhatsApp-এ শেয়ার করা যাবে।"
+        }
+      ],
+      "links": [
+        {
+          "labelEn": "Open Student Profiles",
+          "labelBn": "Student Profiles খুলুন",
+          "url": "app://student_profiles",
+          "colorLight": "#0288D1",
+          "colorDark": "#4FC3F7"
+        },
+        {
+          "labelEn": "Open SMS Portal",
+          "labelBn": "SMS Portal খুলুন",
+          "url": "app://sms_portal_import",
+          "colorLight": "#00695C",
+          "colorDark": "#4DB6AC"
+        }
+      ]
+    },
+    {
+      "id": "qr_teacher_at",
+      "category": "portal",
+      "order": 2,
+      "qEn": "Why didn't QR Code & BSP ID fetch automatically with my Teacher (AT) login?",
+      "qBn": "Teacher (AT) লগইন দিয়ে Import করলে QR Code ও BSP ID এল না কেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Banglar Shiksha only allows <b>School ID (HOI)</b> logins to open official report cards (<code>report_card/view</code>). Teacher (AT) logins see <c light='#C62828' dark='#FF8A80'>\"You are not the authorised person\"</c>."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "What to do",
+          "text": "Ask your HOI for the downloaded HPRC PDF once, then use <b>Sync QR & BSP ID Manually</b> in Student Profiles. Your marks and spellings will not be overwritten."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "Banglar Shiksha শুধুমাত্র <b>School ID (HOI)</b> লগইনকে অফিশিয়াল রিপোর্ট কার্ড খোলার অনুমতি দেয়। Teacher (AT) লগইনে পোর্টাল <c light='#C62828' dark='#FF8A80'>\"You are not the authorised person\"</c> দেখায়।"
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "করণীয়",
+          "text": "HOI-এর কাছ থেকে ডাউনলোড করা HPRC PDF নিয়ে Student Profiles-এর <b>Sync QR & BSP ID Manually</b> অপশন ব্যবহার করুন। এতে আপনার সেভ করা কোনো নম্বর বা নাম বদলাবে না।"
+        }
+      ],
+      "links": [
+        {
+          "labelEn": "Go to Student Profiles",
+          "labelBn": "Student Profiles-এ যান",
+          "url": "app://student_profiles"
+        }
+      ]
+    },
+    {
+      "id": "backup_qr_safe",
+      "category": "backup_pdf",
+      "order": 3,
+      "qEn": "Are QR Codes and 14-digit BSP IDs backed up to Google Drive?",
+      "qBn": "QR Code ও 14-digit BSP ID কি Google Drive-এ ব্যাকআপ থাকে?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "<b>Yes!</b> Both <b>bspId</b> and <b>portalQrUrl</b> are included in your encrypted Google Drive backup and merge automatically across devices."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Editing a student's marks or name <b>never erases</b> their synced QR Code or BSP ID.",
+            "Deleting a student removes their record completely — importing them again fetches everything fresh.",
+            "No Aadhaar, photo, DOB, phone number, or CWSN data is stored."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>হ্যাঁ!</b> <b>bspId</b> ও <b>portalQrUrl</b> দুটিই আপনার এনক্রিপ্টেড Google Drive ব্যাকআপে সেভ থাকে এবং অন্য ফোনে Restore করলেও অটো-মার্জ হয়।"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "নম্বর বা নাম এডিট করলে সিঙ্ক করা QR Code বা BSP ID <b>কখনো মুছে যায় না</b>।",
+            "স্টুডেন্ট ডিলিট করলে তার সব তথ্য (QR/BSP সহ) মুছে যায়।",
+            "Aadhaar, ছবি, জন্মতারিখ, ফোন নম্বর বা CWSN তথ্য অ্যাপে সংরক্ষণ করা হয় না।"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "labelEn": "Open Settings (Backup)",
+          "labelBn": "Settings খুলুন (Backup)",
+          "url": "app://settings"
+        },
+        {
+          "labelEn": "Privacy & Legal",
+          "labelBn": "Privacy ও Legal",
+          "url": "https://mhinnovix.github.io/hprcscanner/legal/",
+          "colorLight": "#4527A0",
+          "colorDark": "#B39DDB"
+        }
+      ]
+    },
+    {
+      "id": "pdf_missing_qr",
+      "category": "backup_pdf",
+      "order": 4,
+      "qEn": "What if a student doesn't have a QR Code yet when I download the PDF?",
+      "qBn": "কোনো স্টুডেন্টের QR Code সিঙ্ক না থাকলে PDF-এ কী দেখাবে?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "The empty <b>\"QR CODE\"</b> box and scan instruction line are <b>automatically hidden</b>, leaving your logo and educational disclaimer cleanly centered."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "খালি <b>\"QR CODE\"</b> বক্স ও স্ক্যান করার লেখাটি <b>অটোমেটিক লুকিয়ে যাবে</b> — নিচে শুধু অ্যাপের লোগো ও সাধারণ ডিসক্লেইমার পরিষ্কারভাবে থাকবে।"
+        }
+      ]
+    },
+    {
+      "id": "support_more",
+      "category": "portal",
+      "order": 5,
+      "qEn": "Still need help or found an issue?",
+      "qBn": "আরও সাহায্য দরকার বা কোনো সমস্যা পেয়েছেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Send us a message directly from Help & Support or check official notices in Notice Hub."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "সরাসরি Help & Support থেকে আমাদের মেসেজ পাঠাতে পারেন, অথবা Notice Hub-এ নতুন আপডেট দেখতে পারেন।"
+        }
+      ],
+      "links": [
+        {
+          "labelEn": "Open Help & Support",
+          "labelBn": "Help & Support খুলুন",
+          "url": "app://support",
+          "colorLight": "#1565C0",
+          "colorDark": "#64B5F6"
+        },
+        {
+          "labelEn": "Open Notice Hub",
+          "labelBn": "Notice Hub খুলুন",
+          "url": "app://notice_hub",
+          "colorLight": "#00695C",
+          "colorDark": "#4DB6AC"
+        }
+      ]
+    }
+  ]
+}
