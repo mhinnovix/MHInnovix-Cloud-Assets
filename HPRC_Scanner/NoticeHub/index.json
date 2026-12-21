@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:30:27Z",
-  "ref": "3bcd219ad05f4bc4a86e8d7b8ccc9430103163ba",
+  "generatedAt": "2026-12-21T14:32:09Z",
+  "ref": "268e0fe2f0ac1daa17073e9bfa2d79d4c70cce6c",
   "minAppVersion": 0,
-  "totalNotices": 163,
+  "totalNotices": 164,
   "categories": [
     {
       "name": "WBBPE",
@@ -808,6 +808,48 @@
       ]
     },
     {
+      "name": "Finance",
+      "count": 4,
+      "sub": [
+        {
+          "name": "Administrative Expenditure",
+          "count": 1
+        },
+        {
+          "name": "Financial Powers",
+          "count": 1
+        },
+        {
+          "name": "Government Policy",
+          "count": 1
+        },
+        {
+          "name": "Grievance",
+          "count": 1
+        },
+        {
+          "name": "Infrastructure",
+          "count": 1
+        },
+        {
+          "name": "Investment",
+          "count": 1
+        },
+        {
+          "name": "Policy Update",
+          "count": 1
+        },
+        {
+          "name": "PPP Framework",
+          "count": 1
+        },
+        {
+          "name": "WBiFMS",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Samagra Shiksha Mission",
       "count": 4,
       "sub": [
@@ -841,40 +883,6 @@
         },
         {
           "name": "Webniar",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Finance",
-      "count": 3,
-      "sub": [
-        {
-          "name": "Administrative Expenditure",
-          "count": 1
-        },
-        {
-          "name": "Financial Powers",
-          "count": 1
-        },
-        {
-          "name": "Grievance",
-          "count": 1
-        },
-        {
-          "name": "Infrastructure",
-          "count": 1
-        },
-        {
-          "name": "Policy Update",
-          "count": 1
-        },
-        {
-          "name": "PPP Framework",
-          "count": 1
-        },
-        {
-          "name": "WBiFMS",
           "count": 1
         }
       ]
@@ -1478,8 +1486,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "32841512e563a375",
-      "count": 38,
+      "version": "44d48666a7589d30",
+      "count": 39,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1488,8 +1496,10 @@
         "Finance": [
           "Administrative Expenditure",
           "Financial Powers",
+          "Government Policy",
           "Grievance",
           "Infrastructure",
+          "Investment",
           "PPP Framework",
           "Policy Update",
           "WBiFMS"
@@ -2143,6 +2153,11 @@
   ],
   "recent": [
     {
+      "id": "20261221-02",
+      "month": "2026-12",
+      "addedAt": 1797863529000
+    },
+    {
       "id": "20261216-06",
       "month": "2026-12",
       "addedAt": 1797863427000
@@ -2336,16 +2351,11 @@
       "id": "20261202-01",
       "month": "2026-12",
       "addedAt": 1796218940000
-    },
-    {
-      "id": "20261130-06",
-      "month": "2026-11",
-      "addedAt": 1796124480000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "2dbc804d92710ba2",
-    "count": 134
+    "version": "539b6eb5d3ff419f",
+    "count": 135
   }
 }
