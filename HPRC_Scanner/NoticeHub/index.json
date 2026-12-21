@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:28:51Z",
-  "ref": "b7efe68df833878f2b711fca5f6e30f0abd378d6",
+  "generatedAt": "2026-12-21T14:30:27Z",
+  "ref": "3bcd219ad05f4bc4a86e8d7b8ccc9430103163ba",
   "minAppVersion": 0,
-  "totalNotices": 162,
+  "totalNotices": 163,
   "categories": [
     {
       "name": "WBBPE",
@@ -173,15 +173,15 @@
     },
     {
       "name": "WBPSC",
-      "count": 29,
+      "count": 30,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 17
+          "count": 18
         },
         {
           "name": "Examination",
-          "count": 10
+          "count": 11
         },
         {
           "name": "Admit Card",
@@ -241,6 +241,10 @@
         },
         {
           "name": "Medical",
+          "count": 1
+        },
+        {
+          "name": "OBC Update",
           "count": 1
         },
         {
@@ -1474,8 +1478,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "fc234a998f13e8f8",
-      "count": 37,
+      "version": "32841512e563a375",
+      "count": 38,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1540,6 +1544,7 @@
           "Admit Card",
           "Examination",
           "Judicial Service",
+          "OBC Update",
           "Personality Test",
           "Public Service",
           "Recruitment",
@@ -2138,6 +2143,11 @@
   ],
   "recent": [
     {
+      "id": "20261216-06",
+      "month": "2026-12",
+      "addedAt": 1797863427000
+    },
+    {
       "id": "20261221-01",
       "month": "2026-12",
       "addedAt": 1797863331000
@@ -2331,16 +2341,11 @@
       "id": "20261130-06",
       "month": "2026-11",
       "addedAt": 1796124480000
-    },
-    {
-      "id": "20261130-05",
-      "month": "2026-11",
-      "addedAt": 1796124387000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "98422baacce05bf3",
-    "count": 133
+    "version": "2dbc804d92710ba2",
+    "count": 134
   }
 }
