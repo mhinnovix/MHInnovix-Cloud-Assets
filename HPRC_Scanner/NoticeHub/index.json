@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T16:19:06Z",
-  "ref": "7f31a7cd4e5578da6f26498b6cb1b33225bce885",
+  "generatedAt": "2026-12-21T14:28:51Z",
+  "ref": "b7efe68df833878f2b711fca5f6e30f0abd378d6",
   "minAppVersion": 0,
-  "totalNotices": 161,
+  "totalNotices": 162,
   "categories": [
     {
       "name": "WBBPE",
@@ -597,8 +597,12 @@
     },
     {
       "name": "WBBSE",
-      "count": 9,
+      "count": 10,
       "sub": [
+        {
+          "name": "Examination",
+          "count": 2
+        },
         {
           "name": "Academic Calendar",
           "count": 1
@@ -616,7 +620,7 @@
           "count": 1
         },
         {
-          "name": "Examination",
+          "name": "Enrollment",
           "count": 1
         },
         {
@@ -1470,8 +1474,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "1dab6b0e13e79d23",
-      "count": 36,
+      "version": "fc234a998f13e8f8",
+      "count": 37,
       "categories": {
         "District Magistrate": [
           "Hooghly",
@@ -1522,6 +1526,8 @@
         "WBBSE": [
           "Academic Calendar",
           "Certificate Distribution",
+          "Enrollment",
+          "Examination",
           "Holiday Calendar",
           "Holiday Guidelines",
           "Madhyamik Examination",
@@ -2132,6 +2138,11 @@
   ],
   "recent": [
     {
+      "id": "20261221-01",
+      "month": "2026-12",
+      "addedAt": 1797863331000
+    },
+    {
       "id": "20261218-02",
       "month": "2026-12",
       "addedAt": 1797610746000
@@ -2325,16 +2336,11 @@
       "id": "20261130-05",
       "month": "2026-11",
       "addedAt": 1796124387000
-    },
-    {
-      "id": "20261130-04",
-      "month": "2026-11",
-      "addedAt": 1796124321000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "9de7b2a7adc21bf7",
-    "count": 132
+    "version": "98422baacce05bf3",
+    "count": 133
   }
 }
