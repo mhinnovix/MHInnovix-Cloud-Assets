@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:32:09Z",
-  "ref": "268e0fe2f0ac1daa17073e9bfa2d79d4c70cce6c",
+  "generatedAt": "2026-12-21T18:44:20Z",
+  "ref": "81598e2b7b88e4c0d4b0a0aef83800ec25e19290",
   "minAppVersion": 0,
-  "totalNotices": 164,
+  "totalNotices": 165,
   "categories": [
     {
       "name": "WBBPE",
@@ -888,6 +888,40 @@
       ]
     },
     {
+      "name": "Directorate of School Education",
+      "count": 3,
+      "sub": [
+        {
+          "name": "CCRT",
+          "count": 1
+        },
+        {
+          "name": "Cultural Event",
+          "count": 1
+        },
+        {
+          "name": "Jago Yuva Jago Bharat",
+          "count": 1
+        },
+        {
+          "name": "Primary Teachers",
+          "count": 1
+        },
+        {
+          "name": "Registration",
+          "count": 1
+        },
+        {
+          "name": "School Notification",
+          "count": 1
+        },
+        {
+          "name": "Unauthorised Absence",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Miscellaneous",
       "count": 3,
       "sub": [
@@ -935,32 +969,6 @@
         },
         {
           "name": "Staff Release",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Directorate of School Education",
-      "count": 2,
-      "sub": [
-        {
-          "name": "CCRT",
-          "count": 1
-        },
-        {
-          "name": "Jago Yuva Jago Bharat",
-          "count": 1
-        },
-        {
-          "name": "Primary Teachers",
-          "count": 1
-        },
-        {
-          "name": "Registration",
-          "count": 1
-        },
-        {
-          "name": "Unauthorised Absence",
           "count": 1
         }
       ]
@@ -1486,9 +1494,13 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "44d48666a7589d30",
-      "count": 39,
+      "version": "441258ddd7596960",
+      "count": 40,
       "categories": {
+        "Directorate of School Education": [
+          "Cultural Event",
+          "School Notification"
+        ],
         "District Magistrate": [
           "Hooghly",
           "PM POSHAN"
@@ -2153,6 +2165,11 @@
   ],
   "recent": [
     {
+      "id": "20261221-03",
+      "month": "2026-12",
+      "addedAt": 1797878660000
+    },
+    {
       "id": "20261221-02",
       "month": "2026-12",
       "addedAt": 1797863529000
@@ -2346,16 +2363,11 @@
       "id": "20261202-02",
       "month": "2026-12",
       "addedAt": 1796219059000
-    },
-    {
-      "id": "20261202-01",
-      "month": "2026-12",
-      "addedAt": 1796218940000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "539b6eb5d3ff419f",
-    "count": 135
+    "version": "2cc09a2003493884",
+    "count": 136
   }
 }
