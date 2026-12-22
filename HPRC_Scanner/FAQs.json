@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "titleEn": "Frequently Asked Questions",
   "titleBn": "সাধারণ জিজ্ঞাসা (FAQ)",
   "subtitleEn": "Quick guides for QR Code, BSP ID, Portal Import & more",
@@ -210,6 +210,95 @@
         {
           "type": "text",
           "text": "খালি <b>\"QR CODE\"</b> বক্স ও স্ক্যান করার লেখাটি <b>অটোমেটিক লুকিয়ে যাবে</b> — নিচে শুধু অ্যাপের লোগো ও সাধারণ ডিসক্লেইমার পরিষ্কারভাবে থাকবে।"
+        }
+      ]
+    },
+    {
+      "id": "new_user_no_scan_import",
+      "category": "portal",
+      "order": 5,
+      "qEn": "I'm a new user and haven't scanned any pages yet — can I save student data in the app without scanning?",
+      "qBn": "আমি নতুন user, এখনো কোনো পেজ scan করিনি — scan না করেই কি স্টুডেন্টদের ডেটা অ্যাপে সেভ করতে পারব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "<b>Yes!</b> You can import all student marks directly from the Banglar Shiksha SMS Portal without scanning a single page — and even generate ready-to-print <b>1-Page HPRC PDFs</b> with the official QR Code & 14-digit BSP ID."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Before you start",
+          "text": "The students' marks must <b>already be submitted on the SMS Portal</b>, and this process works for the <b>same academic year</b> currently active on the portal."
+        },
+        {
+          "type": "heading",
+          "text": "Step-by-step: Import marks from SMS Portal"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open <a href='app://sms_portal'>SMS Portal</a>, log in, and tap the bottom-right <b>3-dots (⋮) menu → Import from SMS Portal</b>.",
+            "Choose your target table (<b>Class, Section, Category & Term</b>) and tap <b>Select Target & Tap Here to Import</b>.",
+            "Watch students and marks import automatically inside <b>Activity Logs (Live Import Progress)</b>."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2 ways to also include Official QR Code & 14-digit BSP ID"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "<b>Method 1 — Automatic (School ID login):</b> Log in with your <b>School ID</b> (not Teacher ID) when running Import from SMS Portal — the app saves <b>marks, 14-digit BSP ID & QR Code</b> together automatically.",
+            "<b>Method 2 — Manual PDF Sync (no School ID access):</b> Import marks with your Teacher ID, collect the official <b>6-page HPRC PDF</b> (Bulk or Single) from your HOI, keep internet <b>ON</b>, then open <a href='app://student_profiles'>Student Profiles</a> → 3-dots menu → <b>Sync QR & BSP ID Manually → SELECT PDF</b>."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Tip",
+          "text": "Once synced, open any student from Student Profiles and tap the top-right <b>QR icon</b> on the HPRC Report page to copy BSP ID, open the official link, or share the QR. You can also add single students manually from Student Profiles → 3-dots → <b>Add Student</b>."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>হ্যাঁ!</b> একটি পেজও scan না করেই সরাসরি Banglar Shiksha SMS Portal থেকে সব স্টুডেন্টের নম্বর অ্যাপে সেভ করতে পারবেন — এবং চাইলে Official QR Code ও 14-digit BSP ID সহ <b>1-Page HPRC PDF</b>-ও ডাউনলোড করতে পারবেন।"
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "শুরু করার আগে অবশ্যই দেখুন",
+          "text": "ওই স্টুডেন্টদের নম্বর <b>আগে থেকেই SMS Portal-এ submit করা থাকতে হবে</b> এবং এই পুরো প্রসেসটি পোর্টালে চালু থাকা <b>একই academic year</b>-এর জন্য করতে হবে।"
+        },
+        {
+          "type": "heading",
+          "text": "ধাপে ধাপে: SMS Portal থেকে Marks Import"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "<a href='app://sms_portal'>SMS Portal</a>-এ লগইন করে নিচের ডানদিকের <b>3-dots (⋮) মেনু → Import from SMS Portal</b>-এ ট্যাপ করুন।",
+            "যে Target Table (<b>Class, Section, Category ও Term</b>)-এর নম্বর আনতে চান সেটি সিলেক্ট করে <b>Select Target & Tap Here to Import</b> বাটনে ট্যাপ করুন।",
+            "<b>Activity Logs (Live Import Progress)</b>-এ লাইভ দেখতে পাবেন কীভাবে একে একে স্টুডেন্ট ও নম্বর অটোমেটিক সেভ হচ্ছে।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "সাথে Official QR Code ও 14-digit BSP ID যুক্ত করার 2টি উপায়"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "<b>উপায় 1 — Automatic (School ID লগইন):</b> Import করার সময় <b>School ID</b> দিয়ে লগইন করুন (Teacher ID দিয়ে হবে না) — তাহলে <b>marks, 14-digit BSP ID ও QR Code</b> সব একসাথেই অটো সেভ হয়ে যাবে।",
+            "<b>উপায় 2 — Manual PDF Sync (School ID access না থাকলে):</b> Teacher ID দিয়ে marks import করার পর HOI-এর কাছ থেকে আসল <b>6-page HPRC PDF</b> (Bulk বা Single) সংগ্রহ করুন। ইন্টারনেট <b>ON</b> রেখে <a href='app://student_profiles'>Student Profiles</a> → 3-dots মেনু → <b>Sync QR & BSP ID Manually → SELECT PDF</b>-এ সিলেক্ট করলেই অটো সিঙ্ক হয়ে যাবে।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "টিপ",
+          "text": "সিঙ্ক হয়ে গেলে Student Profiles থেকে যেকোনো স্টুডেন্ট খুললে <b>HPRC Report</b>-এর একদম <b>Top Right</b>-এ QR icon-এ ট্যাপ করেই BSP ID copy, link open বা QR share করতে পারবেন। চাইলে Student Profiles → 3-dots → <b>Add Student</b> থেকে ম্যানুয়ালিও নতুন স্টুডেন্ট যোগ করা যায়।"
         }
       ]
     },
@@ -551,7 +640,7 @@
         {
           "type": "bullets",
           "items": [
-            "Free scan quota refreshes automatically every day after <b>midnight (12:05 AM IST)</b>.",
+            "Free scan quota refreshes automatically every day between <b>12:00 AM and 12:05 AM IST</b>.",
             "When daily scans run out, you can unlock bonus scans by watching short rewarded video ads or choose a plan in <a href='app://subscription'>Subscription</a>.",
             "If a Premium plan expires with unused scans left, top up before <b>12 AM tonight</b> to carry them forward — otherwise the account returns to the Free Plan at midnight."
           ]
@@ -561,7 +650,7 @@
         {
           "type": "bullets",
           "items": [
-            "Free daily scan quota প্রতিদিন <b>রাত 12:05 AM (IST)</b>-এর পর অটোমেটিক রিফ্রেশ হয়।",
+            "Free daily scan quota প্রতিদিন <b>রাত 12:00 থেকে 12:05 AM (IST)</b>-এর মধ্যে অটোমেটিক রিফ্রেশ হয়।",
             "দৈনিক স্ক্যান শেষ হলে ছোট rewarded video ad দেখে অতিরিক্ত scan আনলক করতে পারেন অথবা <a href='app://subscription'>Subscription</a> থেকে প্ল্যান নিতে পারেন।",
             "Premium plan expire হওয়ার পর যদি unused scan বাকি থাকে, <b>রাত 12টার আগে</b> top-up করলে সেগুলো carry forward হবে — না হলে মধ্যরাতে অ্যাকাউন্ট Free Plan-এ ফিরে যাবে।"
           ]
