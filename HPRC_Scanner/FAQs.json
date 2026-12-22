@@ -37,6 +37,14 @@
       "titleBn": "Backup ও PDF",
       "colorLight": "#6A1B9A",
       "colorDark": "#CE93D8"
+    },
+    {
+      "id": "account_plans",
+      "order": 5,
+      "titleEn": "Account & Plans",
+      "titleBn": "Account & Plans",
+      "colorLight": "#AD1457",
+      "colorDark": "#F48FB1"
     }
   ],
   "items": [
@@ -352,9 +360,316 @@
       ]
     },
     {
+      "id": "login_network_slow",
+      "category": "account_plans",
+      "order": 12,
+      "qEn": "Why does login show \"Network is slow. Please try again.\" even when other apps work?",
+      "qBn": "অন্য সব অ্যাপ ঠিক চললেও লগইনের সময় \"Network is slow. Please try again.\" দেখাচ্ছে কেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "This happens when your SIM or Wi-Fi ISP's default DNS times out while reaching our Google/Firebase server. <b>Do NOT clear app data</b> — your account is safe."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Turn <b>Airplane Mode</b> ON for 15-20 seconds, then OFF (or restart your phone).",
+            "Try switching between <b>Wi-Fi and mobile data</b> (or another SIM hotspot).",
+            "Go to phone <b>Settings → Private DNS</b>, enter <code>dns.google</code>, tap <b>Save</b>, and try logging in again."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Note",
+          "text": "<code>dns.google</code> is Google's official encrypted DNS and is completely safe. You can keep it ON if your network still causes timeouts (turn it OFF only temporarily if a public/school Wi-Fi login page doesn't open)."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "আপনার SIM বা Wi-Fi নেটওয়ার্কের default DNS অনেক সময় Google/Firebase সার্ভারে connect করতে দেরি করে (timeout হয়)। এতে চিন্তার কিছু নেই — <b>অ্যাপের Clear Data করবেন না</b>।"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "<b>Airplane Mode</b> 15-20 সেকেন্ড ON করে OFF করুন (বা ফোন একবার restart করুন)।",
+            "<b>Wi-Fi থেকে mobile data</b> (বা অন্য SIM/hotspot)-এ বদলে চেষ্টা করুন।",
+            "ফোনের <b>Settings → Private DNS</b>-এ গিয়ে <code>dns.google</code> লিখে <b>Save</b> করুন এবং আবার লগইন করুন।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "নোট",
+          "text": "<code>dns.google</code> Google-এর অফিশিয়াল ও সম্পূর্ণ নিরাপদ DNS। নেটওয়ার্কের সমস্যা না মেটা পর্যন্ত এটি চালু রাখলেই আর সমস্যা হবে না (কোনো public/school Wi-Fi-এর লগইন পেজ না খুললে শুধু সাময়িক OFF করবেন)।"
+        }
+      ]
+    },
+    {
+      "id": "portal_credentials_safe",
+      "category": "portal",
+      "order": 13,
+      "qEn": "Are my Banglar Shiksha SMS Portal password or login details saved on your server?",
+      "qBn": "আমার Banglar Shiksha SMS Portal-এর password বা লগইন তথ্য কি আপনাদের সার্ভারে সেভ থাকে?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "<b>No.</b> Your SMS Portal login stays strictly inside the secure browser on your own phone and credentials remain on your device only. We never store your portal password on any server."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>না।</b> আপনার SMS Portal লগইন শুধু আপনার নিজের ফোনের ভেতরেই থাকে এবং password বা credentials কোনো সার্ভারে কখনো পাঠানো বা সেভ করা হয় না।"
+        }
+      ]
+    },
+    {
+      "id": "new_phone_reinstall_data",
+      "category": "account_plans",
+      "order": 14,
+      "qEn": "Will I get my data back if I change my phone or reinstall the app?",
+      "qBn": "ফোন বদলালে বা অ্যাপ reinstall করলে কি আমার সব ডেটা ফিরে পাব?",
+      "aEn": [
+        {
+          "type": "bullets",
+          "items": [
+            "<b>Profile & Plan:</b> Restores automatically as soon as you sign in with the same <b>Google account</b>.",
+            "<b>Students, Marks, QR & BSP ID:</b> Restores automatically from your encrypted <b>Google Drive backup</b> (turn it on in <a href='app://settings'>Settings</a> so data stays safe)."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "bullets",
+          "items": [
+            "<b>Profile ও Plan:</b> একই <b>Google account</b> দিয়ে সাইন-ইন করলেই অটোমেটিক ফিরে আসবে।",
+            "<b>Students, Marks, QR ও BSP ID:</b> আপনার এনক্রিপ্টেড <b>Google Drive backup</b> চালু থাকলে অটোমেটিক Restore হয়ে যাবে (<a href='app://settings'>Settings</a> থেকে চেক করুন)।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portal_import_overwrite_checkbox",
+      "category": "portal",
+      "order": 15,
+      "qEn": "What does the \"Overwrite existing\" checkbox do in Import from SMS Portal?",
+      "qBn": "Import from SMS Portal পপ-আপের \"Overwrite existing\" চেকবক্সটি কী কাজ করে?",
+      "aEn": [
+        {
+          "type": "bullets",
+          "items": [
+            "<b>Unchecked:</b> Your already saved marks stay safe — only <b>blank fields</b> are filled from the portal.",
+            "<b>Checked:</b> Existing app marks are updated/replaced with the marks on the portal.",
+            "<b>Student Names:</b> Regardless of the checkbox, if a student's name doesn't match the portal, it is always updated to match Banglar Shiksha."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "bullets",
+          "items": [
+            "<b>Unchecked থাকলে:</b> অ্যাপে আগে থেকে সেভ করা নম্বর সুরক্ষিত থাকে — শুধু <b>ফাঁকা ঘরগুলো</b> পোর্টাল থেকে ভরে যায়।",
+            "<b>Checked থাকলে:</b> অ্যাপের আগের নম্বর পোর্টালের নতুন নম্বর দিয়ে আপডেট/রিপ্লেস হয়ে যায়।",
+            "<b>স্টুডেন্টের নাম:</b> চেকবক্স চালু থাক বা না থাক, নাম পোর্টালের সাথে না মিললে সবসময় Banglar Shiksha অনুযায়ী আপডেট হয়ে যাবে।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portal_import_skipped_retry",
+      "category": "portal",
+      "order": 16,
+      "qEn": "Some tables or QR/BSP IDs were skipped during Portal Import — what should I do?",
+      "qBn": "Portal Import করার সময় কিছু টেবিল বা QR/BSP ID skip হলে কী করব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "The app automatically retries skipped marks tables and pending QR/BSP IDs up to <b>3 attempts</b> with a short cooldown."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Still pending after retry?",
+          "text": "Log out from the SMS Portal, log in again, and re-run <a href='app://sms_portal_import'>Import from SMS Portal</a> — only the missing marks and QR/BSP IDs will be fetched. For QR/BSP ID, you can also use <b>Sync QR & BSP ID Manually</b> with a Portal PDF."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "স্কিপ হওয়া marks table ও বাকি থাকা QR/BSP ID অ্যাপ নিজেই বিরতি দিয়ে সর্বোচ্চ <b>3 বার</b> অটোমেটিক রিট্রাই করে।"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "তারপরও বাকি থাকলে?",
+          "text": "SMS Portal থেকে <b>log out করে আবার log in</b> করুন এবং পুনরায় <a href='app://sms_portal_import'>Import from SMS Portal</a> চালান — শুধু বাকি থাকা নম্বর ও QR/BSP ID-ই রিট্রাই হবে। চাইলে Portal PDF দিয়ে <b>Sync QR & BSP ID Manually</b>-ও করতে পারেন।"
+        }
+      ]
+    },
+    {
+      "id": "qr_cross_year_pdf",
+      "category": "qr_bsp",
+      "order": 17,
+      "qEn": "What happens if I select an HPRC PDF from another academic year during Manual QR Sync?",
+      "qBn": "ম্যানুয়াল QR সিঙ্কে অন্য academic year-এর HPRC PDF দিলে কী হবে?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Your students in other years are <b>completely safe</b>. The app matches strictly by academic year and will never attach a 2026 QR code to a 2027 student (or vice versa)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "When <b>online</b>, the exact academic year is verified directly from each QR code.",
+            "When <b>offline</b>, matching uses the <b>Year</b> currently selected in the <a href='app://student_profiles'>Student Profiles</a> Filter."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "অন্য বছরের স্টুডেন্ট ডেটা <b>সম্পূর্ণ সুরক্ষিত</b> থাকে। অ্যাপ strictly academic year মিলিয়ে সিঙ্ক করে — তাই 2026-এর QR কখনো 2027-এর স্টুডেন্টের সাথে বসবে না।"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "<b>ইন্টারনেট ON থাকলে</b> প্রতিটি QR থেকে আসল academic year অটোমেটিক যাচাই হয়।",
+            "<b>অফলাইনে থাকলে</b> <a href='app://student_profiles'>Student Profiles</a>-এর Filter-এ নির্বাচিত <b>Year</b> অনুযায়ী ম্যাচ হয়।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plans_free_reward_expiry",
+      "category": "account_plans",
+      "order": 18,
+      "qEn": "How do free daily scans, rewarded video ads, and plan expiry work?",
+      "qBn": "Free daily scan, rewarded video ad এবং Premium plan expire কীভাবে কাজ করে?",
+      "aEn": [
+        {
+          "type": "bullets",
+          "items": [
+            "Free scan quota refreshes automatically every day after <b>midnight (12:05 AM IST)</b>.",
+            "When daily scans run out, you can unlock bonus scans by watching short rewarded video ads or choose a plan in <a href='app://subscription'>Subscription</a>.",
+            "If a Premium plan expires with unused scans left, top up before <b>12 AM tonight</b> to carry them forward — otherwise the account returns to the Free Plan at midnight."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "bullets",
+          "items": [
+            "Free daily scan quota প্রতিদিন <b>রাত 12:05 AM (IST)</b>-এর পর অটোমেটিক রিফ্রেশ হয়।",
+            "দৈনিক স্ক্যান শেষ হলে ছোট rewarded video ad দেখে অতিরিক্ত scan আনলক করতে পারেন অথবা <a href='app://subscription'>Subscription</a> থেকে প্ল্যান নিতে পারেন।",
+            "Premium plan expire হওয়ার পর যদি unused scan বাকি থাকে, <b>রাত 12টার আগে</b> top-up করলে সেগুলো carry forward হবে — না হলে মধ্যরাতে অ্যাকাউন্ট Free Plan-এ ফিরে যাবে।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payment_not_reflected",
+      "category": "account_plans",
+      "order": 19,
+      "qEn": "I completed a payment or top-up, but my scan balance hasn't updated — what should I do?",
+      "qBn": "পেমেন্ট বা top-up করার পরও scan balance আপডেট হয়নি — কী করব?",
+      "aEn": [
+        {
+          "type": "steps",
+          "items": [
+            "Wait 1-2 minutes with a stable internet connection, then close and reopen the app.",
+            "Open <a href='app://subscription'>Subscription</a> to let the app re-check your Google Play purchase status.",
+            "If it still doesn't show up, send your Google Play Order ID (starts with <code>GPA.</code>) via <a href='app://support'>Chat Support</a> — we will fix it promptly."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "steps",
+          "items": [
+            "ভালো ইন্টারনেট রেখে 1-2 মিনিট অপেক্ষা করুন, তারপর অ্যাপ বন্ধ করে আবার খুলুন।",
+            "<a href='app://subscription'>Subscription</a> পেজ খুলুন যাতে অ্যাপ Google Play purchase স্ট্যাটাস রি-চেক করতে পারে।",
+            "তারপরও না দেখালে আপনার Google Play Order ID (<code>GPA.</code> দিয়ে শুরু) <a href='app://support'>Chat Support</a>-এ পাঠিয়ে দিন — আমরা দ্রুত সমাধান করে দেব।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "referral_rules",
+      "category": "account_plans",
+      "order": 20,
+      "qEn": "Why isn't my Referral Code applying?",
+      "qBn": "আমার Referral Code কাজ করছে না কেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Signup referral bonuses are only eligible for <b>first-time new installs</b> creating a brand-new account on a device with no previous HPRC Scanner account."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Existing accounts or reinstalls on the same phone are not eligible for a signup referral bonus.",
+            "Make sure the code is exactly <b>8 uppercase letters/digits</b>. Check your referral status anytime in <a href='app://referral'>Refer & Earn</a>."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "Signup referral bonus শুধুমাত্র একেবারে <b>নতুন install ও নতুন account</b>-এর জন্য (যে ফোনে আগে কোনো HPRC Scanner account ব্যবহার হয়নি)।"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "পুরোনো account বা একই ফোনে reinstall করলে signup referral bonus পাওয়া যায় না।",
+            "কোডটি অবশ্যই সঠিক <b>8 অক্ষরের (letter/digit)</b> হতে হবে। আপনার স্ট্যাটাস দেখতে <a href='app://referral'>Refer & Earn</a> খুলুন।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drive_backup_merge",
+      "category": "backup_pdf",
+      "order": 21,
+      "qEn": "How does Google Drive Backup work across multiple phones?",
+      "qBn": "একাধিক ফোনে Google Drive Backup কীভাবে কাজ করে?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "When connected in <a href='app://settings'>Settings</a>, your student database (including marks, names, BSP ID, and QR codes) is backed up securely to your own Google Drive and <b>smartly merged</b> before uploading — so changes made on another phone are preserved instead of overwritten."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<a href='app://settings'>Settings</a> থেকে Google Drive কানেক্ট থাকলে আপনার স্টুডেন্ট ডেটা (নম্বর, নাম, BSP ID ও QR code সহ) নিরাপদে আপনার নিজের Drive-এ ব্যাকআপ থাকে এবং আপলোডের আগে <b>smart merge</b> হয় — তাই অন্য ফোনে করা আপডেট হারিয়ে যায় না।"
+        }
+      ]
+    },
+    {
+      "id": "exported_files_location",
+      "category": "backup_pdf",
+      "order": 22,
+      "qEn": "Where can I find the PDF and Excel files I downloaded from the app?",
+      "qBn": "অ্যাপ থেকে ডাউনলোড করা PDF ও Excel ফাইলগুলো কোথায় পাব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Open <a href='app://exported_files'>Exported Files</a> anytime to view, open, or share all your generated 1-Page HPRC PDFs and Excel reports from one place."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "যেকোনো সময় <a href='app://exported_files'>Exported Files</a> পেজ খুললেই আপনার তৈরি করা সব 1-Page HPRC PDF ও Excel ফাইল এক জায়গায় দেখতে, খুলতে ও শেয়ার করতে পারবেন।"
+        }
+      ]
+    },
+    {
       "id": "support_more",
       "category": "portal",
-      "order": 12,
+      "order": 23,
       "qEn": "Still need help or found an issue?",
       "qBn": "আরও সাহায্য দরকার বা কোনো সমস্যা পেয়েছেন?",
       "aEn": [
