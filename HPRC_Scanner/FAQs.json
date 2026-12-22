@@ -675,13 +675,13 @@
       "aEn": [
         {
           "type": "text",
-          "text": "Send us a message directly from <a href='app://support'>Help & Support</a>."
+          "text": "Send us a message directly from <a href='app://support'>Chat Support</a>."
         }
       ],
       "aBn": [
         {
           "type": "text",
-          "text": "সরাসরি <a href='app://support'>Help & Support</a> থেকে আমাদের মেসেজ পাঠাতে পারেন।"
+          "text": "সরাসরি <a href='app://support'>Chat Support</a> থেকে আমাদের মেসেজ পাঠাতে পারেন।"
         }
       ]
     }
