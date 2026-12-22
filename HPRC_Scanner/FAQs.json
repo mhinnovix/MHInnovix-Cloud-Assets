@@ -675,13 +675,13 @@
       "aEn": [
         {
           "type": "text",
-          "text": "Send us a message directly from <a href='app://support'>Help & Support</a> or check official notices in <a href='app://notice_hub'>Notice Hub</a>."
+          "text": "Send us a message directly from <a href='app://support'>Help & Support</a>."
         }
       ],
       "aBn": [
         {
           "type": "text",
-          "text": "সরাসরি <a href='app://support'>Help & Support</a> থেকে আমাদের মেসেজ পাঠাতে পারেন, অথবা <a href='app://notice_hub'>Notice Hub</a>-এ নতুন আপডেট দেখতে পারেন।"
+          "text": "সরাসরি <a href='app://support'>Help & Support</a> থেকে আমাদের মেসেজ পাঠাতে পারেন।"
         }
       ]
     }
