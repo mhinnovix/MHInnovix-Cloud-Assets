@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T07:33:14Z",
-  "ref": "f099d07988621d485bcf4427d67461e7d7ee1c53",
+  "generatedAt": "2026-12-22T18:14:23Z",
+  "ref": "371476cc10240e3e2b03477ad69f96a2ddbc318f",
   "minAppVersion": 0,
-  "totalNotices": 167,
+  "totalNotices": 168,
   "categories": [
     {
       "name": "WBBPE",
@@ -181,15 +181,15 @@
     },
     {
       "name": "WBPSC",
-      "count": 30,
+      "count": 31,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 18
+          "count": 19
         },
         {
           "name": "Examination",
-          "count": 11
+          "count": 12
         },
         {
           "name": "Admit Card",
@@ -198,6 +198,10 @@
         {
           "name": "Syllabus",
           "count": 4
+        },
+        {
+          "name": "Personality Test",
+          "count": 3
         },
         {
           "name": "Application Edit",
@@ -217,10 +221,6 @@
         },
         {
           "name": "Judicial Service",
-          "count": 2
-        },
-        {
-          "name": "Personality Test",
           "count": 2
         },
         {
@@ -1516,8 +1516,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "28a3a8f94db4519a",
-      "count": 42,
+      "version": "95beb08b4a415d3f",
+      "count": 43,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -2193,6 +2193,11 @@
   ],
   "recent": [
     {
+      "id": "20261222-01",
+      "month": "2026-12",
+      "addedAt": 1797963263000
+    },
+    {
       "id": "20261208-06",
       "month": "2026-12",
       "addedAt": 1797924794000
@@ -2386,16 +2391,11 @@
       "id": "20261130-07",
       "month": "2026-11",
       "addedAt": 1796235251000
-    },
-    {
-      "id": "20261202-04",
-      "month": "2026-12",
-      "addedAt": 1796235046000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "4a63d2fa153143a9",
-    "count": 138
+    "version": "95c4329d52b34bab",
+    "count": 139
   }
 }
