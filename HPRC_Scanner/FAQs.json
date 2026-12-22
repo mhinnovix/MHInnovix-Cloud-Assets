@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "titleEn": "Frequently Asked Questions",
   "titleBn": "সাধারণ জিজ্ঞাসা (FAQ)",
   "subtitleEn": "Quick guides for QR Code, BSP ID, Portal Import & more",
@@ -15,8 +15,16 @@
       "colorDark": "#4FC3F7"
     },
     {
-      "id": "portal",
+      "id": "scanning",
       "order": 2,
+      "titleEn": "Scanning & Save",
+      "titleBn": "Scanning & Save",
+      "colorLight": "#E65100",
+      "colorDark": "#FFB74D"
+    },
+    {
+      "id": "portal",
+      "order": 3,
       "titleEn": "SMS Portal",
       "titleBn": "SMS Portal",
       "colorLight": "#00695C",
@@ -24,7 +32,7 @@
     },
     {
       "id": "backup_pdf",
-      "order": 3,
+      "order": 4,
       "titleEn": "Backup & PDF",
       "titleBn": "Backup ও PDF",
       "colorLight": "#6A1B9A",
@@ -198,9 +206,155 @@
       ]
     },
     {
+      "id": "scan_how_to",
+      "category": "scanning",
+      "order": 6,
+      "qEn": "How do I scan an HPRC register page and save a student's marks?",
+      "qBn": "HPRC রেজিস্টার খাতা স্ক্যান করে স্টুডেন্টের নম্বর কীভাবে সেভ করব?",
+      "aEn": [
+        {
+          "type": "steps",
+          "items": [
+            "Tap <b>Scan Full Page</b> from the Dashboard and take a clear photo of the HPRC register page.",
+            "Preview the photo and crop any extra top area using the crop tool.",
+            "Tap <b>Next</b> to start scanning. While it scans, enter/select the student's <b>Name, Class, Roll, and Section</b>.",
+            "Verify the result table against your register, then tap <b>Save</b> at the top. Repeat for the remaining students."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "steps",
+          "items": [
+            "Dashboard থেকে <b>Scan Full Page</b>-এ ট্যাপ করে HPRC রেজিস্টারের পরিষ্কার ছবি তুলুন।",
+            "প্রিভিউ দেখে উপরের বাড়তি অংশ crop tool দিয়ে কেটে দিন।",
+            "<b>Next</b> ট্যাপ করে স্ক্যান শুরু করুন — এই সময়েই স্টুডেন্টের <b>Name, Class, Roll ও Section</b> দিয়ে দিন।",
+            "স্ক্যান শেষ হলে খাতার সাথে নম্বর মিলিয়ে <b>Save</b> ট্যাপ করুন। একইভাবে বাকি স্টুডেন্টদের স্ক্যান করে নিন।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scan_cover_name_privacy",
+      "category": "scanning",
+      "order": 7,
+      "qEn": "Why should I cover a student's name and personal details before scanning?",
+      "qBn": "ছবি তোলার আগে স্টুডেন্টের নাম ও ব্যক্তিগত তথ্য ঢেকে নিতে হয় কেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "To keep student privacy protected, cover the name and personal details section with a <b>white paper or scale</b> before taking the photo (and crop out any extra top portion in preview)."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Privacy Tip",
+          "text": "Type the student's name manually inside the app while the marks scan — the photo never needs to contain personal details."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "স্টুডেন্টের ব্যক্তিগত তথ্য গোপন রাখতে ছবি তোলার আগে খাতার নাম ও ব্যক্তিগত তথ্যের অংশটি একটি <b>সাদা কাগজ বা স্কেল</b> দিয়ে ঢেকে নেবেন (প্রিভিউতে উপরের বাড়তি অংশ crop করে দেবেন)।"
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "প্রাইভেসি টিপ",
+          "text": "স্ক্যান চলার সময় স্টুডেন্টের নামটি অ্যাপেই ম্যানুয়ালি লিখে নেবেন — ছবিতে ব্যক্তিগত তথ্য থাকার কোনো প্রয়োজন নেই।"
+        }
+      ]
+    },
+    {
+      "id": "scan_view_edit_marks",
+      "category": "scanning",
+      "order": 8,
+      "qEn": "Where can I view or edit scanned marks after saving?",
+      "qBn": "স্ক্যান করে সেভ করার পর নম্বর কোথায় দেখব বা এডিট করব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Open <a href='app://student_profiles'>Student Profiles</a> from the Dashboard anytime. All saved students appear there — tap any student to view or edit their marks whenever needed."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "Dashboard থেকে যেকোনো সময় <a href='app://student_profiles'>Student Profiles</a> খুলুন। সেখানে সব সেভ করা স্টুডেন্ট দেখতে পাবেন — যেকোনো স্টুডেন্টে ট্যাপ করে প্রয়োজনে নম্বর দেখতে বা এডিট করতে পারবেন।"
+        }
+      ]
+    },
+    {
+      "id": "portal_autofill_how_to",
+      "category": "portal",
+      "order": 9,
+      "qEn": "How does one-click SMS Portal Auto-Fill work without manual typing?",
+      "qBn": "কোনো ম্যানুয়াল টাইপিং ছাড়াই SMS Portal-এ এক ক্লিকে Auto-Fill কীভাবে করব?",
+      "aEn": [
+        {
+          "type": "steps",
+          "items": [
+            "Open <a href='app://sms_portal'>SMS Portal Auto-Fill</a> from the Dashboard and log in.",
+            "Navigate to the subject marks entry table you want to fill.",
+            "Check the <b>Live Bar</b> right above the <b>Auto-Fill Marks</b> button to confirm the table is detected properly.",
+            "Tap <b>Auto-Fill Marks</b> — the whole table fills in moments. Verify and tap <b>Submit</b> on the website."
+          ]
+        }
+      ],
+      "aBn": [
+        {
+          "type": "steps",
+          "items": [
+            "Dashboard থেকে <a href='app://sms_portal'>SMS Portal Auto-Fill</a> খুলে লগইন করুন।",
+            "যে বিষয় ও ক্লাসের নম্বর তুলতে চান তার marks entry table ওপেন করুন।",
+            "<b>Auto-Fill Marks</b> বাটনের উপরের <b>Live Bar</b>-এ দেখে নিন সঠিক টেবিল শনাক্ত হয়েছে কি না।",
+            "<b>Auto-Fill Marks</b> ট্যাপ করলেই পুরো টেবিল মুহূর্তে ভরে যাবে — সবশেষে ওয়েবসাইটের <b>Submit</b> বাটনে ক্লিক করুন।"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portal_live_bar_manual",
+      "category": "portal",
+      "order": 10,
+      "qEn": "What if the SMS Portal Live Bar doesn't auto-detect my marks table?",
+      "qBn": "SMS Portal-এর Live Bar যদি আমার টেবিল অটোমেটিক শনাক্ত করতে না পারে তখন কী করব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "Simply tap the <b>Live Bar</b> above the <b>Auto-Fill Marks</b> button and select the matching table details manually. Once set, tap <b>Auto-Fill Marks</b> as usual."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>Auto-Fill Marks</b> বাটনের ঠিক উপরের <b>Live Bar</b>-টিতে ট্যাপ করে নিজেই ম্যানুয়ালি সঠিক টেবিল সেট করে নিন। তারপর আগের মতোই <b>Auto-Fill Marks</b> ট্যাপ করুন।"
+        }
+      ]
+    },
+    {
+      "id": "bulk_excel_entry",
+      "category": "backup_pdf",
+      "order": 11,
+      "qEn": "Can I enter marks in bulk using an Excel file instead of live mobile entry?",
+      "qBn": "মোবাইল লাইভ এন্ট্রির বদলে Excel ফাইল দিয়ে একসাথে (Bulk Entry) নম্বর তোলা যাবে কি?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "<b>Yes.</b> Download the blank Excel template from the Banglar Shiksha portal and save it in <a href='app://templates'>Template Manager</a>. Then fill your scanned marks into the Excel file in one click from the reports section and upload the ready file back to the portal."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>হ্যাঁ।</b> পোর্টাল থেকে ফাঁকা Excel template ডাউনলোড করে <a href='app://templates'>Template Manager</a>-এ সেভ করুন। তারপর reports সেকশন থেকে এক ক্লিকেই স্ক্যান করা নম্বর Excel-এ fill করে রেডি ফাইলটি পোর্টালে আপলোড করে দিন।"
+        }
+      ]
+    },
+    {
       "id": "support_more",
       "category": "portal",
-      "order": 5,
+      "order": 12,
       "qEn": "Still need help or found an issue?",
       "qBn": "আরও সাহায্য দরকার বা কোনো সমস্যা পেয়েছেন?",
       "aEn": [
