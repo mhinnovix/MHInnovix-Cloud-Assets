@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T18:14:23Z",
-  "ref": "371476cc10240e3e2b03477ad69f96a2ddbc318f",
+  "generatedAt": "2026-12-24T14:42:07Z",
+  "ref": "e30ab0e5fb34053564619e6ace6b5c7c1cb06e37",
   "minAppVersion": 0,
-  "totalNotices": 168,
+  "totalNotices": 169,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 32,
+      "count": 33,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 12
+          "count": 13
         },
         {
           "name": "Interview",
@@ -75,6 +75,10 @@
         },
         {
           "name": "Class V Inclusion",
+          "count": 1
+        },
+        {
+          "name": "Counselling",
           "count": 1
         },
         {
@@ -1516,8 +1520,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "95beb08b4a415d3f",
-      "count": 43,
+      "version": "68b6c198301cbffa",
+      "count": 44,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1564,6 +1568,7 @@
         "WBBPE": [
           "Admission",
           "Admission Rules",
+          "Counselling",
           "D.El.Ed",
           "Internal Marks",
           "Interview Schedule",
@@ -2193,6 +2198,11 @@
   ],
   "recent": [
     {
+      "id": "20261224-01",
+      "month": "2026-12",
+      "addedAt": 1798123326000
+    },
+    {
       "id": "20261222-01",
       "month": "2026-12",
       "addedAt": 1797963263000
@@ -2386,16 +2396,11 @@
       "id": "20261203-01",
       "month": "2026-12",
       "addedAt": 1796308305000
-    },
-    {
-      "id": "20261130-07",
-      "month": "2026-11",
-      "addedAt": 1796235251000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "95c4329d52b34bab",
-    "count": 139
+    "version": "e3aef2158a164d71",
+    "count": 140
   }
 }
