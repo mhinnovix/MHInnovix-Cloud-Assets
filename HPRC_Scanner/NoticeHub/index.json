@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T14:42:07Z",
-  "ref": "e30ab0e5fb34053564619e6ace6b5c7c1cb06e37",
+  "generatedAt": "2026-12-24T18:15:12Z",
+  "ref": "8d69961e083b99403b7b6c34ad21e627e2317520",
   "minAppVersion": 0,
-  "totalNotices": 169,
+  "totalNotices": 170,
   "categories": [
     {
       "name": "WBBPE",
@@ -185,7 +185,7 @@
     },
     {
       "name": "WBPSC",
-      "count": 31,
+      "count": 32,
       "sub": [
         {
           "name": "Recruitment",
@@ -257,6 +257,10 @@
         },
         {
           "name": "OBC Update",
+          "count": 1
+        },
+        {
+          "name": "Panchayati Recruitment",
           "count": 1
         },
         {
@@ -1520,8 +1524,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "68b6c198301cbffa",
-      "count": 44,
+      "version": "3a06e87641e7abea",
+      "count": 45,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1600,6 +1604,7 @@
           "Examination",
           "Judicial Service",
           "OBC Update",
+          "Panchayati Recruitment",
           "Personality Test",
           "Public Service",
           "Recruitment",
@@ -2198,6 +2203,11 @@
   ],
   "recent": [
     {
+      "id": "20261222-02",
+      "month": "2026-12",
+      "addedAt": 1798136112000
+    },
+    {
       "id": "20261224-01",
       "month": "2026-12",
       "addedAt": 1798123326000
@@ -2391,16 +2401,11 @@
       "id": "20261204-01",
       "month": "2026-12",
       "addedAt": 1796400477000
-    },
-    {
-      "id": "20261203-01",
-      "month": "2026-12",
-      "addedAt": 1796308305000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "e3aef2158a164d71",
-    "count": 140
+    "version": "e84ea92d19dc9f65",
+    "count": 141
   }
 }
