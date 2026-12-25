@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T18:25:51Z",
-  "ref": "fa9ac2e0be171ff969aa0a7ee297b0ccd7bda4ed",
+  "generatedAt": "2026-12-25T06:08:23Z",
+  "ref": "226da2ee2f1bf8072a5a4ddf442db4aa3def3600",
   "minAppVersion": 0,
-  "totalNotices": 170,
+  "totalNotices": 171,
   "categories": [
     {
       "name": "WBBPE",
@@ -938,6 +938,40 @@
       ]
     },
     {
+      "name": "District Magistrate",
+      "count": 3,
+      "sub": [
+        {
+          "name": "Attendance System",
+          "count": 1
+        },
+        {
+          "name": "Hooghly",
+          "count": 1
+        },
+        {
+          "name": "Mid Day Meal Menu",
+          "count": 1
+        },
+        {
+          "name": "PM POSHAN",
+          "count": 1
+        },
+        {
+          "name": "South 24 Paraganas",
+          "count": 1
+        },
+        {
+          "name": "Training Program",
+          "count": 1
+        },
+        {
+          "name": "Uttar Dinajpur",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Miscellaneous",
       "count": 3,
       "sub": [
@@ -1007,28 +1041,6 @@
         },
         {
           "name": "Vacancy Report",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "District Magistrate",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Hooghly",
-          "count": 1
-        },
-        {
-          "name": "Mid Day Meal Menu",
-          "count": 1
-        },
-        {
-          "name": "PM POSHAN",
-          "count": 1
-        },
-        {
-          "name": "Uttar Dinajpur",
           "count": 1
         }
       ]
@@ -1524,8 +1536,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "3a06e87641e7abea",
-      "count": 45,
+      "version": "9c1f515c33bff686",
+      "count": 46,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1536,8 +1548,11 @@
           "School Notification"
         ],
         "District Magistrate": [
+          "Attendance System",
           "Hooghly",
-          "PM POSHAN"
+          "PM POSHAN",
+          "South 24 Paraganas",
+          "Training Program"
         ],
         "Finance": [
           "Administrative Expenditure",
@@ -2203,6 +2218,11 @@
   ],
   "recent": [
     {
+      "id": "20261224-02",
+      "month": "2026-12",
+      "addedAt": 1798178902000
+    },
+    {
       "id": "20261222-02",
       "month": "2026-12",
       "addedAt": 1798136112000
@@ -2396,16 +2416,11 @@
       "id": "20261201-01",
       "month": "2026-12",
       "addedAt": 1796400581000
-    },
-    {
-      "id": "20261204-01",
-      "month": "2026-12",
-      "addedAt": 1796400477000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "e84ea92d19dc9f65",
-    "count": 141
+    "version": "cce35c3d4aa7f227",
+    "count": 142
   }
 }
