@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T06:08:23Z",
-  "ref": "226da2ee2f1bf8072a5a4ddf442db4aa3def3600",
+  "generatedAt": "2026-12-27T08:12:58Z",
+  "ref": "a9420fa587bd9becee756dd5364da7a1fbf6ab4b",
   "minAppVersion": 0,
-  "totalNotices": 171,
+  "totalNotices": 172,
   "categories": [
     {
       "name": "WBBPE",
@@ -938,6 +938,36 @@
       ]
     },
     {
+      "name": "District Inspector of Schools",
+      "count": 3,
+      "sub": [
+        {
+          "name": "Awareness Campaign",
+          "count": 1
+        },
+        {
+          "name": "Child Welfare",
+          "count": 1
+        },
+        {
+          "name": "North 24 Paraganas",
+          "count": 1
+        },
+        {
+          "name": "Purulia",
+          "count": 1
+        },
+        {
+          "name": "Teacher Transfer",
+          "count": 1
+        },
+        {
+          "name": "Vacancy Report",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "District Magistrate",
       "count": 3,
       "sub": [
@@ -1019,28 +1049,6 @@
         },
         {
           "name": "Staff Release",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "District Inspector of Schools",
-      "count": 2,
-      "sub": [
-        {
-          "name": "Awareness Campaign",
-          "count": 1
-        },
-        {
-          "name": "Child Welfare",
-          "count": 1
-        },
-        {
-          "name": "North 24 Paraganas",
-          "count": 1
-        },
-        {
-          "name": "Vacancy Report",
           "count": 1
         }
       ]
@@ -1536,8 +1544,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "9c1f515c33bff686",
-      "count": 46,
+      "version": "e6b3683358c6b48d",
+      "count": 47,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1546,6 +1554,10 @@
         "Directorate of School Education": [
           "Cultural Event",
           "School Notification"
+        ],
+        "District Inspector of Schools": [
+          "Purulia",
+          "Teacher Transfer"
         ],
         "District Magistrate": [
           "Attendance System",
@@ -2218,6 +2230,11 @@
   ],
   "recent": [
     {
+      "id": "20261226-01",
+      "month": "2026-12",
+      "addedAt": 1798359178000
+    },
+    {
       "id": "20261224-02",
       "month": "2026-12",
       "addedAt": 1798178902000
@@ -2411,16 +2428,11 @@
       "id": "20261202-05",
       "month": "2026-12",
       "addedAt": 1796400647000
-    },
-    {
-      "id": "20261201-01",
-      "month": "2026-12",
-      "addedAt": 1796400581000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "cce35c3d4aa7f227",
-    "count": 142
+    "version": "5574e27888115b50",
+    "count": 143
   }
 }
