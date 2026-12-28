@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T11:52:00Z",
-  "ref": "39621ca6a8aef3eafc41a5b45399ee130a37bd0e",
+  "generatedAt": "2026-12-28T12:00:26Z",
+  "ref": "5142aa54223068aa526dd74574603b9bd6de7e02",
   "minAppVersion": 0,
   "totalNotices": 173,
   "categories": [
@@ -1548,7 +1548,7 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "13ff4c2c0c91ebbe",
+      "version": "a0dcb7eed64599fe",
       "count": 48,
       "categories": {
         "Backward Classes Welfare": [
