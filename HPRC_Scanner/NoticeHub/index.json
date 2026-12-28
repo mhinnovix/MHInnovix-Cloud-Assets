@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T08:12:58Z",
-  "ref": "a9420fa587bd9becee756dd5364da7a1fbf6ab4b",
+  "generatedAt": "2026-12-28T11:49:42Z",
+  "ref": "0cce245c802653be852a9deb5cd4a2199dd21eef",
   "minAppVersion": 0,
-  "totalNotices": 172,
+  "totalNotices": 173,
   "categories": [
     {
       "name": "WBBPE",
@@ -445,7 +445,7 @@
     },
     {
       "name": "WBSSC",
-      "count": 15,
+      "count": 16,
       "sub": [
         {
           "name": "Recruitment",
@@ -513,6 +513,10 @@
         },
         {
           "name": "TET 2011",
+          "count": 1
+        },
+        {
+          "name": "TET Certificate",
           "count": 1
         },
         {
@@ -1544,8 +1548,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "e6b3683358c6b48d",
-      "count": 47,
+      "version": "712a08c533c2cfe6",
+      "count": 48,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1644,6 +1648,7 @@
           "Interview Schedule",
           "Merit List",
           "Recruitment",
+          "TET Certificate",
           "Teacher Recruitment"
         ]
       }
@@ -2230,6 +2235,11 @@
   ],
   "recent": [
     {
+      "id": "20261228-01",
+      "month": "2026-12",
+      "addedAt": 1798458582000
+    },
+    {
       "id": "20261226-01",
       "month": "2026-12",
       "addedAt": 1798359178000
@@ -2423,11 +2433,6 @@
       "id": "20261204-02",
       "month": "2026-12",
       "addedAt": 1796400739000
-    },
-    {
-      "id": "20261202-05",
-      "month": "2026-12",
-      "addedAt": 1796400647000
     }
   ],
   "memoIndex": {
