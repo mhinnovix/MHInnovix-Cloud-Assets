@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T08:39:43Z",
-  "ref": "c43671a31215159e263813ad3100b01f354fd54b",
+  "generatedAt": "2026-12-29T15:48:28Z",
+  "ref": "49a8d8b9a9b1d7c303f5b83b3cbc4a6902678e52",
   "minAppVersion": 0,
-  "totalNotices": 174,
+  "totalNotices": 175,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 33,
+      "count": 34,
       "sub": [
         {
           "name": "Recruitment",
@@ -82,11 +82,19 @@
           "count": 1
         },
         {
+          "name": "DELEd",
+          "count": 1
+        },
+        {
           "name": "Education Department",
           "count": 1
         },
         {
           "name": "Elementary Education",
+          "count": 1
+        },
+        {
+          "name": "Examination Results",
           "count": 1
         },
         {
@@ -1560,8 +1568,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "0a2efdf2ffef8981",
-      "count": 49,
+      "version": "65b8ce481e2df3be",
+      "count": 50,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1622,6 +1630,8 @@
           "Admission Rules",
           "Counselling",
           "D.El.Ed",
+          "DELEd",
+          "Examination Results",
           "Internal Marks",
           "Interview Schedule",
           "Merit List",
@@ -2252,6 +2262,11 @@
   ],
   "recent": [
     {
+      "id": "20261229-02",
+      "month": "2026-12",
+      "addedAt": 1798559308000
+    },
+    {
       "id": "20261229-01",
       "month": "2026-12",
       "addedAt": 1798533583000
@@ -2445,16 +2460,11 @@
       "id": "20261207-01",
       "month": "2026-12",
       "addedAt": 1796646990000
-    },
-    {
-      "id": "20261202-06",
-      "month": "2026-12",
-      "addedAt": 1796632834000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "152cd9c8c2f10a6c",
-    "count": 144
+    "version": "1fd4768902b77512",
+    "count": 145
   }
 }
