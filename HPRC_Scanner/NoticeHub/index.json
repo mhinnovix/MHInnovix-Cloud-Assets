@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T12:00:26Z",
-  "ref": "5142aa54223068aa526dd74574603b9bd6de7e02",
+  "generatedAt": "2026-12-29T08:39:43Z",
+  "ref": "c43671a31215159e263813ad3100b01f354fd54b",
   "minAppVersion": 0,
-  "totalNotices": 173,
+  "totalNotices": 174,
   "categories": [
     {
       "name": "WBBPE",
@@ -527,7 +527,7 @@
     },
     {
       "name": "School Education Department",
-      "count": 11,
+      "count": 12,
       "sub": [
         {
           "name": "A Category Pay",
@@ -551,6 +551,10 @@
         },
         {
           "name": "Contractual Staff",
+          "count": 1
+        },
+        {
+          "name": "Education Policy",
           "count": 1
         },
         {
@@ -582,6 +586,10 @@
           "count": 1
         },
         {
+          "name": "Primary Education",
+          "count": 1
+        },
+        {
           "name": "Primary Teachers",
           "count": 1
         },
@@ -599,6 +607,10 @@
         },
         {
           "name": "Staff Release",
+          "count": 1
+        },
+        {
+          "name": "Teacher Responsibility",
           "count": 1
         },
         {
@@ -1548,8 +1560,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "a0dcb7eed64599fe",
-      "count": 48,
+      "version": "0a2efdf2ffef8981",
+      "count": 49,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1599,6 +1611,11 @@
         "PBSSM": [
           "FLN Program",
           "Teacher Training"
+        ],
+        "School Education Department": [
+          "Education Policy",
+          "Primary Education",
+          "Teacher Responsibility"
         ],
         "WBBPE": [
           "Admission",
@@ -2235,6 +2252,11 @@
   ],
   "recent": [
     {
+      "id": "20261229-01",
+      "month": "2026-12",
+      "addedAt": 1798533583000
+    },
+    {
       "id": "20261228-01",
       "month": "2026-12",
       "addedAt": 1798458582000
@@ -2428,16 +2450,11 @@
       "id": "20261202-06",
       "month": "2026-12",
       "addedAt": 1796632834000
-    },
-    {
-      "id": "20261204-02",
-      "month": "2026-12",
-      "addedAt": 1796400739000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "5574e27888115b50",
-    "count": 143
+    "version": "152cd9c8c2f10a6c",
+    "count": 144
   }
 }
