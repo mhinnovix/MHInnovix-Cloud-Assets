@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T15:48:28Z",
-  "ref": "49a8d8b9a9b1d7c303f5b83b3cbc4a6902678e52",
+  "generatedAt": "2026-12-29T15:49:24Z",
+  "ref": "42716c3a5e83ad822d6b246db5357f5162390b8d",
   "minAppVersion": 0,
-  "totalNotices": 175,
+  "totalNotices": 176,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 34,
+      "count": 35,
       "sub": [
         {
           "name": "Recruitment",
@@ -35,6 +35,10 @@
         },
         {
           "name": "Correction Window",
+          "count": 2
+        },
+        {
+          "name": "Examination Results",
           "count": 2
         },
         {
@@ -82,6 +86,10 @@
           "count": 1
         },
         {
+          "name": "DElEd",
+          "count": 1
+        },
+        {
           "name": "DELEd",
           "count": 1
         },
@@ -91,10 +99,6 @@
         },
         {
           "name": "Elementary Education",
-          "count": 1
-        },
-        {
-          "name": "Examination Results",
           "count": 1
         },
         {
@@ -1568,8 +1572,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "65b8ce481e2df3be",
-      "count": 50,
+      "version": "1a4b87bbf173a285",
+      "count": 51,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1631,6 +1635,7 @@
           "Counselling",
           "D.El.Ed",
           "DELEd",
+          "DElEd",
           "Examination Results",
           "Internal Marks",
           "Interview Schedule",
@@ -2262,6 +2267,11 @@
   ],
   "recent": [
     {
+      "id": "20261229-03",
+      "month": "2026-12",
+      "addedAt": 1798559364000
+    },
+    {
       "id": "20261229-02",
       "month": "2026-12",
       "addedAt": 1798559308000
@@ -2455,16 +2465,11 @@
       "id": "20261207-02",
       "month": "2026-12",
       "addedAt": 1796649578000
-    },
-    {
-      "id": "20261207-01",
-      "month": "2026-12",
-      "addedAt": 1796646990000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "1fd4768902b77512",
-    "count": 145
+    "version": "ed041f19019c6ef8",
+    "count": 146
   }
 }
