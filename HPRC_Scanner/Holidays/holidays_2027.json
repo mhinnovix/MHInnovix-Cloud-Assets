@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "primary": [
+    {
+      "occasion": "New Year's Day",
+      "occasion_display": "",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Swami Vivekananda Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (To be celebrated in School)"
+    },
+    {
+      "occasion": "Netaji Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (To be celebrated in School)"
+    },
+    {
+      "occasion": "Shab e-Barat",
+      "occasion_display": "",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Republic Day",
+      "occasion_display": "",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (National Flag to be hoisted in School)"
+    },
+    {
+      "occasion": "Saraswati Puja (Shree Panchami)",
+      "occasion_display": "",
+      "start_date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Thakur Panchanan Barma Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Shivaratri",
+      "occasion_display": "",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Eid-ul-Fitr",
+      "occasion_display": "",
+      "start_date": "2027-03-10",
+      "end_date": "2027-03-10",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Doljatra & Holi",
+      "occasion_display": "",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-23",
+      "no_of_holiday": "2",
+      "remarks": "Holidays"
+    },
+    {
+      "occasion": "Good Friday",
+      "occasion_display": "",
+      "start_date": "2027-03-26",
+      "end_date": "2027-03-26",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Shri Harichand Thakur Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Dr. B.R. Ambedkar Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-04-14",
+      "end_date": "2027-04-14",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Poila Baisakh (Bangla Nababarsha 1434) and Ram Navami",
+      "occasion_display": "Poila Baisakh & Ram Navami",
+      "start_date": "2027-04-15",
+      "end_date": "2027-04-15",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Mahavir Jayanti",
+      "occasion_display": "",
+      "start_date": "2027-04-19",
+      "end_date": "2027-04-19",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "May Day and Pandit Raghunath Murmu Janmajayanti",
+      "occasion_display": "May Day & Janmajayanti",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-01",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Rabindra Nath Tagore Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Eid-ul-Joha (Bakr Eid)",
+      "occasion_display": "",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-17",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Buddha Purnima",
+      "occasion_display": "",
+      "start_date": "2027-05-20",
+      "end_date": "2027-05-20",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Muharram",
+      "occasion_display": "",
+      "start_date": "2027-06-16",
+      "end_date": "2027-06-16",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Ratha Yatra",
+      "occasion_display": "",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-05",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Dr. Syama Prasad Mookerjee Janmajayanti",
+      "occasion_display": "Dr. S.P. Mookerjee Jayanti",
+      "start_date": "2027-07-06",
+      "end_date": "2027-07-06",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (To be celebrated in School)"
+    },
+    {
+      "occasion": "Independence Day",
+      "occasion_display": "",
+      "start_date": "2027-08-15",
+      "end_date": "2027-08-15",
+      "no_of_holiday": "",
+      "remarks": "National Flag to be hoisted in School"
+    },
+    {
+      "occasion": "Fateha-Dwaz-Daham",
+      "occasion_display": "",
+      "start_date": "2027-08-15",
+      "end_date": "2027-08-15",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Rakhi Purnima",
+      "occasion_display": "",
+      "start_date": "2027-08-17",
+      "end_date": "2027-08-17",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Janmastami",
+      "occasion_display": "",
+      "start_date": "2027-08-25",
+      "end_date": "2027-08-25",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Biswakarma Puja",
+      "occasion_display": "",
+      "start_date": "2027-09-17",
+      "end_date": "2027-09-17",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Mahalaya",
+      "occasion_display": "",
+      "start_date": "2027-09-29",
+      "end_date": "2027-09-29",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Gandhi Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-10-02",
+      "end_date": "2027-10-02",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Puja Vacation (from Durga Puja to Bhatridwitiya)",
+      "occasion_display": "Puja Vacation",
+      "start_date": "2027-10-05",
+      "end_date": "2027-10-31",
+      "no_of_holiday": "23",
+      "remarks": "Holidays (Excluding Sunday)"
+    },
+    {
+      "occasion": "Chhat Puja",
+      "occasion_display": "",
+      "start_date": "2027-11-04",
+      "end_date": "2027-11-05",
+      "no_of_holiday": "2",
+      "remarks": "Holidays"
+    },
+    {
+      "occasion": "Guru Nanak Janmajayanti and Parshwanath's Rathajatra",
+      "occasion_display": "Guru Nanak Janmajayanti",
+      "start_date": "2027-11-14",
+      "end_date": "2027-11-14",
+      "no_of_holiday": "",
+      "remarks": "---"
+    },
+    {
+      "occasion": "Birsa Munda Janmajayanti",
+      "occasion_display": "",
+      "start_date": "2027-11-15",
+      "end_date": "2027-11-15",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Christmas Day",
+      "occasion_display": "",
+      "start_date": "2027-12-25",
+      "end_date": "2027-12-25",
+      "no_of_holiday": "1",
+      "remarks": "Holiday"
+    },
+    {
+      "occasion": "Winter Vacation",
+      "occasion_display": "",
+      "start_date": "2027-12-27",
+      "end_date": "2027-12-31",
+      "no_of_holiday": "5",
+      "remarks": "Holidays"
+    },
+    {
+      "occasion": "At the discretion of the DPSC",
+      "occasion_display": "",
+      "start_date": "",
+      "end_date": "",
+      "no_of_holiday": "2",
+      "remarks": "Holidays"
+    },
+    {
+      "occasion": "Summer Vacation (at the discretion of the DPSC)",
+      "occasion_display": "Summer Vacation",
+      "start_date": "",
+      "end_date": "",
+      "no_of_holiday": "12",
+      "remarks": "Holidays (Excluding Sundays, at a stretch)"
+    }
+  ],
+  "primary_notes": [
+    {
+      "occasion": "Prakash Purab of Guru Gobind Singh Ji for Sikh community only.",
+      "occasion_display": "Prakash Purab",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Birthday of Bir Chilarai for North Bengal Districts.",
+      "occasion_display": "Bir Chilarai Janmajayanti",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Guru Rabidas Janmajayanti for the followers of Guru Rabidas only.",
+      "occasion_display": "Guru Rabidas Janmajayanti",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Easter Saturday for Christians only.",
+      "occasion_display": "",
+      "start_date": "2027-03-27",
+      "end_date": "2027-03-27",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Hul Diwas for Adivasi (Santhal) community only.",
+      "occasion_display": "Hul Diwas",
+      "start_date": "2027-06-30",
+      "end_date": "2027-06-30",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Poet Bhanubhakta Acharya Janmajayanti for Darjeeling & Kalimpong Districts only.",
+      "occasion_display": "Bhanubhakta Janmajayanti",
+      "start_date": "2027-07-13",
+      "end_date": "2027-07-13",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    },
+    {
+      "occasion": "Date of Karam Puja to be notified later on.",
+      "occasion_display": "Karam Puja",
+      "start_date": "",
+      "end_date": "",
+      "no_of_holiday": "",
+      "remarks": "To be notified later"
+    },
+    {
+      "occasion": "Maa Manasa Puja for Bankura & Purulia Districts only.",
+      "occasion_display": "Maa Manasa Puja",
+      "start_date": "2027-08-17",
+      "end_date": "2027-08-17",
+      "no_of_holiday": "1",
+      "remarks": "Holiday (Conditional)"
+    }
+  ],
+  "upper_primary": [],
+  "upper_primary_notes": []
+}
