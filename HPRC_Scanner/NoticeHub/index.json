@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T15:49:24Z",
-  "ref": "42716c3a5e83ad822d6b246db5357f5162390b8d",
+  "generatedAt": "2026-12-31T10:09:55Z",
+  "ref": "855c24cb1851028619bdf2210e63f78b81b213f0",
   "minAppVersion": 0,
-  "totalNotices": 176,
+  "totalNotices": 177,
   "categories": [
     {
       "name": "WBBPE",
@@ -457,7 +457,7 @@
     },
     {
       "name": "WBSSC",
-      "count": 16,
+      "count": 17,
       "sub": [
         {
           "name": "Recruitment",
@@ -473,6 +473,10 @@
         },
         {
           "name": "Examination",
+          "count": 2
+        },
+        {
+          "name": "TET Certificate",
           "count": 2
         },
         {
@@ -497,6 +501,10 @@
         },
         {
           "name": "Document Verification",
+          "count": 1
+        },
+        {
+          "name": "Examination Results",
           "count": 1
         },
         {
@@ -525,10 +533,6 @@
         },
         {
           "name": "TET 2011",
-          "count": 1
-        },
-        {
-          "name": "TET Certificate",
           "count": 1
         },
         {
@@ -1572,8 +1576,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "1a4b87bbf173a285",
-      "count": 51,
+      "version": "e8fd3c194c816a16",
+      "count": 52,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1677,6 +1681,7 @@
         "WBSSC": [
           "Counselling",
           "Counselling Schedule",
+          "Examination Results",
           "Interview Schedule",
           "Merit List",
           "Recruitment",
@@ -2267,6 +2272,11 @@
   ],
   "recent": [
     {
+      "id": "20261231-01",
+      "month": "2026-12",
+      "addedAt": 1798711795000
+    },
+    {
       "id": "20261229-03",
       "month": "2026-12",
       "addedAt": 1798559364000
@@ -2460,11 +2470,6 @@
       "id": "20261208-01",
       "month": "2026-12",
       "addedAt": 1796716792000
-    },
-    {
-      "id": "20261207-02",
-      "month": "2026-12",
-      "addedAt": 1796649578000
     }
   ],
   "memoIndex": {
