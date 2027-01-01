@@ -49,6 +49,153 @@
   ],
   "items": [
     {
+      "id": "account_blocked_multiple_logins",
+      "category": "account_plans",
+      "order": -2,
+      "qEn": "Why do I see “Account Blocked” and how can I sign back in?",
+      "qBn": "“Account Blocked” দেখাচ্ছে কেন? আগের অ্যাকাউন্টে কীভাবে ফিরব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "You may see <c light='#C62828' dark='#FF8A80'><b>Account Blocked</b></c> if you’ve signed in to HPRC Scanner with more than one Google account on the same device."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open <a href='app://settings'>Settings</a> or <a href='app://subscription'>Topup Scans</a>.",
+            "Scroll to the bottom and tap <b>Logout</b>.",
+            "Sign in with the <b>Google account you first used</b> for HPRC Scanner on this device."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Can I still scan?",
+          "text": "Yes. While the account is blocked, daily free scans and referral rewards are unavailable. You can still buy a pack from <a href='app://subscription'>Topup Scans</a> and use the scans as usual."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "একই ডিভাইসে একাধিক Google অ্যাকাউন্ট দিয়ে HPRC Scanner-এ লগইন করলে <c light='#C62828' dark='#FF8A80'><b>Account Blocked</b></c> দেখাতে পারে।"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "<a href='app://settings'>Settings</a> অথবা <a href='app://subscription'>Topup Scans</a> খুলুন।",
+            "পেজের একদম নিচে গিয়ে <b>Logout</b> ট্যাপ করুন।",
+            "এই ডিভাইসে প্রথমবার HPRC Scanner-এ যে <b>Google অ্যাকাউন্ট</b> দিয়ে লগইন করেছিলেন, সেটি দিয়ে আবার লগইন করুন।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "অ্যাকাউন্ট ব্লক থাকলেও কি স্ক্যান করতে পারব?",
+          "text": "হ্যাঁ। অ্যাকাউন্ট ব্লক থাকলে দৈনিক ফ্রি স্ক্যান ও রেফারেল বোনাস পাবেন না। তবে <a href='app://subscription'>Topup Scans</a> থেকে প্যাক কিনে স্বাভাবিকভাবেই স্ক্যান করতে পারবেন।"
+        }
+      ]
+    },
+    {
+      "id": "student_profiles_find_2026",
+      "category": "scanning",
+      "order": -1,
+      "qEn": "Why can’t I see the students I saved in 2026?",
+      "qBn": "আগে স্ক্যান করে সেভ করা ২০২৬ সালের শিক্ষার্থীদের দেখতে পাচ্ছি না কেন?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "If <b>Student Profiles</b> is showing the <b>2027</b> academic year, students saved under <b>2026</b> won’t appear in that list."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open <a href='app://student_profiles'>Student Profiles</a>.",
+            "Tap the <b>Filter</b> icon at the bottom left.",
+            "Open the <b>Year</b> dropdown at the top and select <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> to see the students saved for that year."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Still missing a student?",
+          "text": "Check the <b>Class</b> and <b>Section</b> filters. Clear them to see all students for the selected year."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>Student Profiles</b>-এ শিক্ষাবর্ষ <b>2027</b> বাছাই করা থাকলে <b>2026</b> শিক্ষাবর্ষে সেভ করা শিক্ষার্থীদের নাম সেই তালিকায় দেখা যাবে না।"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "<a href='app://student_profiles'>Student Profiles</a> খুলুন।",
+            "নিচে বাঁ দিকে <b>Filter</b> আইকনে ট্যাপ করুন।",
+            "উপরে <b>Year</b> ড্রপডাউন থেকে <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> বেছে নিন। ওই শিক্ষাবর্ষে সেভ করা শিক্ষার্থীদের তালিকা দেখতে পাবেন।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "কাউকে এখনও খুঁজে পাচ্ছেন না?",
+          "text": "<b>Class</b> ও <b>Section</b> ফিল্টার দুটোও দেখে নিন। এগুলো সরিয়ে দিলে নির্বাচিত শিক্ষাবর্ষের সব শিক্ষার্থীকে দেখতে পাবেন।"
+        }
+      ]
+    },
+    {
+      "id": "scan_2026_marks_in_2027",
+      "category": "scanning",
+      "order": 0,
+      "qEn": "Can I scan 2026 marks in 2027? What if I saved them under the wrong year?",
+      "qBn": "২০২৭ সালে কি ২০২৬ সালের নম্বর স্ক্যান করতে পারব? ভুল শিক্ষাবর্ষে সেভ হলে কী করব?",
+      "aEn": [
+        {
+          "type": "text",
+          "text": "<b>Yes.</b> You can scan a 2026 register page in 2027. Save the marks under <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> so they stay separate from your 2027 records."
+        },
+        {
+          "type": "heading",
+          "text": "Before you save"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "After scanning, find <b>ACADEMIC YEAR</b> in the preview table.",
+            "Select <c light='#1565C0' dark='#90CAF9'><b>2026</b></c>, check the marks and tap <b>Save</b>."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Already saved under 2027?",
+          "text": "Open <a href='app://student_profiles'>Student Profiles</a> and select <b>2027</b> in the <b>Year</b> filter to find the student. Open the student’s marks table, change <b>Year</b> to <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> and tap <b>Save</b>. Then switch the filter to <b>2026</b> to check the record."
+        }
+      ],
+      "aBn": [
+        {
+          "type": "text",
+          "text": "<b>হ্যাঁ।</b> ২০২৭ সালেও আপনি ২০২৬ সালের রেজিস্টার স্ক্যান করতে পারবেন। নম্বরগুলো <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> শিক্ষাবর্ষে সেভ করলে সেগুলো ২০২৭ সালের রেকর্ড থেকে আলাদা থাকবে।"
+        },
+        {
+          "type": "heading",
+          "text": "সেভ করার আগে"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "স্ক্যানের পর প্রিভিউ টেবিলে <b>ACADEMIC YEAR</b> ঘরটি দেখুন।",
+            "সেখানে <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> বেছে নিন। নম্বরগুলো মিলিয়ে নিয়ে <b>Save</b> ট্যাপ করুন।"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "ভুল করে ২০২৭ শিক্ষাবর্ষে সেভ করে ফেলেছেন?",
+          "text": "<a href='app://student_profiles'>Student Profiles</a> খুলে <b>Year</b> ফিল্টারে <b>2027</b> বেছে নিন। শিক্ষার্থীর নম্বরের টেবিল খুলে <b>Year</b> বদলে <c light='#1565C0' dark='#90CAF9'><b>2026</b></c> করুন এবং <b>Save</b> ট্যাপ করুন। এরপর ফিল্টারে <b>2026</b> বেছে নিয়ে রেকর্ডটি দেখে নিন।"
+        }
+      ]
+    },
+    {
       "id": "qr_how_to_add",
       "category": "qr_bsp",
       "order": 1,
