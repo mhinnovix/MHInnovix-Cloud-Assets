@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T10:09:55Z",
-  "ref": "855c24cb1851028619bdf2210e63f78b81b213f0",
+  "generatedAt": "2027-01-01T07:14:42Z",
+  "ref": "ba336142f0788ff1d7850b44ba76a59f59ebb933",
   "minAppVersion": 0,
-  "totalNotices": 177,
+  "totalNotices": 178,
   "categories": [
     {
       "name": "WBBPE",
-      "count": 35,
+      "count": 36,
       "sub": [
         {
           "name": "Recruitment",
@@ -15,7 +15,7 @@
         },
         {
           "name": "Interview",
-          "count": 5
+          "count": 6
         },
         {
           "name": "D.El.Ed",
@@ -47,6 +47,10 @@
         },
         {
           "name": "Special Education",
+          "count": 2
+        },
+        {
+          "name": "Verification",
           "count": 2
         },
         {
@@ -170,6 +174,10 @@
           "count": 1
         },
         {
+          "name": "Scrutiny",
+          "count": 1
+        },
+        {
           "name": "Security Agency",
           "count": 1
         },
@@ -187,10 +195,6 @@
         },
         {
           "name": "TET",
-          "count": 1
-        },
-        {
-          "name": "Verification",
           "count": 1
         }
       ]
@@ -1576,8 +1580,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "e8fd3c194c816a16",
-      "count": 52,
+      "version": "cc51afb20d6a8200",
+      "count": 53,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -1642,6 +1646,7 @@
           "DElEd",
           "Examination Results",
           "Internal Marks",
+          "Interview",
           "Interview Schedule",
           "Merit List",
           "Primary Education",
@@ -1649,9 +1654,11 @@
           "Quotation",
           "Recruitment",
           "School Education",
+          "Scrutiny",
           "Special Education",
           "Sports",
-          "Tender"
+          "Tender",
+          "Verification"
         ],
         "WBBSE": [
           "Academic Calendar",
@@ -2272,6 +2279,11 @@
   ],
   "recent": [
     {
+      "id": "20261231-02",
+      "month": "2026-12",
+      "addedAt": 1798787682000
+    },
+    {
       "id": "20261231-01",
       "month": "2026-12",
       "addedAt": 1798711795000
@@ -2465,16 +2477,11 @@
       "id": "20261208-02",
       "month": "2026-12",
       "addedAt": 1796736269000
-    },
-    {
-      "id": "20261208-01",
-      "month": "2026-12",
-      "addedAt": 1796716792000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "ed041f19019c6ef8",
-    "count": 146
+    "version": "9e5922c1d9b742c1",
+    "count": 147
   }
 }
