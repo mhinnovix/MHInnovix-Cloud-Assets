@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2027-01-02",
   "titleEn": "Frequently Asked Questions",
   "titleBn": "সাধারণ জিজ্ঞাসা (FAQ)",
-  "subtitleEn": "Quick guides for QR Code, BSP ID, Portal Import & more",
-  "subtitleBn": "QR Code, BSP ID, Portal Import ও নতুন ফিচারের সহজ গাইড",
+  "subtitleEn": "Quick guides for QR Code, BSP ID, Portal Download & more",
+  "subtitleBn": "QR Code, BSP ID, Portal Download ও নতুন ফিচারের সহজ গাইড",
   "categories": [
     {
       "id": "qr_bsp",
@@ -51,54 +51,78 @@
     {
       "id": "account_blocked_multiple_logins",
       "category": "account_plans",
-      "order": -2,
-      "qEn": "Why do I see “Account Blocked” and how can I sign back in?",
-      "qBn": "“Account Blocked” দেখাচ্ছে কেন? আগের অ্যাকাউন্টে কীভাবে ফিরব?",
+      "order": 26,
+      "qEn": "Why do I see “Free Benefits Blocked”? Can I still scan?",
+      "qBn": "“Free Benefits Blocked” দেখাচ্ছে কেন? আমি কি এখনও স্ক্যান করতে পারব?",
       "aEn": [
         {
           "type": "text",
-          "text": "You may see <c light='#C62828' dark='#FF8A80'><b>Account Blocked</b></c> if you’ve signed in to HPRC Scanner with more than one Google account on the same device."
+          "text": "You may see <c light='#C62828' dark='#FF8A80'><b>Free Benefits Blocked</b></c> if you’ve used more than one Google account to sign in to HPRC Scanner on this device."
         },
         {
-          "type": "steps",
-          "items": [
-            "Open <a href='app://settings'>Settings</a> or <a href='app://subscription'>Topup Scans</a>.",
-            "Scroll to the bottom and tap <b>Logout</b>.",
-            "Sign in with the <b>Google account you first used</b> for HPRC Scanner on this device."
-          ]
+          "type": "text",
+          "text": "You can still use your account. Daily free scans, video rewards, referral bonuses and other free offers are unavailable."
         },
         {
           "type": "callout",
           "tone": "info",
-          "title": "Can I still scan?",
-          "text": "Yes. While the account is blocked, daily free scans and referral rewards are unavailable. You can still buy a pack from <a href='app://subscription'>Topup Scans</a> and use the scans as usual."
+          "title": "Can I use a paid pack?",
+          "text": "Yes. You can use the scans and benefits included in your pack until you run out of scans or the pack expires. To keep scanning after that, buy another pack from <a href='app://subscription'>Topup Scans</a>. A separate Ads Free pass stays active until its own expiry date."
+        },
+        {
+          "type": "heading",
+          "text": "How do I switch back to my first account?"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Tap <b>Logout</b> in the pop-up, or scroll to the bottom of <a href='app://settings'>Settings</a> or <a href='app://subscription'>Topup Scans</a> and tap <b>Logout</b>.",
+            "Tap <b>Logout</b> again to confirm.",
+            "Sign in with the <b>Google account you first used</b> for HPRC Scanner on this device."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "If you still see this message, contact <a href='app://support'>Chat Support</a>."
         }
       ],
       "aBn": [
         {
           "type": "text",
-          "text": "একই ডিভাইসে একাধিক Google অ্যাকাউন্ট দিয়ে HPRC Scanner-এ লগইন করলে <c light='#C62828' dark='#FF8A80'><b>Account Blocked</b></c> দেখাতে পারে।"
+          "text": "একই ডিভাইসে একাধিক Google অ্যাকাউন্ট দিয়ে HPRC Scanner-এ লগইন করলে <c light='#C62828' dark='#FF8A80'><b>Free Benefits Blocked</b></c> দেখাতে পারে।"
         },
         {
-          "type": "steps",
-          "items": [
-            "<a href='app://settings'>Settings</a> অথবা <a href='app://subscription'>Topup Scans</a> খুলুন।",
-            "পেজের একদম নিচে গিয়ে <b>Logout</b> ট্যাপ করুন।",
-            "এই ডিভাইসে প্রথমবার HPRC Scanner-এ যে <b>Google অ্যাকাউন্ট</b> দিয়ে লগইন করেছিলেন, সেটি দিয়ে আবার লগইন করুন।"
-          ]
+          "type": "text",
+          "text": "আপনি অ্যাকাউন্টটি ব্যবহার করতে পারবেন। তবে দৈনিক ফ্রি স্ক্যান, ভিডিও দেখার পুরস্কার, রেফারেল বোনাস ও অন্যান্য ফ্রি অফার পাবেন না।"
         },
         {
           "type": "callout",
           "tone": "info",
-          "title": "অ্যাকাউন্ট ব্লক থাকলেও কি স্ক্যান করতে পারব?",
-          "text": "হ্যাঁ। অ্যাকাউন্ট ব্লক থাকলে দৈনিক ফ্রি স্ক্যান ও রেফারেল বোনাস পাবেন না। তবে <a href='app://subscription'>Topup Scans</a> থেকে প্যাক কিনে স্বাভাবিকভাবেই স্ক্যান করতে পারবেন।"
+          "title": "কেনা প্যাক দিয়ে কি স্ক্যান করতে পারব?",
+          "text": "হ্যাঁ। কেনা প্যাক দিয়ে স্বাভাবিকভাবেই স্ক্যান করতে পারবেন। সব স্ক্যান ব্যবহার করে ফেললে বা মেয়াদ শেষ হলে প্যাকের সুবিধাগুলো বন্ধ হবে। এরপর আবার স্ক্যান করতে <a href='app://subscription'>Topup Scans</a> থেকে নতুন প্যাক কিনুন। আলাদাভাবে কেনা Ads Free পাস নির্ধারিত মেয়াদ পর্যন্ত চালু থাকবে।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রথম অ্যাকাউন্টে কীভাবে ফিরব?"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "পপআপে <b>Logout</b> ট্যাপ করুন। চাইলে <a href='app://settings'>Settings</a> বা <a href='app://subscription'>Topup Scans</a> পেজের একদম নিচে গিয়েও <b>Logout</b> ট্যাপ করতে পারেন।",
+            "নিশ্চিত করতে আবার <b>Logout</b> ট্যাপ করুন।",
+            "এই ডিভাইসে প্রথমবার HPRC Scanner-এ যে <b>Google অ্যাকাউন্ট</b> দিয়ে লগইন করেছিলেন, সেটি দিয়ে আবার লগইন করুন।"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "এরপরও একই বার্তা দেখালে <a href='app://support'>Chat Support</a>-এ যোগাযোগ করুন।"
         }
       ]
     },
     {
       "id": "student_profiles_find_2026",
       "category": "scanning",
-      "order": -1,
+      "order": 25,
       "qEn": "Why can’t I see the students I saved in 2026?",
       "qBn": "আগে স্ক্যান করে সেভ করা ২০২৬ সালের শিক্ষার্থীদের দেখতে পাচ্ছি না কেন?",
       "aEn": [
@@ -145,7 +169,7 @@
     {
       "id": "scan_2026_marks_in_2027",
       "category": "scanning",
-      "order": 0,
+      "order": 24,
       "qEn": "Can I scan 2026 marks in 2027? What if I saved them under the wrong year?",
       "qBn": "২০২৭ সালে কি ২০২৬ সালের নম্বর স্ক্যান করতে পারব? ভুল শিক্ষাবর্ষে সেভ হলে কী করব?",
       "aEn": [
@@ -198,7 +222,7 @@
     {
       "id": "qr_how_to_add",
       "category": "qr_bsp",
-      "order": 1,
+      "order": 23,
       "defaultExpanded": true,
       "qEn": "How do I get the official Banglar Shiksha QR Code & 14-digit BSP ID in my 1-Page HPRC PDF?",
       "qBn": "1-Page HPRC PDF-এ অফিশিয়াল Banglar Shiksha QR Code ও 14-digit BSP ID কীভাবে যুক্ত করব?",
@@ -214,9 +238,9 @@
         {
           "type": "steps",
           "items": [
-            "Open <a href='app://sms_portal_import'>SMS Portal → Import from SMS Portal</a>.",
+            "Open <a href='app://sms_portal_download'>SMS Portal → Download from SMS Portal</a>.",
             "Log in with your <b>School ID</b> (Teacher AT logins cannot access official report cards).",
-            "Select Class & Section and run Import — QR Code & 14-digit BSP ID will sync automatically after marks."
+            "Select Class & Section and run Download — QR Code & 14-digit BSP ID will sync automatically after marks."
           ]
         },
         {
@@ -250,9 +274,9 @@
         {
           "type": "steps",
           "items": [
-            "<a href='app://sms_portal_import'>SMS Portal → Import from SMS Portal</a> খুলুন।",
+            "<a href='app://sms_portal_download'>SMS Portal → Download from SMS Portal</a> খুলুন।",
             "আপনার <b>School ID</b> দিয়ে লগইন করুন (Teacher AT লগইনে অফিশিয়াল রিপোর্ট কার্ড ব্লক থাকে)।",
-            "Class ও Section বেছে Import চালু করুন — নম্বর সিঙ্কের পর QR Code ও 14-digit BSP ID অটো সেভ হয়ে যাবে।"
+            "Class ও Section বেছে Download চালু করুন — নম্বর সিঙ্কের পর QR Code ও 14-digit BSP ID অটো সেভ হয়ে যাবে।"
           ]
         },
         {
@@ -278,9 +302,9 @@
     {
       "id": "qr_teacher_at",
       "category": "portal",
-      "order": 2,
+      "order": 22,
       "qEn": "Why didn't QR Code & BSP ID fetch automatically with my Teacher (AT) login?",
-      "qBn": "Teacher (AT) লগইন দিয়ে Import করলে QR Code ও BSP ID এল না কেন?",
+      "qBn": "Teacher (AT) লগইন দিয়ে Download করলে QR Code ও BSP ID এল না কেন?",
       "aEn": [
         {
           "type": "text",
@@ -309,7 +333,7 @@
     {
       "id": "backup_qr_safe",
       "category": "backup_pdf",
-      "order": 3,
+      "order": 21,
       "qEn": "Are QR Codes and 14-digit BSP IDs backed up to Google Drive?",
       "qBn": "QR Code ও 14-digit BSP ID কি Google Drive-এ ব্যাকআপ থাকে?",
       "aEn": [
@@ -321,7 +345,7 @@
           "type": "bullets",
           "items": [
             "Editing a student's marks or name <b>never erases</b> their synced QR Code or BSP ID.",
-            "Deleting a student removes their record completely — importing them again fetches everything fresh.",
+            "Deleting a student removes their record completely — downloading them again fetches everything fresh.",
             "No Aadhaar, photo, DOB, phone number, or CWSN data is stored. Manage backup in <a href='app://settings'>Settings</a> or read our <a href='https://mhinnovix.github.io/hprcscanner/legal/'>Privacy & Legal</a> policy."
           ]
         }
@@ -344,7 +368,7 @@
     {
       "id": "pdf_missing_qr",
       "category": "backup_pdf",
-      "order": 4,
+      "order": 20,
       "qEn": "What if a student doesn't have a QR Code yet when I download the PDF?",
       "qBn": "কোনো স্টুডেন্টের QR Code সিঙ্ক না থাকলে PDF-এ কী দেখাবে?",
       "aEn": [
@@ -361,15 +385,15 @@
       ]
     },
     {
-      "id": "new_user_no_scan_import",
+      "id": "new_user_no_scan_download",
       "category": "portal",
-      "order": 5,
+      "order": 19,
       "qEn": "I'm a new user and haven't scanned any pages yet — can I save student data in the app without scanning?",
       "qBn": "আমি নতুন user, এখনো কোনো পেজ scan করিনি — scan না করেই কি স্টুডেন্টদের ডেটা অ্যাপে সেভ করতে পারব?",
       "aEn": [
         {
           "type": "text",
-          "text": "<b>Yes!</b> You can import all student marks directly from the Banglar Shiksha SMS Portal without scanning a single page — and even generate ready-to-print <b>1-Page HPRC PDFs</b> with the official QR Code & 14-digit BSP ID."
+          "text": "<b>Yes!</b> You can download all student marks directly from the Banglar Shiksha SMS Portal without scanning a single page — and even generate ready-to-print <b>1-Page HPRC PDFs</b> with the official QR Code & 14-digit BSP ID."
         },
         {
           "type": "callout",
@@ -379,14 +403,14 @@
         },
         {
           "type": "heading",
-          "text": "Step-by-step: Import marks from SMS Portal"
+          "text": "Step-by-step: Download marks from SMS Portal"
         },
         {
           "type": "steps",
           "items": [
-            "Open <a href='app://sms_portal'>SMS Portal</a>, log in, and tap the bottom-right <b>3-dots (⋮) menu → Import from SMS Portal</b>.",
-            "Choose your target table (<b>Class, Section, Category & Term</b>) and tap <b>Select Target & Tap Here to Import</b>.",
-            "Watch students and marks import automatically inside <b>Activity Logs (Live Import Progress)</b>."
+            "Open <a href='app://sms_portal'>SMS Portal</a>, log in, and tap the bottom-right <b>3-dots (⋮) menu → Download from SMS Portal</b>.",
+            "Choose your target table (<b>Class, Section, Category & Term</b>) and tap <b>Select Target & Tap Here to Download</b>.",
+            "Watch students and marks download automatically inside <b>Activity Logs (Live Download Progress)</b>."
           ]
         },
         {
@@ -396,8 +420,8 @@
         {
           "type": "bullets",
           "items": [
-            "<b>Method 1 — Automatic (School ID login):</b> Log in with your <b>School ID</b> (not Teacher ID) when running Import from SMS Portal — the app saves <b>marks, 14-digit BSP ID & QR Code</b> together automatically.",
-            "<b>Method 2 — Manual PDF Sync (no School ID access):</b> Import marks with your Teacher ID, collect the official <b>6-page HPRC PDF</b> (Bulk or Single) from your HOI, keep internet <b>ON</b>, then open <a href='app://student_profiles'>Student Profiles</a> → 3-dots menu → <b>Sync QR & BSP ID Manually → SELECT PDF</b>."
+            "<b>Method 1 — Automatic (School ID login):</b> Log in with your <b>School ID</b> (not Teacher ID) when running Download from SMS Portal — the app saves <b>marks, 14-digit BSP ID & QR Code</b> together automatically.",
+            "<b>Method 2 — Manual PDF Sync (no School ID access):</b> Download marks with your Teacher ID, collect the official <b>6-page HPRC PDF</b> (Bulk or Single) from your HOI, keep internet <b>ON</b>, then open <a href='app://student_profiles'>Student Profiles</a> → 3-dots menu → <b>Sync QR & BSP ID Manually → SELECT PDF</b>."
           ]
         },
         {
@@ -420,14 +444,14 @@
         },
         {
           "type": "heading",
-          "text": "ধাপে ধাপে: SMS Portal থেকে Marks Import"
+          "text": "ধাপে ধাপে: SMS Portal থেকে Marks Download"
         },
         {
           "type": "steps",
           "items": [
-            "<a href='app://sms_portal'>SMS Portal</a>-এ লগইন করে নিচের ডানদিকের <b>3-dots (⋮) মেনু → Import from SMS Portal</b>-এ ট্যাপ করুন।",
-            "যে Target Table (<b>Class, Section, Category ও Term</b>)-এর নম্বর আনতে চান সেটি সিলেক্ট করে <b>Select Target & Tap Here to Import</b> বাটনে ট্যাপ করুন।",
-            "<b>Activity Logs (Live Import Progress)</b>-এ লাইভ দেখতে পাবেন কীভাবে একে একে স্টুডেন্ট ও নম্বর অটোমেটিক সেভ হচ্ছে।"
+            "<a href='app://sms_portal'>SMS Portal</a>-এ লগইন করে নিচের ডানদিকের <b>3-dots (⋮) মেনু → Download from SMS Portal</b>-এ ট্যাপ করুন।",
+            "যে Target Table (<b>Class, Section, Category ও Term</b>)-এর নম্বর আনতে চান সেটি সিলেক্ট করে <b>Select Target & Tap Here to Download</b> বাটনে ট্যাপ করুন।",
+            "<b>Activity Logs (Live Download Progress)</b>-এ লাইভ দেখতে পাবেন কীভাবে একে একে স্টুডেন্ট ও নম্বর অটোমেটিক সেভ হচ্ছে।"
           ]
         },
         {
@@ -437,8 +461,8 @@
         {
           "type": "bullets",
           "items": [
-            "<b>উপায় 1 — Automatic (School ID লগইন):</b> Import করার সময় <b>School ID</b> দিয়ে লগইন করুন (Teacher ID দিয়ে হবে না) — তাহলে <b>marks, 14-digit BSP ID ও QR Code</b> সব একসাথেই অটো সেভ হয়ে যাবে।",
-            "<b>উপায় 2 — Manual PDF Sync (School ID access না থাকলে):</b> Teacher ID দিয়ে marks import করার পর HOI-এর কাছ থেকে আসল <b>6-page HPRC PDF</b> (Bulk বা Single) সংগ্রহ করুন। ইন্টারনেট <b>ON</b> রেখে <a href='app://student_profiles'>Student Profiles</a> → 3-dots মেনু → <b>Sync QR & BSP ID Manually → SELECT PDF</b>-এ সিলেক্ট করলেই অটো সিঙ্ক হয়ে যাবে।"
+            "<b>উপায় 1 — Automatic (School ID লগইন):</b> Download করার সময় <b>School ID</b> দিয়ে লগইন করুন (Teacher ID দিয়ে হবে না) — তাহলে <b>marks, 14-digit BSP ID ও QR Code</b> সব একসাথেই অটো সেভ হয়ে যাবে।",
+            "<b>উপায় 2 — Manual PDF Sync (School ID access না থাকলে):</b> Teacher ID দিয়ে marks download করার পর HOI-এর কাছ থেকে আসল <b>6-page HPRC PDF</b> (Bulk বা Single) সংগ্রহ করুন। ইন্টারনেট <b>ON</b> রেখে <a href='app://student_profiles'>Student Profiles</a> → 3-dots মেনু → <b>Sync QR & BSP ID Manually → SELECT PDF</b>-এ সিলেক্ট করলেই অটো সিঙ্ক হয়ে যাবে।"
           ]
         },
         {
@@ -452,7 +476,7 @@
     {
       "id": "scan_how_to",
       "category": "scanning",
-      "order": 6,
+      "order": 18,
       "qEn": "How do I scan an HPRC register page and save a student's marks?",
       "qBn": "HPRC রেজিস্টার খাতা স্ক্যান করে স্টুডেন্টের নম্বর কীভাবে সেভ করব?",
       "aEn": [
@@ -481,7 +505,7 @@
     {
       "id": "scan_cover_name_privacy",
       "category": "scanning",
-      "order": 7,
+      "order": 17,
       "qEn": "Why should I cover a student's name and personal details before scanning?",
       "qBn": "ছবি তোলার আগে স্টুডেন্টের নাম ও ব্যক্তিগত তথ্য ঢেকে নিতে হয় কেন?",
       "aEn": [
@@ -512,7 +536,7 @@
     {
       "id": "scan_view_edit_marks",
       "category": "scanning",
-      "order": 8,
+      "order": 16,
       "qEn": "Where can I view or edit scanned marks after saving?",
       "qBn": "স্ক্যান করে সেভ করার পর নম্বর কোথায় দেখব বা এডিট করব?",
       "aEn": [
@@ -531,7 +555,7 @@
     {
       "id": "portal_autofill_how_to",
       "category": "portal",
-      "order": 9,
+      "order": 15,
       "qEn": "How does one-click SMS Portal Auto-Fill work without manual typing?",
       "qBn": "কোনো ম্যানুয়াল টাইপিং ছাড়াই SMS Portal-এ এক ক্লিকে Auto-Fill কীভাবে করব?",
       "aEn": [
@@ -560,7 +584,7 @@
     {
       "id": "portal_live_bar_manual",
       "category": "portal",
-      "order": 10,
+      "order": 14,
       "qEn": "What if the SMS Portal Live Bar doesn't auto-detect my marks table?",
       "qBn": "SMS Portal-এর Live Bar যদি আমার টেবিল অটোমেটিক শনাক্ত করতে না পারে তখন কী করব?",
       "aEn": [
@@ -579,7 +603,7 @@
     {
       "id": "bulk_excel_entry",
       "category": "backup_pdf",
-      "order": 11,
+      "order": 13,
       "qEn": "Can I enter marks in bulk using an Excel file instead of live mobile entry?",
       "qBn": "মোবাইল লাইভ এন্ট্রির বদলে Excel ফাইল দিয়ে একসাথে (Bulk Entry) নম্বর তোলা যাবে কি?",
       "aEn": [
@@ -645,7 +669,7 @@
     {
       "id": "portal_credentials_safe",
       "category": "portal",
-      "order": 13,
+      "order": 11,
       "qEn": "Are my Banglar Shiksha SMS Portal password or login details saved on your server?",
       "qBn": "আমার Banglar Shiksha SMS Portal-এর password বা লগইন তথ্য কি আপনাদের সার্ভারে সেভ থাকে?",
       "aEn": [
@@ -664,7 +688,7 @@
     {
       "id": "new_phone_reinstall_data",
       "category": "account_plans",
-      "order": 14,
+      "order": 10,
       "qEn": "Will I get my data back if I change my phone or reinstall the app?",
       "qBn": "ফোন বদলালে বা অ্যাপ reinstall করলে কি আমার সব ডেটা ফিরে পাব?",
       "aEn": [
@@ -687,11 +711,11 @@
       ]
     },
     {
-      "id": "portal_import_overwrite_checkbox",
+      "id": "portal_download_overwrite_checkbox",
       "category": "portal",
-      "order": 15,
-      "qEn": "What does the \"Overwrite existing\" checkbox do in Import from SMS Portal?",
-      "qBn": "Import from SMS Portal পপ-আপের \"Overwrite existing\" চেকবক্সটি কী কাজ করে?",
+      "order": 9,
+      "qEn": "What does the \"Overwrite existing\" checkbox do in Download from SMS Portal?",
+      "qBn": "Download from SMS Portal পপ-আপের \"Overwrite existing\" চেকবক্সটি কী কাজ করে?",
       "aEn": [
         {
           "type": "bullets",
@@ -714,11 +738,11 @@
       ]
     },
     {
-      "id": "portal_import_skipped_retry",
+      "id": "portal_download_skipped_retry",
       "category": "portal",
-      "order": 16,
-      "qEn": "Some tables or QR/BSP IDs were skipped during Portal Import — what should I do?",
-      "qBn": "Portal Import করার সময় কিছু টেবিল বা QR/BSP ID skip হলে কী করব?",
+      "order": 8,
+      "qEn": "Some tables or QR/BSP IDs were skipped during Portal Download — what should I do?",
+      "qBn": "Portal Download করার সময় কিছু টেবিল বা QR/BSP ID skip হলে কী করব?",
       "aEn": [
         {
           "type": "text",
@@ -728,7 +752,7 @@
           "type": "callout",
           "tone": "tip",
           "title": "Still pending after retry?",
-          "text": "Log out from the SMS Portal, log in again, and re-run <a href='app://sms_portal_import'>Import from SMS Portal</a> — only the missing marks and QR/BSP IDs will be fetched. For QR/BSP ID, you can also use <b>Sync QR & BSP ID Manually</b> with a Portal PDF."
+          "text": "Log out from the SMS Portal, log in again, and re-run <a href='app://sms_portal_download'>Download from SMS Portal</a> — only the missing marks and QR/BSP IDs will be fetched. For QR/BSP ID, you can also use <b>Sync QR & BSP ID Manually</b> with a Portal PDF."
         }
       ],
       "aBn": [
@@ -740,14 +764,14 @@
           "type": "callout",
           "tone": "tip",
           "title": "তারপরও বাকি থাকলে?",
-          "text": "SMS Portal থেকে <b>log out করে আবার log in</b> করুন এবং পুনরায় <a href='app://sms_portal_import'>Import from SMS Portal</a> চালান — শুধু বাকি থাকা নম্বর ও QR/BSP ID-ই রিট্রাই হবে। চাইলে Portal PDF দিয়ে <b>Sync QR & BSP ID Manually</b>-ও করতে পারেন।"
+          "text": "SMS Portal থেকে <b>log out করে আবার log in</b> করুন এবং পুনরায় <a href='app://sms_portal_download'>Download from SMS Portal</a> চালান — শুধু বাকি থাকা নম্বর ও QR/BSP ID-ই রিট্রাই হবে। চাইলে Portal PDF দিয়ে <b>Sync QR & BSP ID Manually</b>-ও করতে পারেন।"
         }
       ]
     },
     {
       "id": "qr_cross_year_pdf",
       "category": "qr_bsp",
-      "order": 17,
+      "order": 7,
       "qEn": "What happens if I select an HPRC PDF from another academic year during Manual QR Sync?",
       "qBn": "ম্যানুয়াল QR সিঙ্কে অন্য academic year-এর HPRC PDF দিলে কী হবে?",
       "aEn": [
@@ -780,7 +804,7 @@
     {
       "id": "plans_free_reward_expiry",
       "category": "account_plans",
-      "order": 18,
+      "order": 6,
       "qEn": "How do free daily scans, rewarded video ads, and plan expiry work?",
       "qBn": "Free daily scan, rewarded video ad এবং Premium plan expire কীভাবে কাজ করে?",
       "aEn": [
@@ -807,7 +831,7 @@
     {
       "id": "payment_not_reflected",
       "category": "account_plans",
-      "order": 19,
+      "order": 5,
       "qEn": "I completed a payment or top-up, but my scan balance hasn't updated — what should I do?",
       "qBn": "পেমেন্ট বা top-up করার পরও scan balance আপডেট হয়নি — কী করব?",
       "aEn": [
@@ -834,7 +858,7 @@
     {
       "id": "referral_rules",
       "category": "account_plans",
-      "order": 20,
+      "order": 4,
       "qEn": "Why isn't my Referral Code applying?",
       "qBn": "আমার Referral Code কাজ করছে না কেন?",
       "aEn": [
@@ -867,7 +891,7 @@
     {
       "id": "drive_backup_merge",
       "category": "backup_pdf",
-      "order": 21,
+      "order": 3,
       "qEn": "How does Google Drive Backup work across multiple phones?",
       "qBn": "একাধিক ফোনে Google Drive Backup কীভাবে কাজ করে?",
       "aEn": [
@@ -886,7 +910,7 @@
     {
       "id": "exported_files_location",
       "category": "backup_pdf",
-      "order": 22,
+      "order": 2,
       "qEn": "Where can I find the PDF and Excel files I downloaded from the app?",
       "qBn": "অ্যাপ থেকে ডাউনলোড করা PDF ও Excel ফাইলগুলো কোথায় পাব?",
       "aEn": [
@@ -905,7 +929,7 @@
     {
       "id": "support_more",
       "category": "portal",
-      "order": 23,
+      "order": 1,
       "qEn": "Still need help or found an issue?",
       "qBn": "আরও সাহায্য দরকার বা কোনো সমস্যা পেয়েছেন?",
       "aEn": [
