@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T07:14:42Z",
-  "ref": "ba336142f0788ff1d7850b44ba76a59f59ebb933",
+  "generatedAt": "2027-01-01T07:16:02Z",
+  "ref": "3a9762548f36ea3baa48035f47c2802b48acfff1",
   "minAppVersion": 0,
-  "totalNotices": 178,
+  "totalNotices": 179,
   "categories": [
     {
       "name": "WBBPE",
@@ -201,11 +201,11 @@
     },
     {
       "name": "WBPSC",
-      "count": 32,
+      "count": 33,
       "sub": [
         {
           "name": "Recruitment",
-          "count": 19
+          "count": 20
         },
         {
           "name": "Examination",
@@ -1580,8 +1580,8 @@
     {
       "month": "2026-12",
       "path": "NoticeTexts/2026-12.json",
-      "version": "cc51afb20d6a8200",
-      "count": 53,
+      "version": "adc4667e9076ba84",
+      "count": 54,
       "categories": {
         "Backward Classes Welfare": [
           "Scholarship",
@@ -2279,6 +2279,11 @@
   ],
   "recent": [
     {
+      "id": "20261231-03",
+      "month": "2026-12",
+      "addedAt": 1798787762000
+    },
+    {
       "id": "20261231-02",
       "month": "2026-12",
       "addedAt": 1798787682000
@@ -2472,16 +2477,11 @@
       "id": "20261208-03",
       "month": "2026-12",
       "addedAt": 1796736433000
-    },
-    {
-      "id": "20261208-02",
-      "month": "2026-12",
-      "addedAt": 1796736269000
     }
   ],
   "memoIndex": {
     "path": "memo-index.json",
-    "version": "9e5922c1d9b742c1",
-    "count": 147
+    "version": "7d6960542e13fb59",
+    "count": 148
   }
 }
