@@ -67,7 +67,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Can I use a paid pack?",
-          "text": "Yes. You can use the scans and benefits included in your pack until you run out of scans or the pack expires. To keep scanning after that, buy another pack from <a href='app://subscription'>Topup Scans</a>. A separate Ads Free pass stays active until its own expiry date."
+          "text": "Yes. You can use the scans and benefits included in your pack until you run out of scans or the pack expires. To keep scanning after that, buy another pack from <a href='app://topup'>Top Up</a>. A separate Ads Free pass stays active until its own expiry date."
         },
         {
           "type": "heading",
@@ -76,7 +76,7 @@
         {
           "type": "steps",
           "items": [
-            "Tap <b>Logout</b> in the pop-up, or scroll to the bottom of <a href='app://settings'>Settings</a> or <a href='app://subscription'>Topup Scans</a> and tap <b>Logout</b>.",
+            "Tap <b>Logout</b> in the pop-up, or scroll to the bottom of <a href='app://settings'>Settings</a> or <a href='app://topup'>Top Up</a> and tap <b>Logout</b>.",
             "Tap <b>Logout</b> again to confirm.",
             "Sign in with the <b>Google account you first used</b> for HPRC Scanner on this device."
           ]
@@ -99,7 +99,7 @@
           "type": "callout",
           "tone": "info",
           "title": "কেনা প্যাক দিয়ে কি স্ক্যান করতে পারব?",
-          "text": "হ্যাঁ। কেনা প্যাক দিয়ে স্বাভাবিকভাবেই স্ক্যান করতে পারবেন। সব স্ক্যান ব্যবহার করে ফেললে বা মেয়াদ শেষ হলে প্যাকের সুবিধাগুলো বন্ধ হবে। এরপর আবার স্ক্যান করতে <a href='app://subscription'>Topup Scans</a> থেকে নতুন প্যাক কিনুন। আলাদাভাবে কেনা Ads Free পাস নির্ধারিত মেয়াদ পর্যন্ত চালু থাকবে।"
+          "text": "হ্যাঁ। কেনা প্যাক দিয়ে স্বাভাবিকভাবেই স্ক্যান করতে পারবেন। সব স্ক্যান ব্যবহার করে ফেললে বা মেয়াদ শেষ হলে প্যাকের সুবিধাগুলো বন্ধ হবে। এরপর আবার স্ক্যান করতে <a href='app://topup'>Top Up</a> থেকে নতুন প্যাক কিনুন। আলাদাভাবে কেনা Ads Free পাস নির্ধারিত মেয়াদ পর্যন্ত চালু থাকবে।"
         },
         {
           "type": "heading",
@@ -108,7 +108,7 @@
         {
           "type": "steps",
           "items": [
-            "পপআপে <b>Logout</b> ট্যাপ করুন। চাইলে <a href='app://settings'>Settings</a> বা <a href='app://subscription'>Topup Scans</a> পেজের একদম নিচে গিয়েও <b>Logout</b> ট্যাপ করতে পারেন।",
+            "পপআপে <b>Logout</b> ট্যাপ করুন। চাইলে <a href='app://settings'>Settings</a> বা <a href='app://topup'>Top Up</a> পেজের একদম নিচে গিয়েও <b>Logout</b> ট্যাপ করতে পারেন।",
             "নিশ্চিত করতে আবার <b>Logout</b> ট্যাপ করুন।",
             "এই ডিভাইসে প্রথমবার HPRC Scanner-এ যে <b>Google অ্যাকাউন্ট</b> দিয়ে লগইন করেছিলেন, সেটি দিয়ে আবার লগইন করুন।"
           ]
@@ -812,7 +812,7 @@
           "type": "bullets",
           "items": [
             "Free scan quota refreshes automatically every day between <b>12:00 AM and 12:05 AM IST</b>.",
-            "When daily scans run out, you can unlock bonus scans by watching short rewarded video ads or choose a plan in <a href='app://subscription'>Subscription</a>.",
+            "When daily scans run out, you can unlock bonus scans by watching short rewarded video ads or choose a plan in <a href='app://topup'>Top Up</a>.",
             "If a Premium plan expires with unused scans left, top up before <b>12 AM tonight</b> to carry them forward — otherwise the account returns to the Free Plan at midnight."
           ]
         }
@@ -822,7 +822,7 @@
           "type": "bullets",
           "items": [
             "Free daily scan quota প্রতিদিন <b>রাত 12:00 থেকে 12:05 AM (IST)</b>-এর মধ্যে অটোমেটিক রিফ্রেশ হয়।",
-            "দৈনিক স্ক্যান শেষ হলে ছোট rewarded video ad দেখে অতিরিক্ত scan আনলক করতে পারেন অথবা <a href='app://subscription'>Subscription</a> থেকে প্ল্যান নিতে পারেন।",
+            "দৈনিক স্ক্যান শেষ হলে ছোট rewarded video ad দেখে অতিরিক্ত scan আনলক করতে পারেন অথবা <a href='app://topup'>Top Up</a> থেকে প্ল্যান নিতে পারেন।",
             "Premium plan expire হওয়ার পর যদি unused scan বাকি থাকে, <b>রাত 12টার আগে</b> top-up করলে সেগুলো carry forward হবে — না হলে মধ্যরাতে অ্যাকাউন্ট Free Plan-এ ফিরে যাবে।"
           ]
         }
@@ -839,7 +839,7 @@
           "type": "steps",
           "items": [
             "Wait 1-2 minutes with a stable internet connection, then close and reopen the app.",
-            "Open <a href='app://subscription'>Subscription</a> to let the app re-check your Google Play purchase status.",
+            "Open <a href='app://topup'>Top Up</a> to let the app re-check your Google Play purchase status.",
             "If it still doesn't show up, send your Google Play Order ID (starts with <code>GPA.</code>) via <a href='app://support'>Chat Support</a> — we will fix it promptly."
           ]
         }
@@ -849,7 +849,7 @@
           "type": "steps",
           "items": [
             "ভালো ইন্টারনেট রেখে 1-2 মিনিট অপেক্ষা করুন, তারপর অ্যাপ বন্ধ করে আবার খুলুন।",
-            "<a href='app://subscription'>Subscription</a> পেজ খুলুন যাতে অ্যাপ Google Play purchase স্ট্যাটাস রি-চেক করতে পারে।",
+            "<a href='app://topup'>Top Up</a> পেজ খুলুন যাতে অ্যাপ Google Play purchase স্ট্যাটাস রি-চেক করতে পারে।",
             "তারপরও না দেখালে আপনার Google Play Order ID (<code>GPA.</code> দিয়ে শুরু) <a href='app://support'>Chat Support</a>-এ পাঠিয়ে দিন — আমরা দ্রুত সমাধান করে দেব।"
           ]
         }
@@ -916,13 +916,13 @@
       "aEn": [
         {
           "type": "text",
-          "text": "Open <a href='app://exported_files'>Exported Files</a> anytime to view, open, or share all your generated 1-Page HPRC PDFs and Excel reports from one place."
+          "text": "Open <a href='app://your_files'>Your Files</a> anytime to view, open, or share all your generated 1-Page HPRC PDFs and Excel reports from one place."
         }
       ],
       "aBn": [
         {
           "type": "text",
-          "text": "যেকোনো সময় <a href='app://exported_files'>Exported Files</a> পেজ খুললেই আপনার তৈরি করা সব 1-Page HPRC PDF ও Excel ফাইল এক জায়গায় দেখতে, খুলতে ও শেয়ার করতে পারবেন।"
+          "text": "যেকোনো সময় <a href='app://your_files'>Your Files</a> পেজ খুললেই আপনার তৈরি করা সব 1-Page HPRC PDF ও Excel ফাইল এক জায়গায় দেখতে, খুলতে ও শেয়ার করতে পারবেন।"
         }
       ]
     },
